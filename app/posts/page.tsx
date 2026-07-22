@@ -6,6 +6,8 @@ import { formatDate, MONTHS } from "@/lib/format";
 
 import { isAdmin } from "@/lib/auth";
 import { SITE_URL } from "@/lib/site";
+import { siteConfig } from "@/blog.config";
+import { Pagination } from "@/components/Pagination";
 
 export const metadata: Metadata = {
   title: "Blog",
@@ -29,9 +31,21 @@ function groupByMonth(posts: PostMeta[]): Map<string, PostMeta[]> {
 }
 
 /** Archive page: Groups posts by month and includes a search box */
-export default async function ArchivePage() {
+export default async function ArchivePage({
+  searchParams,
+}: {
+  searchParams: Promise<{ page?: string }>;
+}) {
+  const { page } = await searchParams;
+  const currentPage = Math.max(1, parseInt(page ?? "1", 10));
+  
   const admin = await isAdmin();
-  const posts = getAllPosts(admin);
+  const allPosts = getAllPosts(admin);
+  
+  const postsPerPage = siteConfig.postsPerPage || 10;
+  const totalPages = Math.ceil(allPosts.length / postsPerPage);
+  const posts = allPosts.slice((currentPage - 1) * postsPerPage, currentPage * postsPerPage);
+  
   const groups = groupByMonth(posts);
   const months = [...groups.keys()].sort((a, b) => b.localeCompare(a));
 
@@ -82,6 +96,8 @@ export default async function ArchivePage() {
           </ul>
         </div>
       ))}
+      
+      <Pagination currentPage={currentPage} totalPages={totalPages} />
     </main>
   );
 }

@@ -8,6 +8,8 @@ import {
   hasTaxonomyTerm,
 } from "@/lib/taxonomy";
 import { isAdmin } from "@/lib/auth";
+import { siteConfig } from "@/blog.config";
+import { Pagination } from "@/components/Pagination";
 
 export async function generateStaticParams() {
   const categories = getCategories(false);
@@ -30,8 +32,10 @@ export async function generateMetadata({
 
 export default async function CategoryPage({
   params,
+  searchParams,
 }: {
   params: Promise<{ category: string }>;
+  searchParams: Promise<{ page?: string }>;
 }) {
   const admin = await isAdmin();
   const { category } = await params;
@@ -39,9 +43,17 @@ export default async function CategoryPage({
   const allTerms = getCategories(admin);
   const term = findTaxonomyTerm(allTerms, decoded);
   if (!term) notFound();
-  const posts = (getAllPosts(admin)).filter((p) =>
+  
+  const { page } = await searchParams;
+  const currentPage = Math.max(1, parseInt(page ?? "1", 10));
+  
+  const allPosts = (getAllPosts(admin)).filter((p) =>
     hasTaxonomyTerm(p.categories, decoded),
   );
+  
+  const postsPerPage = siteConfig.postsPerPage || 10;
+  const totalPages = Math.ceil(allPosts.length / postsPerPage);
+  const posts = allPosts.slice((currentPage - 1) * postsPerPage, currentPage * postsPerPage);
   return (
     <main id="main" className="archive">
       <h1>{term.name}</h1>
@@ -57,6 +69,7 @@ export default async function CategoryPage({
           ))}
         </ul>
       </div>
+      <Pagination currentPage={currentPage} totalPages={totalPages} />
     </main>
   );
 }

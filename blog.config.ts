@@ -23,7 +23,7 @@ export const siteConfig = {
   // 3. Blog System Settings
   // --------------------------------------------------------
   // You can extend this config later with more features, e.g.:
-  // postsPerPage: 10,
+  postsPerPage: 40,
   // enableComments: true,
 };
 
