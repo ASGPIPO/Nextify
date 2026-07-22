@@ -11,6 +11,7 @@ import {
   swipeDecision,
   toggleZoom,
   DOUBLE_TAP_SCALE,
+  // @ts-expect-error - node test runner requires .ts extension for ESM, but tsc complains without allowImportingTsExtensions
 } from "../lib/image-viewer.ts";
 
 test("clampScale: remains unchanged within range", () => {

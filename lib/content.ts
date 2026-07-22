@@ -1,4 +1,4 @@
-import { POSTS, INDEX_HTML, INDEX_FRONTMATTER, type RawPost } from "../.content-cache/posts-data";
+import { POSTS, INDEX_TOP_HTML, INDEX_BOTTOM_HTML, INDEX_FRONTMATTER, type RawPost } from "../.content-cache/posts-data";
 import { type Frontmatter } from "./frontmatter";
 import { type TocItem } from "./toc";
 import {
@@ -42,6 +42,10 @@ const SORTED_POSTS: PostMeta[] = POSTS.map(toPostMeta).sort(
   (a, b) => toTime(b.date) - toTime(a.date),
 );
 
+const POST_MAP = new Map<string, RawPost>(
+  POSTS.map((p) => [p.slug, p])
+);
+
 export function getAllPosts(
   includePrivate: boolean = false,
 ): PostMeta[] {
@@ -55,7 +59,7 @@ export function getPostBySlug(
   includePrivate: boolean = false,
 ): Post | null {
   const target = slugSegments.join("/").toLowerCase();
-  const found = POSTS.find((p) => p.slug === target);
+  const found = POST_MAP.get(target);
   if (!found) return null;
   if (!includePrivate && found.frontmatter.isPrivate) return null;
   return {
@@ -101,10 +105,15 @@ export function getCategories(
 }
 
 /** Pre-rendered HTML for _index.md */
-export function getIndexHtml(): string {
-  return INDEX_HTML;
+export function getIndexHtmls(): { top: string; bottom: string } {
+  return { top: INDEX_TOP_HTML, bottom: INDEX_BOTTOM_HTML };
 }
 
-export function getIndexFrontmatter(): Record<string, any> {
-  return INDEX_FRONTMATTER;
+export interface IndexFrontmatter {
+  title: string;
+  description: string;
+}
+
+export function getIndexFrontmatter(): IndexFrontmatter {
+  return INDEX_FRONTMATTER as unknown as IndexFrontmatter;
 }

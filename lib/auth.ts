@@ -3,21 +3,10 @@ import { draftMode } from 'next/headers';
 import { jwtVerify, createRemoteJWKSet } from 'jose';
 import { cache } from 'react';
 
-let jwks: ReturnType<typeof createRemoteJWKSet> | null = null;
-let cachedTeamDomain: string | null = null;
-
-function getJWKS() {
-  const TEAM_DOMAIN = process.env.TEAM_DOMAIN;
-  if (!TEAM_DOMAIN) {
-    throw new Error('TEAM_DOMAIN environment variable is missing');
-  }
-  if (!jwks || cachedTeamDomain !== TEAM_DOMAIN) {
-    const jwksUrl = new URL(`https://${TEAM_DOMAIN}.cloudflareaccess.com/cdn-cgi/access/certs`);
-    jwks = createRemoteJWKSet(jwksUrl);
-    cachedTeamDomain = TEAM_DOMAIN;
-  }
-  return jwks;
-}
+const getJWKS = cache((teamDomain: string) => {
+  const jwksUrl = new URL(`https://${teamDomain}.cloudflareaccess.com/cdn-cgi/access/certs`);
+  return createRemoteJWKSet(jwksUrl);
+});
 
 export async function verifyCloudflareAccess(token: string | undefined): Promise<boolean> {
   if (process.env.NODE_ENV === 'development' && process.env.LOCAL_ADMIN === '1') {
@@ -38,7 +27,7 @@ export async function verifyCloudflareAccess(token: string | undefined): Promise
   }
 
   try {
-    const JWKS = getJWKS();
+    const JWKS = getJWKS(TEAM_DOMAIN);
     const { payload } = await jwtVerify(token, JWKS, {
       issuer: `https://${TEAM_DOMAIN}.cloudflareaccess.com`,
       audience: AUDIENCE_TAG,

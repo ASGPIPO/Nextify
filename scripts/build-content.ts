@@ -1,13 +1,14 @@
 /**
- * 构建期内容数据生成器(预解析 + 预渲染)。
+ * Build-time content data generator (pre-parsing + pre-rendering).
  *
- * 为什么存在:Cloudflare Workers 运行时既无 Node 文件系统,也不能跑 markdown
- * 渲染管线——shiki 需要 WebAssembly(oniguruma),workerd 禁止其动态实例化。
- * 所以本脚本在构建机(Node 环境,fs/Wasm/DOM 都可用)把所有博文 + 首页 _index.md
- * 预解析并预渲染成静态 TS 数据模块,运行期 worker 只 import、只做鉴权门 + 吐 HTML。
+ * Why it exists: Cloudflare Workers runtime lacks Node filesystem and cannot run the markdown
+ * rendering pipeline — shiki requires WebAssembly (oniguruma), which workerd forbids dynamically instantiating.
+ * Therefore, this script runs on the build machine (Node environment, fs/Wasm/DOM available) to
+ * pre-parse and pre-render all posts + the home page _index.md into static TS data modules.
+ * The runtime worker only imports it, handles the auth gate, and serves HTML.
  *
- * 复用 lib/ 既有纯函数(parseFrontmatter / fileToSlug / extractToc / renderMarkdown),
- * 零逻辑重复。触发:npm prebuild/predev,以及 build:cf 显式调用。
+ * Reuses existing pure functions in lib/ (parseFrontmatter / fileToSlug / extractToc / renderMarkdown),
+ * with zero logic duplication. Triggered by: npm prebuild/predev, and explicitly via build:cf.
  */
 import fs from "node:fs/promises";
 import path from "node:path";
@@ -158,8 +159,9 @@ async function main() {
 
   const indexMd = await fs.readFile(INDEX_MD_PATH, "utf8");
   const parsedIndex = matter(indexMd);
-  // 首页 _index.md 也构建期渲染(含 recent-posts 短代码替换占位符)
-  const indexHtml = await renderMarkdown(parsedIndex.content, imageMap);
+  const [topMd, bottomMd] = parsedIndex.content.split("_RECENT_POSTS_PLACEHOLDER_");
+  const topHtml = await renderMarkdown(topMd, imageMap);
+  const bottomHtml = bottomMd ? await renderMarkdown(bottomMd, imageMap) : "";
 
   await fs.mkdir(OUT_DIR, { recursive: true });
 
@@ -182,7 +184,8 @@ export interface RawPost {
 
 export const POSTS: RawPost[] = ${JSON.stringify(posts)};
 
-export const INDEX_HTML: string = ${JSON.stringify(indexHtml)};
+export const INDEX_TOP_HTML: string = ${JSON.stringify(topHtml)};
+export const INDEX_BOTTOM_HTML: string = ${JSON.stringify(bottomHtml)};
 
 export const INDEX_FRONTMATTER = ${JSON.stringify(parsedIndex.data)};
 `;

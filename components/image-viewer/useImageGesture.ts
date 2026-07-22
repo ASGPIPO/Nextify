@@ -1,69 +1,37 @@
-"use client";
+import { useRef, useState, useEffect, useCallback, type PointerEvent as ReactPointerEvent, type WheelEvent as ReactWheelEvent, type RefObject } from "react";
+import { buildTransform, clampScale, MIN_SCALE, nextIndex, pinchDistance, toggleZoom, type Transform } from "@/lib/image-viewer";
+import { IDENTITY, DOUBLE_TAP_MS, SWIPE_THRESHOLD, type ImgItem } from "./types";
+import { trackCss } from "./utils";
 
-import {
-  type PointerEvent as ReactPointerEvent,
-  type WheelEvent as ReactWheelEvent,
-  useEffect,
-  useRef,
-  useState,
-} from "react";
-import {
-  buildTransform,
-  clampScale,
-  MIN_SCALE,
-  nextIndex,
-  pinchDistance,
-  toggleZoom,
-  type Transform,
-} from "@/lib/image-viewer";
-
-interface ImgItem {
-  src: string;
-  alt: string;
+function clamp(v: number, min: number, max: number): number {
+  return Math.min(max, Math.max(min, v));
 }
 
-const IDENTITY: Transform = { x: 0, y: 0, scale: 1 };
-const DOUBLE_TAP_MS = 300;
-const SWIPE_THRESHOLD = 40; // 与 lib/image-viewer 常量一致
-
-/** 
- * Computes the CSS transform for the slider track.
- * @param i - Current image index.
- * @param offsetX - Horizontal drag offset.
- * @param offsetY - Vertical drag offset (for swipe-to-close).
- */
-function trackCss(i: number, offsetX: number, offsetY: number): string {
-  return `translate(calc(${-i * 100}% + ${offsetX}px), ${offsetY}px)`;
-}
-
-/**
- * A fullscreen image viewer (carousel) component.
- * Uses a client-side injection pattern similar to CodeCopyInjector: on mount, it collects
- * all `<img>` elements within `article.content` and attaches click listeners to open the viewer.
- * Each image in the track occupies the full screen width. Horizontal dragging slides adjacent
- * images into view; releasing beyond a threshold triggers a transition to the next/previous image.
- * Supports pinch-to-zoom, double-tap, and scroll wheel for scaling and panning the current image.
- *
- * Gesture Axis Locking: The first significant movement determines the gesture's intent
- * (horizontal swipe / swipe-to-close / pan-after-zoom). This axis is then locked to prevent
- * diagonal swipe misinterpretations (a common issue on mobile devices). 
- * Continuous gestures write directly to the DOM's `transform` for zero-latency tracking, 
- * while discrete changes (snap, bounce, zoom reset) are handled via React state.
- */
-export function ImageViewer() {
-  const [images, setImages] = useState<ImgItem[]>([]);
-  const [open, setOpen] = useState(false);
-  const [index, setIndex] = useState(0);
-  const [transform, setTransform] = useState<Transform>(IDENTITY); // Current image scale/pan
-
-  const rootRef = useRef<HTMLDivElement>(null);
-  const trackRef = useRef<HTMLDivElement>(null);
+export function useImageGesture({
+  images,
+  index,
+  setIndex,
+  open,
+  onClose,
+  rootRef,
+  trackRef,
+}: {
+  images: ImgItem[];
+  index: number;
+  setIndex: (i: number) => void;
+  open: boolean;
+  onClose: () => void;
+  rootRef: RefObject<HTMLDivElement | null>;
+  trackRef: RefObject<HTMLDivElement | null>;
+}) {
+  const [transform, setTransform] = useState<Transform>(IDENTITY);
   const imgRefs = useRef<(HTMLImageElement | null)[]>([]);
   const transformRef = useRef<Transform>(IDENTITY);
-  const indexRef = useRef(0);
-  const imagesRef = useRef<ImgItem[]>([]);
+  const indexRef = useRef(index);
+  const imagesRef = useRef(images);
   const animTimer = useRef<number | undefined>(undefined);
   const tapTimer = useRef<number | undefined>(undefined);
+  
   indexRef.current = index;
   imagesRef.current = images;
 
@@ -81,18 +49,20 @@ export function ImageViewer() {
     lastTap: 0,
   });
 
-  const curImg = () => imgRefs.current[indexRef.current];
+  const curImg = useCallback(() => imgRefs.current[indexRef.current], []);
 
-  const writeImg = (t: Transform) => {
+  const writeImg = useCallback((t: Transform) => {
     transformRef.current = t;
     const el = curImg();
     if (el) el.style.transform = buildTransform(t);
-  };
-  const commitImg = (t: Transform) => {
+  }, [curImg]);
+  
+  const commitImg = useCallback((t: Transform) => {
     writeImg(t);
     setTransform(t);
-  };
-  const setTrack = (i: number, offsetX = 0, offsetY = 0, animate = false) => {
+  }, [writeImg]);
+
+  const setTrack = useCallback((i: number, offsetX = 0, offsetY = 0, animate = false) => {
     const el = trackRef.current;
     if (!el) return;
     window.clearTimeout(animTimer.current);
@@ -101,83 +71,40 @@ export function ImageViewer() {
     if (animate) {
       animTimer.current = window.setTimeout(
         () => el.classList.remove("animating"),
-        320,
+        320
       );
     }
-  };
-  const resetImg = () => {
+  }, [trackRef]);
+
+  const resetImg = useCallback(() => {
     curImg()?.classList.remove("dragging");
     commitImg(IDENTITY);
-  };
-  const close = () => {
-    setOpen(false);
+  }, [curImg, commitImg]);
+
+  const close = useCallback(() => {
+    onClose();
     g.current.pointers.clear();
     g.current.pinch = false;
     g.current.axis = "none";
     window.clearTimeout(tapTimer.current);
-  };
-  const go = (dir: 1 | -1) => {
+  }, [onClose]);
+
+  const go = useCallback((dir: 1 | -1) => {
     const i = indexRef.current;
     const ni = nextIndex(i, imagesRef.current.length, dir);
     window.clearTimeout(tapTimer.current);
     resetImg();
     setIndex(ni);
-    setTrack(ni, 0, 0, true); // Animate transition to the new slide
-  };
+    setTrack(ni, 0, 0, true);
+  }, [resetImg, setIndex, setTrack]);
 
-  // `go` and `close` only depend on refs and setState (no stale closures),
-  // so we use the latest-ref pattern to allow the keyboard listener to resubscribe
-  // only when `open` changes, preventing stale callbacks and excessive resubscriptions.
-  const goRef = useRef(go);
-  const closeRef = useRef(close);
-  goRef.current = go;
-  closeRef.current = close;
-
-  // 1) Collect article images and attach click listeners to open the viewer
+  // When opened, reset transformations
   useEffect(() => {
-    const imgs = Array.from(
-      document.querySelectorAll<HTMLImageElement>("article.content img"),
-    );
-    setImages(imgs.map((img) => ({ src: img.currentSrc || img.src, alt: img.alt })));
-    const handlers = imgs.map((img, i) => {
-      const onOpen = (e: Event) => {
-        e.preventDefault(); // Prevent default navigation for linked images
-        g.current.pointers.clear();
-        transformRef.current = IDENTITY;
-        setTransform(IDENTITY);
-        setIndex(i);
-        setOpen(true);
-      };
-      img.addEventListener("click", onOpen);
-      img.style.cursor = "zoom-in";
-      return () => {
-        img.removeEventListener("click", onOpen);
-        img.style.cursor = "";
-      };
-    });
-    return () => handlers.forEach((fn) => fn());
-  }, []);
-
-  // 2) On open: lock body scroll, focus, and bind keyboard shortcuts 
-  // (Initial track position is handled by JSX to prevent flickering)
-  useEffect(() => {
-    if (!open) return;
-    const prevOverflow = document.body.style.overflow;
-    document.body.style.overflow = "hidden";
-    rootRef.current?.focus();
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") closeRef.current();
-      else if (e.key === "ArrowRight") goRef.current(1);
-      else if (e.key === "ArrowLeft") goRef.current(-1);
-    };
-    window.addEventListener("keydown", onKey);
-    return () => {
-      document.body.style.overflow = prevOverflow;
-      window.removeEventListener("keydown", onKey);
-    };
-  }, [open]);
-
-  if (!open || images.length === 0) return null;
+    if (open) {
+      g.current.pointers.clear();
+      resetImg();
+    }
+  }, [open, resetImg]);
 
   const onPointerDown = (e: ReactPointerEvent<HTMLDivElement>) => {
     if ((e.target as Element).closest('button')) return;
@@ -188,10 +115,10 @@ export function ImageViewer() {
     try {
       e.currentTarget.setPointerCapture(e.pointerId);
     } catch {
-      /* ignore */
+      console.warn("Failed to set pointer capture");
     }
     g.current.pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
-    window.clearTimeout(tapTimer.current); // Cancel pending single-tap close (might be part of a double-tap)
+    window.clearTimeout(tapTimer.current);
 
     if (g.current.pointers.size === 2) {
       g.current.pinch = true;
@@ -333,68 +260,17 @@ export function ImageViewer() {
     commitImg({ ...IDENTITY, scale: ns });
   };
 
-  return (
-    <div
-      ref={rootRef}
-      className="image-viewer"
-      role="dialog"
-      aria-modal="true"
-      aria-label="Image Preview"
-      tabIndex={-1}
-      onPointerDown={onPointerDown}
-      onPointerMove={onPointerMove}
-      onPointerUp={onPointerUp}
-      onPointerCancel={onPointerUp}
-      onWheel={onWheel}
-    >
-      <div ref={trackRef} className="image-viewer__track" style={{ transform: trackCss(index, 0, 0) }}>
-        {images.map((img, i) => (
-          <div className="image-viewer__slide" key={i}>
-            {/* The lightbox directly uses native <img> to retain full-resolution src consistency with the markdown pipeline; next/image is not suitable here */}
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              ref={(el) => {
-                imgRefs.current[i] = el;
-              }}
-              className="image-viewer__img"
-              src={img.src}
-              alt={img.alt}
-              draggable={false}
-              style={{ transform: i === index ? buildTransform(transform) : undefined }}
-            />
-          </div>
-        ))}
-      </div>
-      {images.length > 1 && (
-        <>
-          <button
-            type="button"
-            className="image-viewer__nav image-viewer__nav--prev"
-            onClick={() => go(-1)}
-            aria-label="Previous"
-          >
-            ‹
-          </button>
-          <button
-            type="button"
-            className="image-viewer__nav image-viewer__nav--next"
-            onClick={() => go(1)}
-            aria-label="Next"
-          >
-            ›
-          </button>
-          <div className="image-viewer__counter">
-            {index + 1} / {images.length}
-          </div>
-        </>
-      )}
-      <button type="button" className="image-viewer__close" onClick={close} aria-label="Close">
-        ×
-      </button>
-    </div>
-  );
-}
-
-function clamp(v: number, min: number, max: number): number {
-  return Math.min(max, Math.max(min, v));
+  return {
+    transform,
+    imgRefs,
+    handlers: {
+      onPointerDown,
+      onPointerMove,
+      onPointerUp,
+      onPointerCancel: onPointerUp,
+      onWheel,
+    },
+    go,
+    close,
+  };
 }

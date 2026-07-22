@@ -5,7 +5,7 @@ import { formatDate } from "@/lib/format";
 import { taxonomySlug } from "@/lib/taxonomy";
 import { TocSidebar } from "./TocSidebar";
 import { CodeCopyInjector } from "./CodeCopyInjector";
-import { ImageViewer } from "./ImageViewer";
+import { ImageViewer } from "./image-viewer";
 import { BackToTop } from "./BackToTop";
 import { MermaidRenderer } from "./MermaidRenderer";
 import { CalendarIcon, WordsIcon, ClockIcon } from "./icons";
@@ -86,7 +86,7 @@ export function PostLayout({
             href={`/posts/${prev.slugSegments.join("/")}/`}
             title={prev.title}
           >
-            ← prev
+            ← {prev.title}
           </Link>
         ) : (
           <span aria-hidden="true" />
@@ -97,7 +97,7 @@ export function PostLayout({
             href={`/posts/${next.slugSegments.join("/")}/`}
             title={next.title}
           >
-            next →
+            {next.title} →
           </Link>
         ) : (
           <span aria-hidden="true" />

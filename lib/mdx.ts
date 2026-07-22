@@ -14,7 +14,7 @@ import { rehypeMermaidPlaceholder } from "@/rehype/mermaid";
 import { rehypeShikiGruvbox } from "@/rehype/shiki";
 import { rehypeWrapTables } from "@/rehype/wrap-tables";
 import { rehypeA11y } from "@/rehype/a11y";
-import { expandObsidianImages } from "./obsidian-images";
+import { remarkObsidian } from "./obsidian-images";
 
 /**
  * Pure markdown render pipeline (remark -> rehype -> stringify) to HTML.
@@ -37,8 +37,6 @@ const REHYPE_SANITIZE_SCHEMA = {
 
 import { visit } from "unist-util-visit";
 import type { Plugin } from "unified";
-import type { Root } from "mdast";
-
 import type { Element, Root as HastRoot } from "hast";
 
 const rehypeReplaceImages: Plugin<[{ imageMap?: Map<string, string> }], HastRoot> = (options) => {
@@ -63,20 +61,9 @@ export async function renderMarkdown(
   source: string,
   imageMap?: Map<string, string>
 ): Promise<string> {
-  // Pre-process Obsidian legacy syntax: autolinks, image embeds, and wiki links.
-  const processed = source
-    .split(/(```[\s\S]*?```|~~~[\s\S]*?~~~|`[^`\n]+`)/)
-    .map((chunk, i) => {
-      if (i % 2 === 1) return chunk;
-      const autolinked = chunk.replace(/<(https?:\/\/[^>\s]+)>/g, "[$1]($1)");
-      return expandObsidianImages(autolinked).replace(
-        /\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g,
-        (_m, target: string, alias?: string) => alias ?? target,
-      );
-    })
-    .join("");
   const file = await unified()
     .use(remarkParse)
+    .use(remarkObsidian)
     .use(remarkGfm)
     .use(remarkMath)
     // remark-breaks: single newline to <br> to match Obsidian behavior. Place before rehype.
@@ -93,6 +80,6 @@ export async function renderMarkdown(
     .use(rehypeWrapTables)
     .use(rehypeA11y)
     .use(rehypeStringify)
-    .process(processed);
+    .process(source);
   return String(file);
 }

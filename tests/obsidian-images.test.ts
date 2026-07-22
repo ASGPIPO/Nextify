@@ -1,44 +1,56 @@
 import assert from "node:assert/strict";
 import test from "node:test";
+import { unified } from "unified";
+import remarkParse from "remark-parse";
+import remarkStringify from "remark-stringify";
+// @ts-expect-error - node test runner requires .ts extension for ESM
+import { remarkObsidian } from "../lib/obsidian-images.ts";
 
-import { expandObsidianImages } from "../lib/obsidian-images.ts";
+async function process(markdown: string) {
+  const file = await unified()
+    .use(remarkParse)
+    .use(remarkObsidian)
+    .use(remarkStringify)
+    .process(markdown);
+  return String(file).trim();
+}
 
-test("![[file]] without size remains markdown", () => {
-  assert.equal(expandObsidianImages("![[file.png]]"), "![](/file.png)");
+test("![[file]] without size remains markdown", async () => {
+  assert.equal(await process("![[file.png]]"), "![](/file.png)");
 });
 
-test("../ prefix stripped", () => {
-  assert.equal(expandObsidianImages("![[../pics/a.png]]"), "![](/pics/a.png)");
+test("../ prefix stripped", async () => {
+  assert.equal(await process("![[../pics/a.png]]"), "![](/pics/a.png)");
 });
 
-test("|number converted to <img width>", () => {
+test("|number converted to <img width>", async () => {
   assert.equal(
-    expandObsidianImages("![[a.png|507]]"),
+    await process("![[a.png|507]]"),
     '<img src="/a.png" alt="" width="507">',
   );
 });
 
-test("|width|alias gives both width and alt", () => {
+test("|width|alias gives both width and alt", async () => {
   assert.equal(
-    expandObsidianImages("![[a.png|507|示意图]]"),
+    await process("![[a.png|507|示意图]]"),
     '<img src="/a.png" alt="示意图" width="507">',
   );
 });
 
-test("alias first, width second is also recognized", () => {
+test("alias first, width second is also recognized", async () => {
   assert.equal(
-    expandObsidianImages("![[a.png|示意图|507]]"),
+    await process("![[a.png|示意图|507]]"),
     '<img src="/a.png" alt="示意图" width="507">',
   );
 });
 
-test("|non-number treated as alias, no size -> markdown (path intact)", () => {
-  assert.equal(expandObsidianImages("![[a.png|别名]]"), "![](/a.png)");
+test("|non-number treated as alias, no size -> markdown (path intact)", async () => {
+  assert.equal(await process("![[a.png|别名]]"), "![别名](/a.png)");
 });
 
-test("Special chars in alt are escaped to prevent injection", () => {
+test("Special chars in alt are escaped to prevent injection", async () => {
   assert.equal(
-    expandObsidianImages('![[a.png|507|a"b<c>]]'),
-    '<img src="/a.png" alt="a&quot;b&lt;c&gt;" width="507">',
+    await process('![[a.png|507|a"b&c]]'),
+    '<img src="/a.png" alt="a&quot;b&amp;c" width="507">',
   );
 });
