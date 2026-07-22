@@ -3,15 +3,16 @@ import Link from "next/link";
 interface PaginationProps {
   currentPage: number;
   totalPages: number;
+  basePath: string;
 }
 
-export function Pagination({ currentPage, totalPages }: PaginationProps) {
+export function Pagination({ currentPage, totalPages, basePath }: PaginationProps) {
   if (totalPages <= 1) return null;
 
   return (
     <div className="paginator">
       {currentPage > 1 ? (
-        <Link href={`?page=${currentPage - 1}`}>&larr; Previous</Link>
+        <Link href={currentPage === 2 ? basePath : `${basePath}/page/${currentPage - 1}`}>&larr; Previous</Link>
       ) : (
         <span />
       )}
@@ -19,7 +20,7 @@ export function Pagination({ currentPage, totalPages }: PaginationProps) {
         {currentPage} / {totalPages}
       </span>
       {currentPage < totalPages ? (
-        <Link href={`?page=${currentPage + 1}`}>Next &rarr;</Link>
+        <Link href={`${basePath}/page/${currentPage + 1}`}>Next &rarr;</Link>
       ) : (
         <span />
       )}

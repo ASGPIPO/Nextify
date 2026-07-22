@@ -32,10 +32,8 @@ export async function generateMetadata({
 
 export default async function CategoryPage({
   params,
-  searchParams,
 }: {
   params: Promise<{ category: string }>;
-  searchParams: Promise<{ page?: string }>;
 }) {
   const admin = await isAdmin();
   const { category } = await params;
@@ -44,8 +42,7 @@ export default async function CategoryPage({
   const term = findTaxonomyTerm(allTerms, decoded);
   if (!term) notFound();
   
-  const { page } = await searchParams;
-  const currentPage = Math.max(1, parseInt(page ?? "1", 10));
+  const currentPage = 1;
   
   const allPosts = (getAllPosts(admin)).filter((p) =>
     hasTaxonomyTerm(p.categories, decoded),
@@ -69,7 +66,7 @@ export default async function CategoryPage({
           ))}
         </ul>
       </div>
-      <Pagination currentPage={currentPage} totalPages={totalPages} />
+      <Pagination currentPage={currentPage} totalPages={totalPages} basePath={`/categories/${category}`} />
     </main>
   );
 }

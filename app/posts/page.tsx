@@ -31,13 +31,8 @@ function groupByMonth(posts: PostMeta[]): Map<string, PostMeta[]> {
 }
 
 /** Archive page: Groups posts by month and includes a search box */
-export default async function ArchivePage({
-  searchParams,
-}: {
-  searchParams: Promise<{ page?: string }>;
-}) {
-  const { page } = await searchParams;
-  const currentPage = Math.max(1, parseInt(page ?? "1", 10));
+export default async function ArchivePage() {
+  const currentPage = 1;
   
   const admin = await isAdmin();
   const allPosts = getAllPosts(admin);
@@ -97,7 +92,7 @@ export default async function ArchivePage({
         </div>
       ))}
       
-      <Pagination currentPage={currentPage} totalPages={totalPages} />
+      <Pagination currentPage={currentPage} totalPages={totalPages} basePath="/posts" />
     </main>
   );
 }
