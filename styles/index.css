@@ -1,0 +1,48 @@
+/* Home page grid layout */
+.grid-container {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  gap: 2rem;
+  align-self: center;
+  width: calc(100% - 2rem);
+  margin: 0 var(--margin);
+}
+@media (max-width: 768px) {
+  .grid-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+.sidebar h3.taxonomy {
+  margin-top: 1rem;
+}
+.sidebar h3.taxonomy a {
+  color: var(--fg);
+  text-decoration: none;
+}
+.sidebar h3.taxonomy a:visited {
+  color: var(--fg);
+}
+.sidebar h3.taxonomy a:hover {
+  color: var(--fg1);
+}
+.sidebar ul.nav-list {
+  list-style: none;
+  padding: 0.5rem;
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+  border: var(--border) solid var(--fg4);
+  border-radius: var(--radius);
+}
+.sidebar ul.nav-list li a {
+  display: block;
+  padding: 2px 12px;
+  color: var(--fg);
+  text-decoration: none;
+  transition: color 0.3s, background-color 0.3s;
+}
+.sidebar ul.nav-list li a:hover {
+  color: var(--fg1);
+  background-color: var(--bg_s);
+  border-radius: var(--radius);
+}

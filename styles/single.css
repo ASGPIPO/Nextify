@@ -1,0 +1,76 @@
+/* Article details page styling */
+
+/* Post layout adjustments */
+#main.post {
+  position: relative;
+  display: block;
+  width: 100%;
+}
+
+.post-heading {
+  text-align: center;
+}
+/* .post-title styling */
+.publish-metadata {
+  color: var(--fg);
+  font-size: large;
+  padding-top: 0.5rem;
+  margin-bottom: var(--margin);
+}
+.publish-metadata svg {
+  margin-right: 0.1em;
+  margin-left: 0.1em;
+}
+.tag {
+  background-color: var(--bg_s);
+  border-radius: var(--radius);
+  padding: 0.2em 0.3em;
+}
+.post-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  justify-content: center;
+  margin: 0 0 1.25rem;
+}
+
+/* Copy button styling */
+button.copy-button {
+  background-color: var(--bg1);
+  color: var(--fg1);
+  position: absolute;
+  top: calc((4px + var(--margin)) / 2);
+  right: calc((4px + var(--margin)) / 2);
+  opacity: 0;
+  border: none;
+  padding: 0.5rem;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+.content pre:hover button.copy-button,
+.content pre:focus-within button.copy-button,
+.content pre.revealed button.copy-button,
+button.copy-button:focus-visible {
+  opacity: 1;
+}
+button.copy-button:hover {
+  opacity: 1;
+  background-color: var(--bg);
+}
+button.copy-button svg {
+  display: block;
+}
+
+/* Back to top button */
+#back-to-top {
+  display: block;
+  width: fit-content;
+  margin: 3rem auto;
+  padding: 1rem;
+  background-color: var(--bg_s);
+  border: none;
+  border-radius: var(--radius);
+  color: var(--fg);
+  cursor: pointer;
+}

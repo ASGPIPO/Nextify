@@ -1,0 +1,248 @@
+/* ==========================================================================
+   Article Content Typography
+   ========================================================================== */
+.content .katex,
+.content .MathJax {
+  font-size: 100% !important;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+.darkmode .content .katex,
+.darkmode .content .MathJax {
+  color: var(--fg);
+}
+
+.content :last-child {
+  margin-bottom: 0;
+}
+
+.content a {
+  text-decoration: underline;
+}
+.content a:hover {
+  text-decoration: none;
+}
+.content a.footnote-ref {
+  text-decoration: none;
+}
+.content a.footnote-ref::before {
+  content: "[";
+}
+.content a.footnote-ref::after {
+  content: "]";
+}
+
+.content blockquote {
+  border-left: var(--orange) 3px solid;
+  color: var(--fg4);
+  font-style: italic;
+  padding: 0.75rem 1.5rem;
+  margin-block: 1.5rem;
+  background-color: var(--bg_s);
+  border-radius: 0 6px 6px 0;
+  box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.02);
+}
+.content blockquote blockquote {
+  background-color: var(--bg1);
+}
+
+.content pre {
+  background-color: var(--bg_s) !important;
+  border: 1px solid var(--bg2);
+  border-radius: var(--radius);
+  font-family: var(--font-lmmono), Consolas, Monaco, ui-monospace, monospace;
+  font-size: 0.85em; /* Reduce font size for better density */
+  line-height: 1.45; /* Compact code line height */
+  position: relative;
+  overflow-x: auto;
+  overflow-y: auto;
+  max-height: min(68vh, 1000px);
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  padding: 0.875rem 1rem; /* Reduce padding */
+}
+.content pre::-webkit-scrollbar-corner {
+  display: none;
+}
+.content pre.shiki,
+.content pre.shiki span {
+  color: var(--shiki-light);
+  font-style: var(--shiki-light-font-style);
+  font-weight: var(--shiki-light-font-weight);
+  text-decoration: var(--shiki-light-text-decoration);
+}
+.darkmode .content pre.shiki,
+.darkmode .content pre.shiki span {
+  color: var(--shiki-dark);
+  font-style: var(--shiki-dark-font-style);
+  font-weight: var(--shiki-dark-font-weight);
+  text-decoration: var(--shiki-dark-text-decoration);
+}
+.content pre code {
+  padding: 0;
+}
+.content code {
+  background-color: var(--bg_s);
+  border-radius: var(--radius);
+  font-family: var(--font-lmmono), Courier, monospace;
+  padding: 0 0.2rem;
+}
+.content mark {
+  background-color: var(--bg_s);
+  color: var(--fg1);
+  border-radius: var(--radius);
+  padding: 0 0.2rem;
+}
+.content kbd {
+  background-color: var(--bg_s);
+  color: var(--fg1);
+  border-radius: var(--radius);
+}
+
+/* Outer wrapper for tables to allow horizontal scrolling */
+.content .table-wrapper {
+  overflow-x: auto;
+  margin-bottom: var(--margin);
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  border: 1px solid var(--bg2);
+}
+.darkmode .content .table-wrapper {
+  box-shadow: 0 1px 3px rgba(0,0,0,0.5);
+}
+.content table {
+  margin: 0;
+  width: 100%;
+  background-color: var(--bg);
+  border-collapse: collapse;
+  border: none;
+}
+.content table td,
+.content table th {
+  border-bottom: 1px solid var(--bg2);
+  padding: 0.75rem 1rem;
+}
+.content table th {
+  background-color: var(--bg_s);
+  font-weight: bold;
+  text-align: left;
+}
+.content table tbody tr:nth-child(even) {
+  background-color: var(--bg_s);
+}
+.content table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.content ol,
+.content ul {
+  margin-left: 1.5rem;
+  line-height: 1.75;
+}
+.content dt {
+  font-weight: bold;
+}
+.content dd {
+  margin-left: var(--margin);
+}
+
+/* Bottom margin for block elements */
+.content blockquote,
+.content p,
+.content pre,
+.content ol,
+.content ul,
+.content dl,
+.content video {
+  margin-bottom: 1.5rem;
+}
+
+.content h1,
+.content h2,
+.content h3,
+.content h4,
+.content h5,
+.content h6 {
+  line-height: 1.4;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+/* Golden ratio font size */
+.content h1 {
+  font-size: calc(var(--f) * 2.618); /* f * phi² */
+}
+.content h2 {
+  font-size: calc(var(--f) * 2.058); /* f * phi^1.5 */
+}
+.content h3 {
+  font-size: calc(var(--f) * 1.618); /* f * phi */
+}
+.content h4 {
+  font-size: calc(var(--f) * 1.272); /* f * sqrt(phi) */
+}
+.content h5 {
+  font-size: var(--f);
+}
+.content h6 {
+  font-size: calc(var(--f) * 0.786); /* f / sqrt(phi) */
+}
+
+.content img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+.darkmode .content img {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.5);
+}
+
+.content p {
+  /* Use align start for proper CJK typography */
+  line-height: 1.75;
+}
+
+/* Restore standard bold weight */
+.content strong.chinese {
+  font-weight: bold;
+}
+
+/* Numbered subtitles */
+.content.numbered-subtitles {
+  counter-reset: section-h2;
+}
+.content.numbered-subtitles h2 {
+  counter-reset: section-h3;
+}
+.content.numbered-subtitles h2::before {
+  counter-increment: section-h2;
+  content: counter(section-h2) " ";
+}
+.content.numbered-subtitles h3 {
+  counter-reset: section-h4;
+}
+.content.numbered-subtitles h3::before {
+  counter-increment: section-h3;
+  content: counter(section-h2) "." counter(section-h3) " ";
+}
+.content.numbered-subtitles h4 {
+  counter-reset: section-h5;
+}
+.content.numbered-subtitles h4::before {
+  counter-increment: section-h4;
+  content: counter(section-h2) "." counter(section-h3) "." counter(section-h4) " ";
+}
+.content.numbered-subtitles h5 {
+  counter-reset: section-h6;
+}
+.content.numbered-subtitles h5::before {
+  counter-increment: section-h5;
+  content: counter(section-h2) "." counter(section-h3) "." counter(section-h4) "."
+    counter(section-h5) " ";
+}
+.content.numbered-subtitles h6::before {
+  counter-increment: section-h6;
+  content: counter(section-h2) "." counter(section-h3) "." counter(section-h4) "."
+    counter(section-h5) "." counter(section-h6) " ";
+}

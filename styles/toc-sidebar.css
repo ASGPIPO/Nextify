@@ -1,0 +1,175 @@
+/* TOC Sidebar */
+.toc-sidebar {
+  display: block;
+  background-color: var(--bg);
+  border: 1px solid var(--bg2);
+  border-radius: 2rem;
+  box-shadow: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.08);
+  margin: 0 auto 2rem;
+  max-width: 38rem;
+  overflow-wrap: anywhere;
+  padding: 0.75rem 1.25rem;
+  position: sticky;
+  top: 1rem;
+  width: min(100%, 38rem);
+  z-index: 20;
+}
+
+.toc-sidebar .toc-toggle {
+  appearance: none;
+  align-items: center;
+  background: none;
+  border: 0;
+  color: var(--fg1);
+  cursor: pointer;
+  display: flex;
+  font: inherit;
+  font-size: 1rem;
+  font-weight: bold;
+  justify-content: space-between;
+  letter-spacing: 0;
+  line-height: 1.3;
+  padding: 0;
+  text-align: left;
+  width: 100%;
+}
+.toc-sidebar .toc-toggle::after {
+  color: var(--fg4);
+  content: "◂";
+  flex: 0 0 auto;
+  font-size: 0.8em;
+  margin-left: 1rem;
+  transition: transform 0.2s ease-in-out;
+}
+.toc-sidebar nav#TableOfContents {
+  /* Use left border as track */
+  border-left: 1px solid var(--bg2);
+  margin-top: 0.5rem;
+  overscroll-behavior: contain;
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+  position: relative;
+  scrollbar-gutter: stable;
+}
+.toc-sidebar nav#TableOfContents ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.toc-sidebar nav#TableOfContents li {
+  margin-bottom: 0.2rem;
+}
+.toc-sidebar nav#TableOfContents ul ul {
+  margin: 0.2rem 0 0.2rem 1rem;
+}
+.toc-sidebar nav#TableOfContents a {
+  /* Overlap the 1px track via negative margin */
+  border-left: 2px solid transparent;
+  margin-left: -1px;
+  color: var(--fg4);
+  display: block;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  padding: 0.15rem 0 0.15rem 1rem;
+  text-decoration: none;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+.toc-sidebar nav#TableOfContents a:hover {
+  border-left-color: var(--bg2);
+  color: var(--fg1);
+}
+.toc-sidebar nav#TableOfContents a.active {
+  background: transparent;
+  border-left-color: var(--orange);
+  color: var(--orange);
+  font-weight: 600;
+}
+.toc-sidebar.open {
+  border-radius: 1rem;
+}
+.toc-sidebar.open .toc-toggle::after {
+  transform: rotate(-90deg);
+}
+
+/* Mobile (<=1279px): Collapsed */
+@media screen and (max-width: 1279px) {
+  .toc-sidebar nav#TableOfContents {
+    display: none;
+    max-height: min(60vh, calc(100vh - 10rem));
+    overflow-y: auto;
+    padding-right: 0.35rem;
+    border-left: none;
+    border-top: 1px solid var(--bg2);
+  }
+  .toc-sidebar nav#TableOfContents a {
+    margin-left: 0;
+  }
+  .toc-sidebar.open nav#TableOfContents {
+    display: block;
+  }
+  .darkmode .toc-sidebar {
+    box-shadow: 0 0.25rem 0.75rem rgba(255, 255, 255, 0.1);
+  }
+}
+
+/* Desktop (>=1280px): float right */
+@media screen and (min-width: 1280px) {
+  .toc-sidebar {
+    --toc-width: 15rem;
+    --toc-offset: 6rem; /* Increase gap to prevent visual clutter */
+    --toc-scrollbar-cover-duration: 0.28s;
+    --toc-scrollbar-cover-easing: cubic-bezier(0.22, 1, 0.36, 1);
+    background-color: transparent;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    float: right;
+    margin: -3.5rem calc(var(--toc-width) * -1 - var(--toc-offset)) 1.5rem var(--toc-offset);
+    max-height: none;
+    max-width: none;
+    overflow: visible;
+    padding: 0;
+    position: sticky;
+    top: 2rem;
+    width: var(--toc-width);
+    z-index: 10;
+  }
+  .toc-sidebar .toc-toggle {
+    color: var(--fg4);
+    cursor: default;
+    margin-bottom: 0.75rem;
+    pointer-events: none;
+    text-transform: uppercase;
+  }
+  .toc-sidebar .toc-toggle::after {
+    content: "";
+    margin-left: 0;
+  }
+  .toc-sidebar nav#TableOfContents {
+    border-top: 0;
+    display: block;
+    margin-top: 0;
+    max-height: min(66vh, calc(100vh - 6rem));
+    overflow-y: auto;
+    padding-right: 0.35rem;
+    padding-top: 0;
+  }
+  .toc-sidebar::after {
+    background-color: var(--bg);
+    bottom: 0;
+    content: "";
+    pointer-events: none;
+    position: absolute;
+    right: 0;
+    top: 2.1rem;
+    transition: opacity var(--toc-scrollbar-cover-duration)
+      var(--toc-scrollbar-cover-easing);
+    width: 8px;
+    will-change: opacity;
+    z-index: 1;
+  }
+  .toc-sidebar.is-toc-scrolling::after {
+    opacity: 0;
+    transition-duration: 0.18s;
+  }
+}
