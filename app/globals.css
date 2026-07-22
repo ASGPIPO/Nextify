@@ -94,6 +94,7 @@ html {
   background-color: var(--bg);
   color: var(--fg1);
   transition: background-color 0.2s ease, color 0.2s ease;
+  scroll-behavior: smooth;
 }
 
 body {
