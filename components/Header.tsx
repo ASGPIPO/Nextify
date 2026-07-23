@@ -2,6 +2,7 @@ import type { ComponentType } from "react";
 import Link from "next/link";
 import { DarkModeToggle } from "./DarkModeToggle";
 import { BlogIcon, RssIcon, GitHubIcon } from "./icons";
+import { SearchModal } from "./SearchModal";
 
 import { siteConfig } from "@/blog.config";
 
@@ -49,6 +50,7 @@ export function Header({ title }: { title: string }) {
             </span>
           ))}
         </nav>
+        <SearchModal />
       </header>
       {/* <hr class="head-rule"> must be a sibling of </header> to span full width */}
       <hr className="head-rule" />

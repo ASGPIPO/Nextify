@@ -7,6 +7,7 @@ import "../styles/toc-sidebar.css";
 import "../styles/index.css";
 import "../styles/list.css";
 import "../styles/image-viewer.css";
+import "../styles/search.css";
 import { Providers } from "@/components/ThemeProvider";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
