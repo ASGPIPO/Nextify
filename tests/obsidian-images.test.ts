@@ -32,20 +32,20 @@ test("|number converted to <img width>", async () => {
 
 test("|width|alias gives both width and alt", async () => {
   assert.equal(
-    await process("![[a.png|507|示意图]]"),
-    '<img src="/a.png" alt="示意图" width="507">',
+    await process("![[a.png|507|Diagram]]"),
+    '<img src="/a.png" alt="Diagram" width="507">',
   );
 });
 
 test("alias first, width second is also recognized", async () => {
   assert.equal(
-    await process("![[a.png|示意图|507]]"),
-    '<img src="/a.png" alt="示意图" width="507">',
+    await process("![[a.png|Diagram|507]]"),
+    '<img src="/a.png" alt="Diagram" width="507">',
   );
 });
 
 test("|non-number treated as alias, no size -> markdown (path intact)", async () => {
-  assert.equal(await process("![[a.png|别名]]"), "![别名](/a.png)");
+  assert.equal(await process("![[a.png|Alias]]"), "![Alias](/a.png)");
 });
 
 test("Special chars in alt are escaped to prevent injection", async () => {

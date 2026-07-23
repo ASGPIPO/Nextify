@@ -6,7 +6,7 @@ import { slugify as trSlugify } from "transliteration";
  * ASCII URLs are safer for Next.js catch-all routes during static export and better for SEO.
  * Example: 'JAVA/Concurrency/volatile & synchronized.md'
  *          -> 'java/concurrency/volatile-synchronized'
- *          '列表.md' -> 'lie-biao'
+ *          'list.md' -> 'list'
  */
 export function fileToSlug(relPath: string): string {
   return relPath
