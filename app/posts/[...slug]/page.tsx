@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import type { Metadata, ResolvingMetadata } from "next";
-import { getAllPosts, getPostBySlug, getAdjacentPosts } from "@/lib/content";
+import { getAllPosts, getPostBySlug } from "@/lib/content";
 import { readingTime } from "@/lib/format";
 import { PostLayout } from "@/components/PostLayout";
 import { isAdmin } from "@/lib/auth";
@@ -35,15 +35,15 @@ export default async function PostPage({
   
   // HTML is pre-rendered at build time (see scripts/build-content.ts)
   const html = post.html;
-  const { prev, next } = getAdjacentPosts(slug, admin);
   // Words are counted at build time to avoid including raw markdown in bundle
   return (
     <PostLayout
       post={{ title: post.title, date: post.date, tags: post.tags }}
+      slug={slug.join("/")}
       words={post.words}
       readingMins={readingTime(post.words)}
-      prev={prev}
-      next={next}
+      prev={post.prev ?? null}
+      next={post.next ?? null}
       toc={post.toc}
       html={html}
     />

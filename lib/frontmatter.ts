@@ -16,6 +16,7 @@ export const FrontmatterSchema = z.object({
   tags: z.array(z.string()).default([]),
   categories: z.array(z.string()).default([]),
   isPrivate: z.boolean().default(false),
+  isDraft: z.boolean().default(false),
 });
 
 export type Frontmatter = z.infer<typeof FrontmatterSchema>;

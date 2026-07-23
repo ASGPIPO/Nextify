@@ -4,21 +4,23 @@ import type { TocItem } from "@/lib/toc";
 import { formatDate } from "@/lib/format";
 import { taxonomySlug } from "@/lib/taxonomy";
 import { TocSidebar } from "./TocSidebar";
-import { CodeCopyInjector } from "./CodeCopyInjector";
+import { CodeCopyWrapper } from "./CodeCopyWrapper";
 import { ImageViewer } from "./image-viewer";
 import { BackToTop } from "./BackToTop";
 import { MermaidRenderer } from "./MermaidRenderer";
 import { CalendarIcon, WordsIcon, ClockIcon } from "./icons";
+import { HashScroll } from "./HashScroll";
 import dynamic from "next/dynamic";
 
 const MathStyles = dynamic(() => import("./MathStyles").then((mod) => mod.MathStyles));
 
 interface PostLayoutProps {
   post: { title: string; date: string; tags: string[]; hasMath?: boolean };
+  slug: string;
   words: number;
   readingMins: number;
-  prev: PostMeta | null;
-  next: PostMeta | null;
+  prev: { slug: string; title: string } | null;
+  next: { slug: string; title: string } | null;
   toc: TocItem[];
   html: string;
 }
@@ -26,6 +28,7 @@ interface PostLayoutProps {
 /** Post layout */
 export function PostLayout({
   post,
+  slug,
   words,
   readingMins,
   prev,
@@ -35,6 +38,7 @@ export function PostLayout({
 }: PostLayoutProps) {
   return (
     <main id="main" className="post">
+      <HashScroll key={slug} />
       <div className="post-heading">
         <h1 className="post-title">{post.title}</h1>
         <div className="publish-metadata">
@@ -69,13 +73,15 @@ export function PostLayout({
       {/* Load KaTeX CSS dynamically only if the post contains math */}
       {post.hasMath && <MathStyles />}
 
-      <article
-        className="content numbered-subtitles"
-        dangerouslySetInnerHTML={{ __html: html }}
-      />
+      <CodeCopyWrapper>
+        <article
+          className="content numbered-subtitles"
+          dangerouslySetInnerHTML={{ __html: html }}
+          suppressHydrationWarning
+        />
+      </CodeCopyWrapper>
 
       <BackToTop />
-      <CodeCopyInjector />
       <ImageViewer />
       <MermaidRenderer />
 
@@ -83,7 +89,7 @@ export function PostLayout({
         {prev ? (
           <Link
             className="link"
-            href={`/posts/${prev.slugSegments.join("/")}/`}
+            href={`/posts/${prev.slug}/`}
             title={prev.title}
           >
             ← {prev.title}
@@ -94,7 +100,7 @@ export function PostLayout({
         {next ? (
           <Link
             className="link"
-            href={`/posts/${next.slugSegments.join("/")}/`}
+            href={`/posts/${next.slug}/`}
             title={next.title}
           >
             {next.title} →

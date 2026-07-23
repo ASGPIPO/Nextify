@@ -1,4 +1,4 @@
-import { POSTS, INDEX_TOP_HTML, INDEX_BOTTOM_HTML, INDEX_FRONTMATTER, type RawPost } from "../.content-cache/posts-data";
+import { POSTS, INDEX_TOP_HTML, INDEX_BOTTOM_HTML, INDEX_FRONTMATTER, type RawPost, type PostNav } from "../.content-cache/posts-data";
 import { type Frontmatter } from "./frontmatter";
 import { type TocItem } from "./toc";
 import {
@@ -27,6 +27,8 @@ export interface Post extends PostMeta {
   toc: TocItem[];
   /** Pre-rendered HTML from build time */
   html: string;
+  prev?: PostNav | null;
+  next?: PostNav | null;
 }
 
 function toPostMeta(p: RawPost): PostMeta {
@@ -70,25 +72,12 @@ export function getPostBySlug(
     hasMath: found.hasMath,
     toc: found.toc,
     html: found.html,
+    prev: found.prev,
+    next: found.next,
   };
 }
 
-/**
- * Get neighbors by date. Latest is 0: prev is idx+1, next is idx-1.
- */
-export function getAdjacentPosts(
-  slugSegments: string[],
-  includePrivate: boolean = false,
-): { prev: PostMeta | null; next: PostMeta | null } {
-  const posts = getAllPosts(includePrivate);
-  const slug = slugSegments.join("/").toLowerCase();
-  const idx = posts.findIndex((p) => p.slug === slug);
-  if (idx === -1) return { prev: null, next: null };
-  return {
-    prev: idx < posts.length - 1 ? posts[idx + 1] : null,
-    next: idx > 0 ? posts[idx - 1] : null,
-  };
-}
+
 
 export function getTags(
   includePrivate: boolean = false,
