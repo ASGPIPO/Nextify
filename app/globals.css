@@ -1,3 +1,7 @@
+@import 'remark-github-alerts/styles/github-colors-light.css';
+@import 'remark-github-alerts/styles/github-colors-dark-media.css';
+@import 'remark-github-alerts/styles/github-base.css';
+
 /* ==========================================================================
    Gruvbox Color Theme
    ========================================================================== */
@@ -360,4 +364,48 @@ main {
 #svg-pan-zoom-reset-pan-zoom .svg-pan-zoom-control-background {
   rx: 15px;
   ry: 15px;
+}
+
+/* Code block wrapper (enables absolute positioning of copy button) */
+.code-wrapper {
+  position: relative;
+}
+
+/* Code block copy button */
+button.copy-button {
+  background-color: var(--bg1);
+  color: var(--fg1);
+  position: absolute;
+  top: calc((4px + var(--margin)) / 2);
+  right: calc((4px + var(--margin)) / 2);
+  opacity: 0;
+  border: none;
+  padding: 0.5rem;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: opacity 0.2s;
+  z-index: 10;
+}
+.code-wrapper:hover button.copy-button,
+.code-wrapper:focus-within button.copy-button,
+.code-wrapper.revealed button.copy-button,
+button.copy-button:focus-visible {
+  opacity: 1;
+}
+button.copy-button:hover {
+  opacity: 1;
+  background-color: var(--bg);
+}
+button.copy-button svg {
+  display: block;
+}
+
+/* Search result highlight style */
+mark.search-match {
+  background-color: transparent;
+  color: var(--orange);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--orange-dim);
+  text-decoration-thickness: 2px;
 }
