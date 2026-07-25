@@ -1,12 +1,7 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
-import "../styles/content.css";
-import "../styles/single.css";
-import "../styles/toc-sidebar.css";
-import "../styles/index.css";
 import "../styles/list.css";
-import "../styles/image-viewer.css";
 import "../styles/search.css";
 import { Providers } from "@/components/ThemeProvider";
 import { Header } from "@/components/Header";

@@ -10,6 +10,9 @@ import { BackToTop } from "./BackToTop";
 import { MermaidRenderer } from "./MermaidRenderer";
 import { CalendarIcon, WordsIcon, ClockIcon } from "./icons";
 import { HashScroll } from "./HashScroll";
+import "@/styles/content.css";
+import "@/styles/single.css";
+import "@/styles/toc-sidebar.css";
 import dynamic from "next/dynamic";
 
 const MathStyles = dynamic(() => import("./MathStyles").then((mod) => mod.MathStyles));

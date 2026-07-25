@@ -3,6 +3,7 @@ import { getIndexHtmls, getAllPosts } from "@/lib/content";
 import { isAdmin } from "@/lib/auth";
 import Link from "next/link";
 import { formatDate } from "@/lib/format";
+import "@/styles/index.css";
 
 
 

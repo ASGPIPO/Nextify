@@ -34,32 +34,51 @@
   margin: 0 0 1.25rem;
 }
 
-/* Copy button styling */
-button.copy-button {
-  background-color: var(--bg1);
-  color: var(--fg1);
-  position: absolute;
-  top: calc((4px + var(--margin)) / 2);
-  right: calc((4px + var(--margin)) / 2);
-  opacity: 0;
-  border: none;
-  padding: 0.5rem;
+/* Mermaid diagram container + svg-pan-zoom controls (post-only: MermaidRenderer
+   lives only in PostLayout, so these never render elsewhere) */
+.mermaid {
+  display: block; /* Removed flex since svg-pan-zoom manages SVG size and positioning */
+  margin: 1.5rem 0;
+  width: 100%;
+  height: 500px;
+  max-height: 70vh;
+  background-color: var(--bg_s);
   border-radius: var(--radius);
-  cursor: pointer;
-  transition: opacity 0.2s;
+  border: 1px solid var(--bg2);
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  overflow: hidden;
+  position: relative; /* Ensure controls are positioned correctly */
 }
-.content pre:hover button.copy-button,
-.content pre:focus-within button.copy-button,
-.content pre.revealed button.copy-button,
-button.copy-button:focus-visible {
-  opacity: 1;
+.darkmode .mermaid {
+  box-shadow: 0 1px 3px rgba(0,0,0,0.5);
 }
-button.copy-button:hover {
-  opacity: 1;
-  background-color: var(--bg);
+
+/* Customize svg-pan-zoom controls */
+.svg-pan-zoom-control-background {
+  fill: var(--bg1) !important;
 }
-button.copy-button svg {
-  display: block;
+.darkmode .svg-pan-zoom-control-background {
+  fill: var(--bg2) !important;
+}
+.svg-pan-zoom-control-element {
+  fill: var(--fg1) !important;
+}
+.svg-pan-zoom-control:hover .svg-pan-zoom-control-background {
+  fill: var(--bg3) !important;
+}
+
+/* Because the SVG controls are scaled via transform (0.015 for +/- and 0.4 for reset),
+   we must calculate the local rx value to achieve exactly 6px visual border radius.
+   zoom in/out scale: 0.015 -> 6 / 0.015 = 400
+   reset scale: 0.4 -> 6 / 0.4 = 15 */
+#svg-pan-zoom-zoom-in .svg-pan-zoom-control-background,
+#svg-pan-zoom-zoom-out .svg-pan-zoom-control-background {
+  rx: 400px;
+  ry: 400px;
+}
+#svg-pan-zoom-reset-pan-zoom .svg-pan-zoom-control-background {
+  rx: 15px;
+  ry: 15px;
 }
 
 /* Back to top button */
