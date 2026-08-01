@@ -1,4 +1,5 @@
 import { visit } from "unist-util-visit";
+import type { Root, Element, ElementContent } from "hast";
 
 /**
  * This plugin matches `<strong>(\p{Han}+?)</strong>` and adds `class="chinese"`
@@ -8,12 +9,12 @@ import { visit } from "unist-util-visit";
 const HAN_ONLY = /^\p{Script=Han}+$/u;
 
 export function rehypeChineseStrong() {
-  return (tree: any) => {
-    visit(tree, "element", (node: any) => {
+  return (tree: Root) => {
+    visit(tree, "element", (node: Element) => {
       if (node.tagName !== "strong") return;
       const text = (node.children || [])
-        .filter((c: any) => c.type === "text")
-        .map((c: any) => c.value)
+        .filter((c: ElementContent) => c.type === "text")
+        .map((c: ElementContent) => ("value" in c ? c.value : ""))
         .join("");
       if (!HAN_ONLY.test(text)) return;
       const existing = node.properties?.className;

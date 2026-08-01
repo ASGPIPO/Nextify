@@ -1,7 +1,10 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
+  // OpenNext (Cloudflare Workers) 部署配置。替代原 next-on-pages 的 wrangler.toml。
+  // Workers 模式 + Node.js 运行时(nodejs_compat),使 /posts/[...slug] 的渲染管线
+  // (rehype-raw 等需 DOMParser)能在 Workers 上跑——这是弃用 next-on-pages 的根因。
   "main": ".open-next/worker.js",
-  "name": "Nextify",
+  "name": "nextify",
   "compatibility_date": "2024-09-23",
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
   "assets": {
@@ -10,13 +13,16 @@
   },
   "services": [
     {
+      // 自引用 service binding,service 名须与 worker name 一致(供缓存/revalidation 用)
       "binding": "WORKER_SELF_REFERENCE",
       "service": "nextify"
     }
   ],
   "vars": {
-    "ADMIN_EMAILS": "your-email@example.com",
-    "CF_ACCESS_AUD": "your-cf-access-aud",
-    "TEAM_DOMAIN": "your-team-domain"
+    // Auth config is provided as Cloudflare Worker Secrets (NOT committed):
+    //   wrangler secret put ADMIN_EMAILS
+    //   wrangler secret put CF_ACCESS_AUD
+    //   wrangler secret put TEAM_DOMAIN
+    // Local dev: copy .dev.vars.example → .dev.vars
   }
 }

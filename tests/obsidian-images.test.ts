@@ -3,7 +3,6 @@ import test from "node:test";
 import { unified } from "unified";
 import remarkParse from "remark-parse";
 import remarkStringify from "remark-stringify";
-// @ts-expect-error - node test runner requires .ts extension for ESM
 import { remarkObsidian } from "../lib/obsidian-images.ts";
 
 async function process(markdown: string) {

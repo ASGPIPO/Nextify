@@ -97,7 +97,7 @@ export const rehypeA11y: Plugin<[], HastRoot> = () => {
                   node.properties.height = String(dimensions.height);
                 }
               }
-            } catch (e) {
+            } catch {
               // Skip if file doesn't exist
             }
           }

@@ -1,5 +1,5 @@
 "use client";
-import MiniSearch from "minisearch";
+import type MiniSearch from "minisearch";
 import { useEffect, useState, useRef } from "react";
 import { useRouter } from "next/navigation";
 
@@ -39,12 +39,13 @@ export function SearchModal() {
   // Lazy load search index
   useEffect(() => {
     if (!open || indexRef.current) return;
-    fetch("/search-index.json")
-      .then(r => r.text())
-      .then(rawText => {
-        const idx = MiniSearch.loadJSON(rawText, searchOptions);
-        indexRef.current = idx as unknown as MiniSearch<SearchResult>;
-      });
+    Promise.all([
+      fetch("/search-index.json").then(r => r.text()),
+      import("minisearch").then(mod => mod.default)
+    ]).then(([rawText, MiniSearchClass]) => {
+      const idx = MiniSearchClass.loadJSON(rawText, searchOptions);
+      indexRef.current = idx as unknown as MiniSearch<SearchResult>;
+    });
   }, [open]);
 
   // Debounced search

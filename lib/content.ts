@@ -1,6 +1,7 @@
 import { POSTS, INDEX_TOP_HTML, INDEX_BOTTOM_HTML, INDEX_FRONTMATTER, type RawPost, type PostNav } from "../.content-cache/posts-data";
 import { type Frontmatter } from "./frontmatter";
 import { type TocItem } from "./toc";
+import { isPublic } from "./content-types";
 import {
   collectTaxonomyTerms,
   type TaxonomyTerm,
@@ -53,7 +54,8 @@ export function getAllPosts(
 ): PostMeta[] {
   return includePrivate
     ? SORTED_POSTS
-    : SORTED_POSTS.filter((p) => !p.isPrivate);
+    // Default to completely hiding draft posts when not admin, similar to isPrivate.
+    : SORTED_POSTS.filter((p) => isPublic(p));
 }
 
 export function getPostBySlug(
@@ -63,7 +65,8 @@ export function getPostBySlug(
   const target = slugSegments.join("/").toLowerCase();
   const found = POST_MAP.get(target);
   if (!found) return null;
-  if (!includePrivate && found.frontmatter.isPrivate) return null;
+  // Default to completely hiding draft posts when not admin, similar to isPrivate.
+  if (!includePrivate && !isPublic(found.frontmatter)) return null;
   return {
     ...found.frontmatter,
     slug: found.slug,

@@ -9,7 +9,6 @@ const SUN_MOON_PATH =
 export function DarkModeToggle() {
   const { resolvedTheme, setTheme } = useTheme();
   const [mounted, setMounted] = useState(false);
-  // eslint-disable-next-line
   useEffect(() => setMounted(true), []);
 
   // Do not render icon on first paint to avoid hydration mismatch with next-themes

@@ -11,12 +11,16 @@
  * with zero logic duplication. Triggered by: npm prebuild/predev, and explicitly via build:cf.
  */
 import fs from "node:fs/promises";
+import type { Dirent } from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
 import { parseFrontmatter } from "../lib/frontmatter";
 import { fileToSlug } from "../lib/slugify";
 import { renderMarkdown, renderMarkdownWithMeta } from "../lib/mdx";
 import type { SearchSection } from "../lib/mdx";
+import type { RawPost } from "../lib/content-types";
+import { isPublic } from "../lib/content-types";
+import type { TocItem } from "../lib/toc";
 import { countWords } from "../lib/format";
 import matter from "gray-matter";
 import sharp from "sharp";
@@ -31,7 +35,14 @@ const OUT_DIR = path.join(process.cwd(), ".content-cache");
 const OUT_FILE = path.join(OUT_DIR, "posts-data.ts");
 
 async function walkMd(dir: string): Promise<string[]> {
-  const entries = await fs.readdir(dir, { withFileTypes: true });
+  let entries: Dirent[];
+  try {
+    entries = await fs.readdir(dir, { withFileTypes: true });
+  } catch (e) {
+    // Tolerate a missing content dir (e.g. an empty template checkout).
+    if (e instanceof Error && (e as NodeJS.ErrnoException).code === "ENOENT") return [];
+    throw e;
+  }
   const files = await Promise.all(
     entries.map(async (entry) => {
       const full = path.join(dir, entry.name);
@@ -56,101 +67,203 @@ async function walkFiles(dir: string): Promise<string[]> {
   return files.flat();
 }
 
-// Formats to convert to webp
+async function runWithConcurrency<T>(
+  items: T[],
+  limit: number,
+  fn: (item: T) => Promise<void>,
+): Promise<void> {
+  let cursor = 0;
+  const workers = Array.from({ length: Math.min(limit, items.length) }, async () => {
+    while (cursor < items.length) {
+      const i = cursor++;
+      await fn(items[i]);
+    }
+  });
+  await Promise.all(workers);
+}
+
+// Image pipeline concurrency. AVIF encoding is CPU-bound; serializing it is the
+// bottleneck on image-heavy blogs. Tunable via env, defaults to 4.
+const IMAGE_CONCURRENCY = Math.max(
+  1,
+  Number(process.env.IMAGE_BUILD_CONCURRENCY) || 4,
+);
+
+// Formats to convert to avif
 const CONVERTIBLE_EXTS = new Set([".png", ".jpg", ".jpeg"]);
+
+// Bump when the markdown render pipeline (plugins/themes) changes, to bust the MD cache.
+const MD_CACHE_VERSION = "1";
 
 /**
  * Process and hash images for production.
  */
 async function hashAndCopyImages(): Promise<Map<string, string>> {
   const imageMap = new Map<string, string>();
-  await fs.rm(PUBLIC_PICS_DIR, { recursive: true, force: true });
   await fs.mkdir(PUBLIC_PICS_DIR, { recursive: true });
+  const validOutputFiles = new Set<string>();
 
   let converted = 0;
+  let cached = 0;
+  let fallback = 0;
+
   try {
     const files = await walkFiles(CONTENT_PICS_DIR);
-    for (const fullPath of files) {
+    // imageMap / validOutputFiles / counters are safe under concurrency:
+    // JS is single-threaded, so the synchronous ops between awaits are atomic.
+    await runWithConcurrency(files, IMAGE_CONCURRENCY, async (fullPath) => {
       const buf = await fs.readFile(fullPath);
       const hash = crypto.createHash("sha256").update(buf).digest("hex").substring(0, 16);
       const ext = path.extname(fullPath).toLowerCase();
 
-      let outBuf: Uint8Array = buf;
       let outExt = ext;
-      if (CONVERTIBLE_EXTS.has(ext)) {
-        try {
-          outBuf = await sharp(buf).webp({ quality: 82 }).toBuffer();
-          outExt = ".webp";
-          converted++;
-        } catch {
-          // Fallback to raw copy on failure
-          outBuf = buf;
-          outExt = ext;
+      if (CONVERTIBLE_EXTS.has(ext)) outExt = ".avif";
+      let newName = `${hash}${outExt}`;
+      let destPath = path.join(PUBLIC_PICS_DIR, newName);
+
+      let exists = false;
+      try {
+        await fs.access(destPath);
+        exists = true;
+      } catch {}
+
+      if (exists) {
+        cached++;
+        validOutputFiles.add(newName);
+      } else {
+        let outBuf: Uint8Array = buf;
+        if (CONVERTIBLE_EXTS.has(ext)) {
+          try {
+            outBuf = await sharp(buf).avif({ effort: 4 }).toBuffer();
+            converted++;
+          } catch {
+            // Fallback to raw copy on failure
+            outBuf = buf;
+            outExt = ext;
+            newName = `${hash}${ext}`;
+            destPath = path.join(PUBLIC_PICS_DIR, newName);
+            fallback++;
+          }
+        } else {
+          fallback++;
         }
+        await fs.writeFile(destPath, outBuf);
+        validOutputFiles.add(newName);
       }
-      const newName = `${hash}${outExt}`;
-      await fs.writeFile(path.join(PUBLIC_PICS_DIR, newName), outBuf);
 
       const relPath = path.relative(CONTENT_PICS_DIR, fullPath);
       // Normalize path separators
       const normalizedRelPath = relPath.split(path.sep).join('/');
       imageMap.set(`pics/${normalizedRelPath}`, `pics/${newName}`);
+    });
+
+    // Cleanup orphan files
+    const existingFiles = await fs.readdir(PUBLIC_PICS_DIR);
+    for (const f of existingFiles) {
+      if (!validOutputFiles.has(f)) {
+        await fs.rm(path.join(PUBLIC_PICS_DIR, f), { force: true });
+      }
     }
-  } catch (e: any) {
-    if (e.code !== "ENOENT") throw e;
+  } catch (e) {
+    if (e instanceof Error && "code" in e && (e as NodeJS.ErrnoException).code === "ENOENT") {
+      // ignore
+    } else {
+      throw e;
+    }
   }
   console.log(
-    `[build-content] images: ${converted} png/jpeg → webp, ${imageMap.size - converted} copied as-is`,
+    `[build-content] images: ${converted} converted to avif, ${cached} cached, ${fallback} copied as-is`
   );
   return imageMap;
 }
 
 async function main() {
   const imageMap = await hashAndCopyImages();
+  // Fold the image map (and a version tag) into the MD cache key: the rendered
+  // HTML bakes in image filenames, so an image-only edit must bust the cache.
+  const imageMapDigest = crypto
+    .createHash("sha256")
+    .update(JSON.stringify([...imageMap.entries()].sort((a, b) => a[0].localeCompare(b[0]))))
+    .digest("hex")
+    .substring(0, 16);
   const files = await walkMd(POSTS_DIR);
 
   // Per-post section text for the search index. Kept out of RawPost so it never reaches
   // the runtime bundle (posts-data.ts).
   const sectionsBySlug = new Map<string, SearchSection[]>();
 
-  const posts = await Promise.all(
-    files.map(async (file) => {
-      const rel = path.relative(POSTS_DIR, file);
-      const raw = await fs.readFile(file, "utf8");
-      let frontmatter;
-      let content: string;
-      try {
-        ({ frontmatter, content } = parseFrontmatter(
-          raw,
-          path.basename(rel, path.extname(rel)),
-        ));
-      } catch (e) {
-        // Handle invalid frontmatter
-        const msg = e instanceof Error ? e.message : String(e);
-        throw new Error(`Frontmatter validation failed [${rel}]: ${msg}`);
-      }
-      const slug = fileToSlug(rel);
-      const { html, toc, sections } = await renderMarkdownWithMeta(content, imageMap);
-      // Sections feed the search index only (not serialized into posts-data.ts).
-      sectionsBySlug.set(slug, sections);
-      // Warn on unexpanded obsidian links
-      if (html.includes("![" + "[")) {
-        console.warn(
-          `[build-content] ⚠ ${rel}: Unexpanded obsidian link ![[ detected`,
-        );
-      }
-      return {
-        slug,
-        slugSegments: slug.split("/"),
-        frontmatter,
-        // Pre-calculate word count
-        words: countWords(content),
-        hasMath: content.includes("$") || content.includes("\\begin{"),
-        toc,
-        html,
-      };
-    }),
+  const MD_CACHE_DIR = path.join(OUT_DIR, "md");
+  await fs.mkdir(MD_CACHE_DIR, { recursive: true });
+
+  const CONCURRENCY = Math.max(
+    1,
+    Number(process.env.CONTENT_BUILD_CONCURRENCY) || 4,
   );
+
+  const posts: RawPost[] = [];
+
+  await runWithConcurrency(files, CONCURRENCY, async (file) => {
+    const rel = path.relative(POSTS_DIR, file);
+    const raw = await fs.readFile(file, "utf8");
+    
+    const cacheKey = crypto
+      .createHash("sha256")
+      .update(raw + imageMapDigest + MD_CACHE_VERSION)
+      .digest("hex")
+      .substring(0, 16);
+    const cachePath = path.join(MD_CACHE_DIR, `${cacheKey}.json`);
+
+    let frontmatter;
+    let content: string;
+    try {
+      ({ frontmatter, content } = parseFrontmatter(
+        raw,
+        path.basename(rel, path.extname(rel)),
+      ));
+    } catch (e) {
+      // Handle invalid frontmatter
+      const msg = e instanceof Error ? e.message : String(e);
+      throw new Error(`Frontmatter validation failed [${rel}]: ${msg}`);
+    }
+    const slug = fileToSlug(rel);
+
+    let html: string;
+    let toc: TocItem[];
+    let sections: SearchSection[];
+
+    try {
+      const cached = JSON.parse(await fs.readFile(cachePath, "utf8"));
+      html = cached.html;
+      toc = cached.toc;
+      sections = cached.sections;
+    } catch {
+      const rendered = await renderMarkdownWithMeta(content, imageMap);
+      html = rendered.html;
+      toc = rendered.toc;
+      sections = rendered.sections;
+      await fs.writeFile(cachePath, JSON.stringify(rendered), "utf8");
+    }
+
+    // Sections feed the search index only (not serialized into posts-data.ts).
+    sectionsBySlug.set(slug, sections);
+    // Warn on unexpanded obsidian links
+    if (html.includes("![" + "[")) {
+      console.warn(
+        `[build-content] ⚠ ${rel}: Unexpanded obsidian link ![[ detected`,
+      );
+    }
+    
+    posts.push({
+      slug,
+      slugSegments: slug.split("/"),
+      frontmatter,
+      // Pre-calculate word count
+      words: countWords(content),
+      hasMath: content.includes("$") || content.includes("\\begin{"),
+      toc,
+      html,
+    });
+  });
 
   // Sort by date desc
   posts.sort((a, b) => {
@@ -161,18 +274,29 @@ async function main() {
   });
 
   // Filter out private/draft posts
-  const publicPosts = posts.filter(p => !p.frontmatter.isPrivate && !p.frontmatter.isDraft);
+  const publicPosts = posts.filter(p => isPublic(p.frontmatter));
   publicPosts.forEach((post, i) => {
-    (post as any).prev = publicPosts[i + 1] 
+    post.prev = publicPosts[i + 1] 
       ? { slug: publicPosts[i + 1].slug, title: publicPosts[i + 1].frontmatter.title } 
       : null;
-    (post as any).next = publicPosts[i - 1] 
+    post.next = publicPosts[i - 1] 
       ? { slug: publicPosts[i - 1].slug, title: publicPosts[i - 1].frontmatter.title } 
       : null;
   });
 
-
-  const indexMd = await fs.readFile(INDEX_MD_PATH, "utf8");
+  let indexMd = "";
+  try {
+    indexMd = await fs.readFile(INDEX_MD_PATH, "utf8");
+  } catch (e) {
+    // Tolerate a missing _index.md (e.g. an empty template checkout).
+    if (e instanceof Error && (e as NodeJS.ErrnoException).code === "ENOENT") {
+      console.warn(
+        `[build-content] ${path.relative(process.cwd(), INDEX_MD_PATH)} not found; emitting empty index`,
+      );
+    } else {
+      throw e;
+    }
+  }
   const parsedIndex = matter(indexMd);
   const [topMd, bottomMd] = parsedIndex.content.split("_RECENT_POSTS_PLACEHOLDER_");
   const topHtml = await renderMarkdown(topMd, imageMap);
@@ -182,25 +306,8 @@ async function main() {
 
   const output = `// AUTO-GENERATED
 // Pre-rendered content data.
-import type { Frontmatter } from "../lib/frontmatter";
-import type { TocItem } from "../lib/toc";
-
-export interface PostNav {
-  slug: string;
-  title: string;
-}
-
-export interface RawPost {
-  slug: string;
-  slugSegments: string[];
-  frontmatter: Frontmatter;
-  words: number;
-  hasMath: boolean;
-  toc: TocItem[];
-  html: string;
-  prev?: PostNav | null;
-  next?: PostNav | null;
-}
+import type { PostNav, RawPost } from "../lib/content-types";
+export type { PostNav, RawPost };
 
 export const POSTS: RawPost[] = ${JSON.stringify(posts)};
 

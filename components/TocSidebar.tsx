@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from "react";
 import type { TocItem } from "@/lib/toc";
 
 const COMPACT_QUERY = "(max-width: 1279px)";
@@ -13,13 +13,6 @@ const ACTIVATION_OFFSET = 80;
 
 function clamp(v: number, min: number, max: number) {
   return Math.min(Math.max(v, min), max);
-}
-
-interface TOCItemInfo {
-  id: string;
-  active: boolean;
-  t: number;
-  fallback: boolean;
 }
 
 export function TocSidebar({ toc }: { toc: TocItem[] }) {
@@ -47,7 +40,7 @@ export function TocSidebar({ toc }: { toc: TocItem[] }) {
     return !!nav && nav.scrollHeight > nav.clientHeight + 1;
   }
 
-  function scrollActiveLinkIntoView(id: string) {
+  const scrollActiveLinkIntoView = useCallback((id: string) => {
     const nav = navRef.current;
     if (isCompact || !nav || !hasScrollableToc()) return;
     const link = nav.querySelector<HTMLAnchorElement>(`a[href="#${CSS.escape(id)}"]`);
@@ -64,7 +57,7 @@ export function TocSidebar({ toc }: { toc: TocItem[] }) {
     const target = clamp(linkTop - (nav.clientHeight - linkRect.height) / 2, 0, maxScroll);
     if (Math.abs(target - nav.scrollTop) < 1) return;
     nav.scrollTop = target;
-  }
+  }, [isCompact]);
 
   // Find the active TOC item based on scroll position.
   useEffect(() => {
@@ -107,7 +100,7 @@ export function TocSidebar({ toc }: { toc: TocItem[] }) {
       window.removeEventListener("resize", schedule);
       window.removeEventListener("load", schedule);
     };
-  }, [toc]);
+  }, [toc, scrollActiveLinkIntoView]);
 
   // Tab Index for mobile toggle
   useEffect(() => {

@@ -53,5 +53,15 @@ export const isAdmin = cache(async () => {
   }
 
   const { isEnabled } = await draftMode();
-  return isEnabled;
+  if (!isEnabled) {
+    return false;
+  }
+
+  // Draft mode is on, but the underlying CF Access JWT may have expired or been
+  // revoked since /auth ran. Re-verify the signature (not merely decode) against
+  // Cloudflare's JWKS so the admin session auto-expires with the JWT, and a
+  // client-forged CF_Authorization cookie can never grant admin.
+  const cookieStore = await cookies();
+  const token = cookieStore.get('CF_Authorization')?.value;
+  return verifyCloudflareAccess(token);
 });

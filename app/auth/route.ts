@@ -17,8 +17,14 @@ export async function GET(request: Request) {
   const draft = await draftMode();
   draft.enable();
 
-  // Redirect to the home page or a provided redirect URL
-  const { searchParams } = new URL(request.url);
-  const redirectUrl = searchParams.get('redirect') || '/';
-  return NextResponse.redirect(new URL(redirectUrl, request.url));
+  // Redirect to the home page or a provided redirect URL.
+  // Resolve first, then require same-origin: this is the only robust check,
+  // because WHATWG normalizes "\" to "/" in special schemes (so "/\evil.com"
+  // would otherwise redirect off-site).
+  const reqUrl = new URL(request.url);
+  const raw = reqUrl.searchParams.get('redirect') || '/';
+  const target = new URL(raw, request.url);
+  const safe = target.origin === reqUrl.origin ? target : new URL('/', request.url);
+
+  return NextResponse.redirect(safe);
 }

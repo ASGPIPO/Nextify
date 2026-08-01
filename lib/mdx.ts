@@ -53,7 +53,7 @@ const rehypeReplaceImages: Plugin<[{ imageMap?: Map<string, string> }], HastRoot
         let normalizedUrl = node.properties.src.replace(/^[\.\/]+/, "");
         try {
           normalizedUrl = decodeURIComponent(normalizedUrl);
-        } catch (e) {}
+        } catch {}
         
         if (options?.imageMap?.has(normalizedUrl)) {
           node.properties.src = "/" + options.imageMap.get(normalizedUrl);

@@ -25,7 +25,9 @@
 /.open-next/
 
 # docs (local design notes, not tracked)
-/docs/
+/docs/*
+# ...except the cross-repo sync convention, which is tracked
+!/docs/sync.md
 
 # production
 /build
@@ -49,6 +51,9 @@ yarn-error.log*
 .env.test
 .env.production
 
+# wrangler local secrets (server-side vars for `wrangler dev`); .dev.vars.example is tracked
+.dev.vars
+
 # vercel
 .vercel
 
@@ -56,3 +61,6 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 .wrangler
+
+# code review artifacts (local, not tracked)
+CODE_REVIEW.md

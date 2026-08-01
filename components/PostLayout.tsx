@@ -1,5 +1,4 @@
 import Link from "next/link";
-import type { PostMeta } from "@/lib/content";
 import type { TocItem } from "@/lib/toc";
 import { formatDate } from "@/lib/format";
 import { taxonomySlug } from "@/lib/taxonomy";

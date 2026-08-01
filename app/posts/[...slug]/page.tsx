@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import type { Metadata, ResolvingMetadata } from "next";
+import type { Metadata } from "next";
 import { getAllPosts, getPostBySlug } from "@/lib/content";
 import { readingTime } from "@/lib/format";
 import { PostLayout } from "@/components/PostLayout";

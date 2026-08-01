@@ -1,0 +1,16 @@
+# =============================================================================
+# Local server-side vars for `wrangler dev` (the Cloudflare Workers runtime).
+# Copy this file to `.dev.vars` (gitignored) and fill in your real values.
+# These mirror the Cloudflare Worker Secrets set in production via:
+#   wrangler secret put ADMIN_EMAILS
+#   wrangler secret put CF_ACCESS_AUD
+#   wrangler secret put TEAM_DOMAIN
+# =============================================================================
+
+# Cloudflare Access auth (server-side). Same values as the production secrets.
+ADMIN_EMAILS="you@example.com"
+CF_ACCESS_AUD="your-cloudflare-access-aud-tag"
+TEAM_DOMAIN="your-team-domain"
+
+# Bypass CF Access JWT verification in local dev.
+LOCAL_ADMIN=1

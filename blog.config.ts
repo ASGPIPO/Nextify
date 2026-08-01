@@ -1,30 +1,29 @@
 // =================================================================================
 // 🚀 Blog Configuration
-// This file acts as the central configuration for the entire blog.
-// Anyone forking this repository should only need to modify this file 
-// to instantly personalize the entire site!
+// Site identity is read from NEXT_PUBLIC_* environment variables (build-time),
+// so this file is identical across the public template and private deployments —
+// no per-repo scrubbing needed. Set values via `.env.local` (dev) or your CI's
+// environment (see `.env.example`). Falls back to generic placeholders.
 // =================================================================================
 
 export const siteConfig = {
   // --------------------------------------------------------
-  // 1. Site Metadata & SEO
+  // 1. Site Metadata & SEO (build-time baked into static pages)
   // --------------------------------------------------------
-  title: "My Blog",                       // The default title of the website
-  description: "blog collections",        // The default description / subtitle
-  url: "https://your-domain.com",         // The absolute domain URL for SEO & Sitemap
-  author: "Your Name",                    // The author name (displayed in Footer and Meta)
-  
+  title: process.env.NEXT_PUBLIC_SITE_TITLE || "Your Site Title",
+  description: process.env.NEXT_PUBLIC_SITE_DESCRIPTION || "Your blog description",
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://your-domain.com",
+  author: process.env.NEXT_PUBLIC_SITE_AUTHOR || "Your Name",
+
   // --------------------------------------------------------
   // 2. Navigation & Social Links
   // --------------------------------------------------------
-  github: "https://github.com/your-username", // Your GitHub profile URL (used in Header)
-  
+  github: process.env.NEXT_PUBLIC_SITE_GITHUB || "https://github.com/your-username",
+
   // --------------------------------------------------------
   // 3. Blog System Settings
   // --------------------------------------------------------
-  // You can extend this config later with more features, e.g.:
-  postsPerPage: 40,
-  // enableComments: true,
+  postsPerPage: Number(process.env.POSTS_PER_PAGE) || 40,
 };
 
 export type SiteConfig = typeof siteConfig;

@@ -2,6 +2,7 @@
   "name": "next-blog-template",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
   "scripts": {
     "dev": "next dev",
     "predev": "tsx scripts/build-content.ts",
