@@ -64,3 +64,9 @@ next-env.d.ts
 
 # code review artifacts (local, not tracked)
 CODE_REVIEW.md
+
+# generated search index (built by scripts/build-content.ts, regenerated each deploy)
+/public/search-index.json
+
+# stray data from another local app (not part of this project)
+/data/
