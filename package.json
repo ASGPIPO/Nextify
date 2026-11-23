@@ -13,12 +13,14 @@
     "deploy": "npm run build:cf && opennextjs-cloudflare deploy",
     "start": "next start",
     "lint": "eslint",
+    "typecheck": "tsx scripts/build-content.ts && tsc --noEmit",
     "test": "node --test --test-isolation=none tests/*.test.ts"
   },
   "dependencies": {
-    "github-slugger": "^2.0.0",
+    "dayjs": "^1.11.21",
     "gray-matter": "^4.0.3",
     "hast-util-from-html": "^2.0.3",
+    "hast-util-to-string": "^3.0.1",
     "image-size": "^2.0.2",
     "jose": "^6.2.3",
     "katex": "^0.18.1",
@@ -46,6 +48,7 @@
   },
   "devDependencies": {
     "@opennextjs/cloudflare": "^1.20.1",
+    "@types/hast": "^3.0.5",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",

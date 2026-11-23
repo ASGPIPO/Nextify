@@ -1,0 +1,39 @@
+/* Code block wrapper (enables absolute positioning of copy button).
+   Radius+border live HERE with overflow:hidden: Firefox does not clip the
+   scrollbar-gutter strip inside pre's own border-radius, which painted the
+   right corners square. Clipping at the wrapper fixes both engines. */
+.code-wrapper {
+  position: relative;
+  border: 1px solid var(--bg2);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+/* Code block copy button */
+button.copy-button {
+  background-color: var(--bg1);
+  color: var(--fg1);
+  position: absolute;
+  top: calc((4px + var(--margin)) / 2);
+  right: calc((4px + var(--margin)) / 2);
+  opacity: 0;
+  border: none;
+  padding: 0.5rem;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: opacity 0.2s;
+  z-index: 10;
+}
+.code-wrapper:hover button.copy-button,
+.code-wrapper:focus-within button.copy-button,
+.code-wrapper.revealed button.copy-button,
+button.copy-button:focus-visible {
+  opacity: 1;
+}
+button.copy-button:hover {
+  opacity: 1;
+  background-color: var(--bg);
+}
+button.copy-button svg {
+  display: block;
+}

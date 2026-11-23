@@ -3,7 +3,7 @@ import test from "node:test";
 import { unified } from "unified";
 import remarkParse from "remark-parse";
 import remarkStringify from "remark-stringify";
-import { remarkObsidian } from "../lib/obsidian-images.ts";
+import { remarkObsidian } from "../lib/content-build/obsidian-images.ts";
 
 async function process(markdown: string) {
   const file = await unified()

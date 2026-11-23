@@ -42,7 +42,7 @@ function compareSlug(a: TaxonomyTerm, b: TaxonomyTerm): number {
   return a.slug < b.slug ? -1 : a.slug > b.slug ? 1 : 0;
 }
 
-/** Aggregates terms case-insensitively, counting unique posts per term. */
+/** Aggregates terms by URL slug, counting each post once per destination. */
 export function collectTaxonomyTerms(
   posts: readonly TaxonomySource[],
   field: TaxonomyField,
@@ -52,18 +52,17 @@ export function collectTaxonomyTerms(
   for (const post of posts) {
     const seenInPost = new Set<string>();
     for (const rawValue of post[field] ?? []) {
-      const key = taxonomyKey(rawValue);
       const slug = taxonomySlug(rawValue);
-      if (!key || !slug || seenInPost.has(key)) continue;
-      seenInPost.add(key);
+      if (!slug || seenInPost.has(slug)) continue;
+      seenInPost.add(slug);
 
-      const existing = terms.get(key);
+      const existing = terms.get(slug);
       if (existing) {
         existing.count += 1;
         if (Date.parse(post.date) > Date.parse(existing.latestDate))
           existing.latestDate = post.date;
       } else {
-        terms.set(key, {
+        terms.set(slug, {
           name: taxonomyName(rawValue),
           slug,
           count: 1,

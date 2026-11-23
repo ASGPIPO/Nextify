@@ -1,4 +1,5 @@
-import { getAllPosts } from "@/lib/content";
+import { publishedContent } from "@/lib/server/content";
+import { postPath } from "@/lib/routes";
 import { SITE_URL } from "@/lib/site";
 import { siteConfig } from "@/blog.config";
 
@@ -21,11 +22,10 @@ function escape(s: string): string {
 const BASE = SITE_URL;
 
 export async function GET() {
-  const posts = getAllPosts();
-  const items = posts
+  const items = publishedContent.posts
     .slice(0, 10)
     .map((p) => {
-      const url = `${BASE}/posts/${p.slugSegments.map(encodeURIComponent).join("/")}/`;
+      const url = `${BASE}${postPath(p.slugSegments.map(encodeURIComponent).join("/"))}`;
       return `    <item>
       <title>${escape(p.title)}</title>
       <link>${url}</link>

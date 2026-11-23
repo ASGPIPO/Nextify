@@ -1,0 +1,222 @@
+/* ==========================================================================
+   Search — fumadocs-style floating dialog (Gruvbox themed)
+   Opened via ⌘K / Ctrl+K only (no nav button).
+   ========================================================================== */
+
+/* Backdrop overlay */
+.search-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background-color: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 12vh 1rem 1rem;
+  animation: search-fade-in 0.15s ease-out;
+}
+.darkmode .search-backdrop {
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+/* Floating dialog */
+.search-dialog {
+  width: 100%;
+  max-width: 600px;
+  max-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg_h);
+  border: var(--border) solid var(--bg2);
+  border-radius: 10px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+  animation: search-pop-in 0.15s ease-out;
+}
+.darkmode .search-dialog {
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+}
+
+/* Input row */
+.search-input-row {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.9rem 1rem;
+  border-bottom: var(--border) solid var(--bg2);
+}
+.search-input-row .search-icon {
+  flex-shrink: 0;
+  width: 1.2rem;
+  height: 1.2rem;
+  stroke: var(--fg4);
+  fill: none;
+  stroke-width: 2;
+}
+.search-input {
+  flex: 1;
+  min-width: 0;
+  font-size: 1.1rem;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--fg);
+  font-family: inherit;
+}
+.search-input::placeholder {
+  color: var(--fg4);
+}
+
+/* Results list */
+.search-results {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0.4rem;
+  min-height: 80px;
+}
+.search-count,
+.search-article,
+.search-sections,
+.search-more-row {
+  list-style: none;
+}
+.search-count {
+  padding: 0.35rem 0.8rem 0.15rem;
+  font-size: 0.78rem;
+  color: var(--fg4);
+}
+.search-sections {
+  margin: 0;
+  padding: 0;
+}
+.search-result {
+  display: block;
+  padding: 0.6rem 0.8rem;
+  border-radius: var(--radius);
+  color: var(--fg1);
+  transition: background-color 0.1s;
+}
+.search-more {
+  display: block;
+  width: 100%;
+  padding: 0.5rem 0.8rem;
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--fg2);
+  border: none;
+  border-radius: var(--radius);
+  background: transparent;
+  cursor: pointer;
+}
+.search-section-toggle {
+  padding: 0.35rem 0.8rem;
+  text-align: left;
+  font-size: 0.78rem;
+  color: var(--fg3);
+}
+.search-result:hover,
+.search-result.active,
+.search-more:hover,
+.search-more.active {
+  background-color: var(--bg1);
+}
+.search-result-title {
+  display: block;
+  font-weight: 600;
+  color: var(--fg);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.search-result-excerpt {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--fg4);
+  margin-top: 0.15rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.search-result-heading {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--fg2);
+  margin-top: 0.1rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+/* Search result highlight style */
+mark.search-match {
+  background-color: transparent;
+  color: var(--orange);
+  border-radius: 2px;
+  box-decoration-break: clone;
+  font-weight: inherit;
+  padding: 0;
+  margin: 0;
+  text-decoration: underline;
+  text-decoration-color: var(--orange-dim);
+  text-decoration-thickness: 2px;
+}
+.search-empty {
+  padding: 1.5rem 1rem;
+  text-align: center;
+  color: var(--fg4);
+  font-size: 0.9rem;
+}
+
+/* Footer keyboard hints */
+.search-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.9rem;
+  padding: 0.5rem 1rem;
+  border-top: var(--border) solid var(--bg2);
+  font-size: 0.78rem;
+  color: var(--fg4);
+  background-color: var(--bg_s);
+}
+.search-footer .search-hint {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+.search-footer kbd {
+  font-family: var(--font-lmmono, monospace);
+  font-size: 0.85em;
+  background-color: var(--bg1);
+  border: 1px solid var(--bg2);
+  border-radius: var(--radius);
+  padding: 0 0.35em;
+  color: var(--fg2);
+  line-height: 1.6;
+}
+
+/* Animations */
+@keyframes search-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes search-pop-in {
+  from { opacity: 0; transform: translateY(-8px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* Mobile */
+@media screen and (max-width: 768px) {
+  .search-backdrop {
+    padding-top: 8vh;
+  }
+  .search-dialog {
+    max-height: 76vh;
+  }
+  .search-footer {
+    gap: 0.6rem;
+  }
+}

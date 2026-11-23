@@ -1,5 +1,20 @@
-import type { Frontmatter } from "./frontmatter";
-import type { TocItem } from "./toc";
+import type { TocItem } from "./toc.ts";
+
+export interface Frontmatter {
+  title: string;
+  date: string;
+  description?: string;
+  tags: string[];
+  categories: string[];
+  isPrivate: boolean;
+  isDraft: boolean;
+  numbered: boolean;
+}
+
+interface PostSlug {
+  slug: string;
+  slugSegments: string[];
+}
 
 /** Navigation link to the previous/next post. */
 export interface PostNav {
@@ -7,11 +22,8 @@ export interface PostNav {
   title: string;
 }
 
-/** A post as stored in the pre-rendered data module (posts-data.ts). */
-export interface RawPost {
-  slug: string;
-  slugSegments: string[];
-  frontmatter: Frontmatter;
+interface RenderedArticle {
+  modifiedAt?: string;
   words: number;
   hasMath: boolean;
   toc: TocItem[];
@@ -20,10 +32,18 @@ export interface RawPost {
   next?: PostNav | null;
 }
 
+/** A post as stored in the pre-rendered data module. */
+export interface RawPost extends PostSlug, RenderedArticle {
+  frontmatter: Frontmatter;
+}
+
+export type PostMeta = PostSlug & Frontmatter;
+export type Post = PostMeta & RenderedArticle;
+
 /**
  * A post is public if it is neither private nor a draft. Shared by the
  * build-time nav/search filter (scripts/build-content.ts) and the runtime
- * listing/lookup filter (lib/content.ts) so the two cannot drift.
+ * content catalogs.
  */
 export function isPublic(fm: Frontmatter): boolean {
   return !fm.isPrivate && !fm.isDraft;

@@ -1,0 +1,105 @@
+#wrapper {
+  background-color: var(--bg);
+  display: flex;
+  flex-direction: column;
+  font-family: var(--font-lmroman), "Times New Roman", serif;
+  min-height: 100%;
+  overflow-wrap: break-word;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 1rem 2rem;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+@media screen and (max-width: 768px) {
+  #wrapper {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
+
+/* header */
+#header {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+}
+#header > h1 {
+  text-align: center;
+}
+@media screen and (min-width: 768px) {
+  #header > h1 {
+    font-size: 2.8rem;
+  }
+}
+#header > nav {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  max-width: 768px;
+  margin-top: 10px;
+  width: 100%;
+}
+#header > nav > span > a {
+  font-size: 1.2rem;
+  color: var(--fg1);
+  text-decoration: none;
+  display: inline-block;
+  position: relative;
+}
+#header > nav > span > a:after {
+  background-color: var(--fg1);
+  content: "";
+  position: absolute;
+  width: 100%;
+  transform: scaleX(0);
+  height: var(--border);
+  bottom: 0;
+  left: 0;
+  transform-origin: bottom right;
+  transition: transform 0.25s ease-out;
+}
+#header > nav > span > a:hover:after {
+  transform: scaleX(1);
+  transform-origin: bottom left;
+}
+#header a,
+#header a:hover,
+#header a:visited {
+  color: var(--fg1);
+}
+
+/* footer */
+#footer {
+  color: var(--fg4);
+  align-items: center;
+  display: flex;
+  font-size: 0.9rem;
+  flex-direction: column;
+  margin-top: var(--margin);
+}
+#footer > div {
+  text-align: center;
+}
+
+/* dark mode toggle */
+.dark-mode-toggle {
+  background-color: var(--bg);
+  color: var(--fg);
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  border: none;
+  padding: 0.5rem;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: opacity 0.3s;
+}
+.dark-mode-toggle:hover {
+  color: var(--fg1);
+}
+@media screen and (max-width: 768px) {
+  .dark-mode-toggle {
+    right: calc((4px + var(--margin)) / 2);
+  }
+}

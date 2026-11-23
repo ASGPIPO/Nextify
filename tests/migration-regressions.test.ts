@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
 import test from "node:test";
 
-import { rehypeShikiGruvbox } from "../rehype/shiki.ts";
+import { rehypeShikiGruvbox } from "../lib/content-build/rehype/shiki.ts";
 
 function findNode(node: any, predicate: (candidate: any) => boolean): any {
   if (predicate(node)) return node;
@@ -20,7 +20,7 @@ test("the migrated document keeps the source site's language-sensitive font fall
 });
 
 test("the expanded mobile table of contents remains visibly rounded", () => {
-  const css = readFileSync("styles/toc-sidebar.css", "utf8");
+  const css = readFileSync("components/article/toc-sidebar.css", "utf8");
   assert.match(
     css,
     /\.toc-sidebar\.open\s*\{[^}]*border-radius:\s*1rem;/s,
@@ -114,4 +114,19 @@ test("taxonomies merge case variants and reproduce Hugo's two orderings", async 
   assert.equal(taxonomySlug("Runtime Data Area"), "runtime-data-area");
   assert.equal(taxonomySlug("volatile & synchronized"), "volatile-synchronized");
   assert.equal(hasTaxonomyTerm(["SPRING"], "spring"), true);
+});
+
+test("taxonomy labels sharing a URL slug count each post once", async () => {
+  const { collectTaxonomyTerms } = await import("../lib/taxonomy.ts");
+  const terms = collectTaxonomyTerms(
+    [
+      { date: "2026-01-01", tags: ["A B", "A-B"] },
+      { date: "2026-01-02", tags: ["A-B"] },
+    ],
+    "tags",
+  );
+
+  assert.equal(terms.length, 1);
+  assert.equal(terms[0].slug, "a-b");
+  assert.equal(terms[0].count, 2);
 });

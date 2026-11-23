@@ -14,10 +14,10 @@ import fs from "node:fs/promises";
 import type { Dirent } from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
-import { parseFrontmatter } from "../lib/frontmatter";
-import { fileToSlug } from "../lib/slugify";
-import { renderMarkdown, renderMarkdownWithMeta } from "../lib/mdx";
-import type { SearchSection } from "../lib/mdx";
+import { parseFrontmatter } from "../lib/content-build/frontmatter";
+import { fileToSlug } from "../lib/content-build/slugify";
+import { renderMarkdown, renderMarkdownWithMeta } from "../lib/content-build/mdx";
+import type { SearchSection } from "../lib/content-build/mdx";
 import type { RawPost } from "../lib/content-types";
 import { isPublic } from "../lib/content-types";
 import type { TocItem } from "../lib/toc";
@@ -25,7 +25,8 @@ import { countWords } from "../lib/format";
 import matter from "gray-matter";
 import sharp from "sharp";
 import MiniSearch from "minisearch";
-import { searchOptions } from "../lib/search-utils";
+import { searchOptions } from "../lib/search/index-options";
+import { getPostModifiedAt } from "./post-modified";
 
 const POSTS_DIR = path.join(process.cwd(), "content", "posts");
 const INDEX_MD_PATH = path.join(process.cwd(), "content", "_index.md");
@@ -92,8 +93,45 @@ const IMAGE_CONCURRENCY = Math.max(
 // Formats to convert to avif
 const CONVERTIBLE_EXTS = new Set([".png", ".jpg", ".jpeg"]);
 
-// Bump when the markdown render pipeline (plugins/themes) changes, to bust the MD cache.
+// Manual escape hatch: bump to force a full MD cache bust even when the tracked
+// pipeline sources below are unchanged (e.g. an npm dependency upgrade changed
+// rendering). Pipeline source edits are picked up automatically via the digest.
 const MD_CACHE_VERSION = "1";
+
+// Render pipeline sources whose content is folded into the MD cache key: editing
+// any of them changes the rendered HTML, so stale cached HTML must be busted
+// automatically instead of relying on a manual MD_CACHE_VERSION bump.
+// Mirrors the import graph of lib/content-build/mdx.ts (the pipeline + every custom plugin it
+// wires in); type-only imports are excluded — they cannot change runtime output.
+const MD_PIPELINE_SOURCES = [
+  "lib/content-build/mdx.ts",
+  "lib/content-build/obsidian-images.ts",
+  "lib/content-build/rehype-code-copy.ts",
+  "lib/content-build/rehype/a11y.ts",
+  "lib/content-build/rehype/chinese-strong.ts",
+  "lib/content-build/rehype/mermaid.ts",
+  "lib/content-build/rehype/shiki.ts",
+  "lib/content-build/rehype/wrap-tables.ts",
+] as const;
+
+// Memoized per process: the source files are read and hashed at most once, never
+// per post. Rejections are not cached, so a transient read failure can be retried.
+let pipelineDigestPromise: Promise<string> | null = null;
+
+/**
+ * sha256 over the concatenated (path, content) of MD_PIPELINE_SOURCES.
+ */
+function pipelineSourceDigest(): Promise<string> {
+  pipelineDigestPromise ??= (async () => {
+    const hash = crypto.createHash("sha256");
+    for (const rel of MD_PIPELINE_SOURCES) {
+      hash.update(rel);
+      hash.update(await fs.readFile(path.join(process.cwd(), rel)));
+    }
+    return hash.digest("hex").substring(0, 16);
+  })();
+  return pipelineDigestPromise;
+}
 
 /**
  * Process and hash images for production.
@@ -186,6 +224,8 @@ async function main() {
     .update(JSON.stringify([...imageMap.entries()].sort((a, b) => a[0].localeCompare(b[0]))))
     .digest("hex")
     .substring(0, 16);
+  // Pipeline source digest: computed once here, reused by every post's cache key.
+  const pipelineDigest = await pipelineSourceDigest();
   const files = await walkMd(POSTS_DIR);
 
   // Per-post section text for the search index. Kept out of RawPost so it never reaches
@@ -208,7 +248,7 @@ async function main() {
     
     const cacheKey = crypto
       .createHash("sha256")
-      .update(raw + imageMapDigest + MD_CACHE_VERSION)
+      .update(raw + imageMapDigest + pipelineDigest + MD_CACHE_VERSION)
       .digest("hex")
       .substring(0, 16);
     const cachePath = path.join(MD_CACHE_DIR, `${cacheKey}.json`);
@@ -257,6 +297,7 @@ async function main() {
       slug,
       slugSegments: slug.split("/"),
       frontmatter,
+      modifiedAt: await getPostModifiedAt(file),
       // Pre-calculate word count
       words: countWords(content),
       hasMath: content.includes("$") || content.includes("\\begin{"),
@@ -306,8 +347,7 @@ async function main() {
 
   const output = `// AUTO-GENERATED
 // Pre-rendered content data.
-import type { PostNav, RawPost } from "../lib/content-types";
-export type { PostNav, RawPost };
+import type { RawPost } from "../lib/content-types";
 
 export const POSTS: RawPost[] = ${JSON.stringify(posts)};
 

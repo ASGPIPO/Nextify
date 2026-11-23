@@ -1,13 +1,11 @@
 import { MetadataRoute } from 'next';
-import { getAllPosts } from '@/lib/content';
+import { publishedContent } from '@/lib/server/content';
+import { POSTS_PATH, postPath } from '@/lib/routes';
 import { siteConfig } from '@/blog.config';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  // Get all non-private public posts
-  const posts = getAllPosts(false);
-  
-  const postUrls = posts.map((post) => ({
-    url: `${siteConfig.url}/posts/${post.slug}`,
+  const postUrls = publishedContent.posts.map((post) => ({
+    url: `${siteConfig.url}${postPath(post.slug)}`,
     lastModified: new Date(post.date),
   }));
 
@@ -17,7 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: new Date(),
     },
     {
-      url: `${siteConfig.url}/posts`,
+      url: `${siteConfig.url}${POSTS_PATH}`,
       lastModified: new Date(),
     },
     ...postUrls,

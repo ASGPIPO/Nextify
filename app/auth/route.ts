@@ -1,6 +1,6 @@
 import { cookies, draftMode } from 'next/headers';
 import { NextResponse } from 'next/server';
-import { verifyCloudflareAccess } from '@/lib/auth';
+import { verifyCloudflareAccess } from '@/lib/server/auth';
 
 export async function GET(request: Request) {
   // Check token via cookies (CF sets it on domain)

@@ -6,6 +6,8 @@
 // environment (see `.env.example`). Falls back to generic placeholders.
 // =================================================================================
 
+const configuredPostsPerPage = Number(process.env.POSTS_PER_PAGE);
+
 export const siteConfig = {
   // --------------------------------------------------------
   // 1. Site Metadata & SEO (build-time baked into static pages)
@@ -23,7 +25,10 @@ export const siteConfig = {
   // --------------------------------------------------------
   // 3. Blog System Settings
   // --------------------------------------------------------
-  postsPerPage: Number(process.env.POSTS_PER_PAGE) || 40,
+  postsPerPage:
+    Number.isSafeInteger(configuredPostsPerPage) && configuredPostsPerPage > 0
+      ? configuredPostsPerPage
+      : 40,
 };
 
 export type SiteConfig = typeof siteConfig;

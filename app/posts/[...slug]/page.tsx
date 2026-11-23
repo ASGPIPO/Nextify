@@ -1,51 +1,27 @@
-import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { getAllPosts, getPostBySlug } from "@/lib/content";
-import { readingTime } from "@/lib/format";
-import { PostLayout } from "@/components/PostLayout";
-import { isAdmin } from "@/lib/auth";
-export async function generateStaticParams() {
-  const posts = getAllPosts(false);
-  return posts.map((post) => ({
-    slug: post.slugSegments,
-  }));
+import { notFound } from "next/navigation";
+import { PostLayout } from "@/components/article/PostLayout";
+import { getRequestContent, publishedContent } from "@/lib/server/content";
+
+type PostPageProps = { params: Promise<{ slug: string[] }> };
+
+export function generateStaticParams() {
+  return publishedContent.posts.map(({ slugSegments }) => ({ slug: slugSegments }));
 }
 
-export async function generateMetadata({
-  params,
-}: {
-  params: Promise<{ slug: string[] }>;
-}): Promise<Metadata> {
+async function readPost(params: PostPageProps["params"]) {
   const { slug } = await params;
-  const admin = await isAdmin();
-  const post = getPostBySlug(slug, admin);
-  if (!post) return {};
-  return { title: post.title, description: post.description };
+  const content = await getRequestContent();
+  return { post: content.getPost(slug), pathSlug: slug.join("/") };
 }
 
-export default async function PostPage({
-  params,
-}: {
-  params: Promise<{ slug: string[] }>;
-}) {
-  const { slug } = await params;
-  const admin = await isAdmin();
-  const post = getPostBySlug(slug, admin);
+export async function generateMetadata({ params }: PostPageProps): Promise<Metadata> {
+  const { post } = await readPost(params);
+  return post ? { title: post.title, description: post.description } : {};
+}
+
+export default async function PostPage({ params }: PostPageProps) {
+  const { post, pathSlug } = await readPost(params);
   if (!post) notFound();
-  
-  // HTML is pre-rendered at build time (see scripts/build-content.ts)
-  const html = post.html;
-  // Words are counted at build time to avoid including raw markdown in bundle
-  return (
-    <PostLayout
-      post={{ title: post.title, date: post.date, tags: post.tags }}
-      slug={slug.join("/")}
-      words={post.words}
-      readingMins={readingTime(post.words)}
-      prev={post.prev ?? null}
-      next={post.next ?? null}
-      toc={post.toc}
-      html={html}
-    />
-  );
+  return <PostLayout post={post} pathSlug={pathSlug} />;
 }
