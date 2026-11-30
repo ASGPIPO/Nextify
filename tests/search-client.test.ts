@@ -42,6 +42,7 @@ test("a replaced query and a closed dialog discard late Worker results", (t) => 
   });
   client.open();
   const [worker] = workers;
+  assert.deepEqual(worker.messages, [{ type: "INIT" }]);
   worker.respond({ type: "READY" });
 
   client.search("first");

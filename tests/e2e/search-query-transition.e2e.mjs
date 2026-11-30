@@ -34,6 +34,10 @@ try {
   });
 
   await page.goto(base);
+  // The hotkey listener is attached on hydration, and a press before that is
+  // silently lost. The theme icon renders only after mount, so it marks the
+  // point where the first Ctrl+K is guaranteed to be heard.
+  await page.locator(".dark-mode-toggle svg").waitFor();
   await page.keyboard.press("Control+k");
   const input = page.getByRole("textbox", { name: "Search posts" });
   const results = page.locator(".search-results");

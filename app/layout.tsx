@@ -27,7 +27,9 @@ export default function RootLayout({
   const headerTitle = homeContent.description || siteConfig.description;
   
   return (
-    <html lang="en" suppressHydrationWarning className={siteFontClassName}>
+    // Next.js 16 no longer disables the global `scroll-behavior: smooth`
+    // during navigation unless this attribute opts back in.
+    <html lang="en" data-scroll-behavior="smooth" suppressHydrationWarning className={siteFontClassName}>
       <body>
         <Providers>
           <div id="wrapper">

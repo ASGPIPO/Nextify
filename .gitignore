@@ -26,8 +26,6 @@
 
 # docs (local design notes, not tracked)
 /docs/*
-# ...except the cross-repo sync convention, which is tracked
-!/docs/sync.md
 
 # production
 /build

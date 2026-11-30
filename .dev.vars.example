@@ -13,4 +13,7 @@ CF_ACCESS_AUD="your-cloudflare-access-aud-tag"
 TEAM_DOMAIN="your-team-domain"
 
 # Bypass CF Access JWT verification in local dev.
+# Only effective under `next dev` (npm run dev): the check requires
+# NODE_ENV=development, while the OpenNext worker runtime (including
+# `wrangler dev`) forces NODE_ENV=production and ignores this flag.
 LOCAL_ADMIN=1

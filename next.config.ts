@@ -5,9 +5,6 @@ const nextConfig: NextConfig = {
     unoptimized: true,
   },
   trailingSlash: true,
-  eslint: {
-    ignoreDuringBuilds: true,
-  },
   // Baseline security headers. CSP intentionally omitted: it depends on your
   // external resource allowlist (image hosts, video embeds) — add a tailored
   // Content-Security-Policy once you enumerate them.

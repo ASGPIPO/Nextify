@@ -1,11 +1,18 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   // OpenNext (Cloudflare Workers) 部署配置。替代原 next-on-pages 的 wrangler.toml。
-  // Workers 模式 + Node.js 运行时(nodejs_compat),使 /posts/[...slug] 的渲染管线
-  // (rehype-raw 等需 DOMParser)能在 Workers 上跑——这是弃用 next-on-pages 的根因。
+  // 架构现状:全部 markdown 渲染管线(rehype/shiki 等,需 Wasm/DOM)在构建期由
+  // scripts/build-content.ts 预渲染为静态数据模块(workerd 禁动态 wasm 实例化,
+  // Workers 运行时亦无 Node fs);Worker 运行时是纯数据查表服务——导入预构建数据,
+  // 处理鉴权门,返回 HTML。nodejs_compat 供 OpenNext adapter 运行时本身使用。
+  // compatibility_date 取值依据:@opennextjs/cloudflare 1.20.19 源码内置回退默认值
+  // (dist/cli/utils/create-wrangler-config.js 的 defaultCompatDate = "2026-08-01"),
+  // 早于 wrangler 4.168.0 捆绑的 workerd(1.20261123.1)。本配置沿用 1.20.1 时代的
+  // 2026-04-15 以锁定 workerd 运行时行为;该日期已超过 adapter 的 6 个月新鲜度
+  // 告警阈值(dist/cli/build/build.js),构建时会出 WARN,属预期,升级前不变更。
   "main": ".open-next/worker.js",
   "name": "nextify",
-  "compatibility_date": "2024-09-23",
+  "compatibility_date": "2026-04-15",
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
   "assets": {
     "directory": ".open-next/assets",

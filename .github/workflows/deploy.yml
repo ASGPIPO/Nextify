@@ -7,6 +7,10 @@ on:
       - master
   workflow_dispatch:
 
+concurrency:
+  group: deploy
+  cancel-in-progress: true
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
@@ -14,6 +18,8 @@ jobs:
     steps:
       - name: Checkout Code
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
@@ -24,11 +30,27 @@ jobs:
       - name: Install Dependencies
         run: npm ci --legacy-peer-deps
 
+      - name: Cache Content Build Artifacts
+        uses: actions/cache@v4
+        with:
+          path: |
+            public/pics
+            .content-cache/md
+          key: content-${{ runner.os }}-${{ hashFiles('content/posts/**', 'content/pics/**') }}
+          restore-keys: |
+            content-${{ runner.os }}-
+
+      - name: Build Content
+        run: npx tsx scripts/build-content.ts
+
       - name: Run Tests
         run: npm test --if-present
 
       - name: Run Lint
         run: npm run lint
+
+      - name: Type Check
+        run: npm run typecheck
 
       - name: Build and Deploy to Cloudflare
         run: npm run deploy
