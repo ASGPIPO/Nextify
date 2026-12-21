@@ -1,0 +1,25 @@
+2:"$Sreact.fragment"
+3:"/Nextify/_next/static/chunks/3xx6sej_654yj.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+a:I[97367,["$3"],"OutletBoundary"]
+b:"$Sreact.suspense"
+e:"ViewportBoundary"
+f:I[97367,["$3"],"$e"]
+10:"MetadataBoundary"
+11:I[97367,["$3"],"$10"]
+12:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"style":{"flex":1,"display":"flex","alignItems":"center","justifyContent":"center","padding":"2rem"},"children":["$","div",null,{"style":{"display":"flex","alignItems":"center","gap":"1rem"},"children":[["$","h1",null,{"style":{"fontSize":"2rem","fontWeight":"normal","borderRight":"1px solid var(--fg3)","paddingRight":"1rem","margin":0,"lineHeight":1},"children":"404"}],["$","p",null,{"style":{"margin":0,"color":"var(--fg2)","fontSize":"1rem"},"children":"This page could not be found."}]]}]}],null,["$","$La",null,{"children":["$","$b",null,{"name":"Next.MetadataOutlet","children":"$@c"}]}]]}],"p":"$@d","v":null,"s":"$8"}}]]
+1:[["children",{"s":"/_not-found","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$Lf",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L11",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Nextify"}],["$","meta","1",{"name":"description","content":"A minimalist blog built with Next.js"}],["$","link","2",{"rel":"icon","href":"/Nextify/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L12","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@13","v":null,"s":"$8"}},"a":"$@14","u":"$@15","b":"qOloNdpq0ahDbrhQYUSRD"}
+c:null
+15:true
+8:300
+8:C
+14:0
+6:"$undefined"
+13:"$undefined"
+d:"$undefined"

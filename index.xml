@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Nextify</title>
+    <link>https://asgpipo.github.io/Nextify</link>
+    <description>A minimalist blog built with Next.js</description>
+    <language>zh</language>
+    <item>
+      <title>海岸线电台</title>
+      <link>https://asgpipo.github.io/Nextify/posts/coastline-fm/</link>
+      <guid>https://asgpipo.github.io/Nextify/posts/coastline-fm/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>切换三个海岸频道，点亮五条音轨，在天空录下自己的旋律。</description>
+    </item>
+    <item>
+      <title>正文里的交互示例</title>
+      <link>https://asgpipo.github.io/Nextify/posts/intelligent-ui/</link>
+      <guid>https://asgpipo.github.io/Nextify/posts/intelligent-ui/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>从二分查找到贝塞尔曲线，八个可操作的 Markdown 示例。</description>
+    </item>
+    <item>
+      <title>全球宏观实验室</title>
+      <link>https://asgpipo.github.io/Nextify/posts/macro-lab/</link>
+      <guid>https://asgpipo.github.io/Nextify/posts/macro-lab/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>在地图、气泡图和数据表之间联动查看 23 个经济体的指标。</description>
+    </item>
+    <item>
+      <title>Hello World: Template Showcase</title>
+      <link>https://asgpipo.github.io/Nextify/posts/hello-world/</link>
+      <guid>https://asgpipo.github.io/Nextify/posts/hello-world/</guid>
+      <pubDate>Wed, 22 Jul 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Markdown Advanced Features Test</title>
+      <link>https://asgpipo.github.io/Nextify/posts/test-features/</link>
+      <guid>https://asgpipo.github.io/Nextify/posts/test-features/</guid>
+      <pubDate>Wed, 22 Jul 2026 00:00:00 GMT</pubDate>
+      <description>A sample post specifically for testing advanced features like TOC, code block copying, and Callout alerts.</description>
+    </item>
+  </channel>
+</rss>

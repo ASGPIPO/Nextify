@@ -1,0 +1,81 @@
+2:"$Sreact.fragment"
+3:"/Nextify/_next/static/chunks/3xx6sej_654yj.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+c:"/Nextify/_next/static/chunks/0ju8-ua8cj7-n.js"
+d:"/Nextify/_next/static/chunks/03-8puzyt5h_0.js"
+e:I[33567,["$3","$c","$d"],"HashScroll"]
+f:I[29863,["$3","$c","$d"],"SearchLanding"]
+10:I[22016,["$3","$c","$d"],""]
+11:I[52157,["$3","$c","$d"],"PreloadChunks"]
+12:I[22281,["$3","$c","$d"],"TocSidebar"]
+13:I[51333,["$3","$c","$d"],"CodeCopyWrapper"]
+1f:"ViewportBoundary"
+20:I[97367,["$3"],"$1f"]
+21:"MetadataBoundary"
+22:I[97367,["$3"],"$21"]
+23:"$Sreact.suspense"
+24:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+14:T1e71,<p>Welcome to the Gruvbox Next.js Blog Template! This is a sample post demonstrating the features of this template.</p>
+<h2 id="markdown-support">Markdown Support</h2>
+<p>Standard markdown features work beautifully:</p>
+<ul>
+<li><strong>Bold text</strong> and <em>italic text</em></li>
+<li><a href="https://github.com" target="_blank" rel="noopener noreferrer">Links</a></li>
+<li>Inline <code>code</code> snippets</li>
+</ul>
+<h3 id="obsidian-wikilinks">Obsidian WikiLinks</h3>
+<p>You can link to other posts or images using Obsidian syntax:<br>
+<code>[[hello-world]]</code></p>
+<h3 id="code-blocks">Code Blocks</h3>
+<p>Syntax highlighting is powered by Shiki with the Gruvbox theme!</p>
+<div class="code-wrapper"><button class="copy-button" aria-label="Copy code" type="button"><svg aria-hidden="true" viewBox="0 0 16 16" width="1rem" height="1rem" fill="currentColor"><path d="M0 6.75C0 5.784.784 5 1.75 5h1.5a.75.75 0 0 1 0 1.5h-1.5a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-1.5a.75.75 0 0 1 1.5 0v1.5A1.75 1.75 0 0 1 9.25 16h-7.5A1.75 1.75 0 0 1 0 14.25Z"></path><path d="M5 1.75C5 .784 5.784 0 6.75 0h7.5C15.216 0 16 .784 16 1.75v7.5A1.75 1.75 0 0 1 14.25 11h-7.5A1.75 1.75 0 0 1 5 9.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z"></path></svg></button><pre class="shiki shiki-themes gruvbox-light-medium gruvbox-dark-medium" style="--shiki-light:#3c3836;--shiki-dark:#ebdbb2;--shiki-light-bg:#fbf1c7;--shiki-dark-bg:#282828" tabindex="0"><code><span class="line"><span style="--shiki-light:#AF3A03;--shiki-dark:#FE8019">function</span><span style="--shiki-light:#B57614;--shiki-dark:#FABD2F"> sayHello</span><span style="--shiki-light:#7C6F64;--shiki-dark:#A89984">()</span><span style="--shiki-light:#7C6F64;--shiki-dark:#A89984"> {</span></span>
+<span class="line"><span style="--shiki-light:#076678;--shiki-dark:#83A598">  console</span><span style="--shiki-light:#7C6F64;--shiki-dark:#A89984">.</span><span style="--shiki-light:#B57614;--shiki-dark:#FABD2F">log</span><span style="--shiki-light:#3C3836;--shiki-dark:#EBDBB2">(</span><span style="--shiki-light:#7C6F64;--shiki-dark:#A89984">"</span><span style="--shiki-light:#79740E;--shiki-dark:#B8BB26">Hello, World!</span><span style="--shiki-light:#7C6F64;--shiki-dark:#A89984">"</span><span style="--shiki-light:#3C3836;--shiki-dark:#EBDBB2">)</span><span style="--shiki-light:#7C6F64;--shiki-dark:#A89984">;</span></span>
+<span class="line"><span style="--shiki-light:#7C6F64;--shiki-dark:#A89984">}</span></span>
+<span class="line"></span></code></pre></div>
+<h3 id="math-rendering">Math rendering</h3>
+<p>Math is natively supported using LaTeX notation!</p>
+<p>Inline math: <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mi>m</mi><msup><mi>c</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">E=mc^2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0576em;">E</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord mathnormal">m</span><span class="mord"><span class="mord mathnormal">c</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></p>
+<p>Block math:<br>
+<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></msubsup><mi>i</mi><mo>=</mo><mfrac><mrow><mi>n</mi><mo stretchy="false">(</mo><mi>n</mi><mo>+</mo><mn>1</mn><mo stretchy="false">)</mo></mrow><mn>2</mn></mfrac></mrow><annotation encoding="application/x-tex">\sum_{i=1}^{n} i = \frac{n(n+1)}{2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.104em;vertical-align:-0.2997em;"></span><span class="mop"><span class="mop op-symbol small-op" style="position:relative;top:0em;">∑</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8043em;"><span style="top:-2.4003em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">i</span><span class="mrel mtight">=</span><span class="mord mtight">1</span></span></span></span><span style="top:-3.2029em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2997em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">i</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.355em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.01em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.485em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span><span class="mopen mtight">(</span><span class="mord mathnormal mtight">n</span><span class="mbin mtight">+</span><span class="mord mtight">1</span><span class="mclose mtight">)</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></p>
+<h3 id="mermaid-diagrams">Mermaid Diagrams</h3>
+<p>Interactive Mermaid diagrams with pan and zoom capabilities:</p>
+<div class="mermaid" data-mermaid="true">graph TD
+    A[Hard work] --> B(Success)
+    C[Good sleep] --> B
+</div>
+<h3 id="image-slider">Image Slider</h3>
+<p>Click on any of the beautiful gruvbox landscapes below to test out the new interactive <code>ImageViewer</code> slider! You can swipe, pinch to zoom, or use your keyboard arrows to navigate.</p>
+<p><img src="/Nextify/pics/41f12901415beec5.avif" alt="Sunset Landscape" loading="lazy" decoding="async" width="1024" height="1024"><br>
+<img src="/Nextify/pics/171c74cdbb4c8208.avif" alt="Night Forest" loading="lazy" decoding="async" width="1024" height="1024"><br>
+<img src="/Nextify/pics/1739b9123c5e075f.avif" alt="Desert Sun" loading="lazy" decoding="async" width="1024" height="1024"></p>b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","main",null,{"id":"main","className":"post","children":[["$","$Le","hello-world",{}],["$","$Lf","landing-hello-world",{}],["$","div",null,{"className":"post-heading","children":[["$","h1",null,{"className":"post-title","children":"Hello World: Template Showcase"}],["$","div",null,{"className":"publish-metadata","children":[["$","svg",null,{"width":"0.75em","height":"0.75em","viewBox":"0 0 24 24","fill":"none","xmlns":"http://www.w3.org/2000/svg","aria-hidden":"true","children":["$","path",null,{"d":"M3 9H21M7 3V5M17 3V5M6 13H8M6 17H8M11 13H13M11 17H13M16 13H18M16 17H18M6.2 21H17.8C18.9201 21 19.4802 21 19.908 20.782C20.2843 20.5903 20.5903 20.2843 20.782 19.908C21 19.4802 21 18.9201 21 17.8V8.2C21 7.07989 21 6.51984 20.782 6.09202C20.5903 5.71569 20.2843 5.40973 19.908 5.21799C19.4802 5 18.9201 5 17.8 5H6.2C5.0799 5 4.51984 5 4.09202 5.21799C3.71569 5.40973 3.40973 5.71569 3.21799 6.09202C3 6.51984 3 7.07989 3 8.2V17.8C3 18.9201 3 19.4802 3.21799 19.908C3.40973 20.2843 3.71569 20.5903 4.09202 20.782C4.51984 21 5.07989 21 6.2 21Z","stroke":"currentColor","strokeWidth":"2","strokeLinecap":"round","strokeLinejoin":"round"}]}]," ",["$","time",null,{"dateTime":"2026-07-22T00:00:00.000Z","children":"22 July 2026"}]," ",["$","span",null,{"children":[["$","svg",null,{"width":"0.75em","height":"0.75em","viewBox":"0 0 24 24","fill":"none","xmlns":"http://www.w3.org/2000/svg","aria-hidden":"true","children":["$","path",null,{"d":"M15.4998 5.49994L18.3282 8.32837M3 20.9997L3.04745 20.6675C3.21536 19.4922 3.29932 18.9045 3.49029 18.3558C3.65975 17.8689 3.89124 17.4059 4.17906 16.9783C4.50341 16.4963 4.92319 16.0765 5.76274 15.237L17.4107 3.58896C18.1918 2.80791 19.4581 2.80791 20.2392 3.58896C21.0202 4.37001 21.0202 5.63634 20.2392 6.41739L8.37744 18.2791C7.61579 19.0408 7.23497 19.4216 6.8012 19.7244C6.41618 19.9932 6.00093 20.2159 5.56398 20.3879C5.07171 20.5817 4.54375 20.6882 3.48793 20.9012L3 20.9997Z","stroke":"currentColor","strokeWidth":"2","strokeLinecap":"round","strokeLinejoin":"round"}]}]," ",149," words"]}]," ",["$","span",null,{"children":[["$","svg",null,{"width":"0.75em","height":"0.75em","viewBox":"0 0 24 24","fill":"none","xmlns":"http://www.w3.org/2000/svg","aria-hidden":"true","children":["$","path",null,{"d":"M12 7V12L14.5 13.5M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z","stroke":"currentColor","strokeWidth":"2","strokeLinecap":"round","strokeLinejoin":"round"}]}]," ~",1," ","min"]}]]}]]}],["$","div",null,{"className":"post-tags","children":[["$","$L10","Template",{"className":"link tag","href":"/tags/template/","children":["#","Template"]}],["$","$L10","Showcase",{"className":"link tag","href":"/tags/showcase/","children":["#","Showcase"]}]]}],[["$","$L11",null,{"moduleIds":["1446717997336217105"]}],null],["$","div",null,{"className":"post-body","children":[["$","$L12",null,{"toc":[{"depth":2,"text":"Markdown Support","id":"markdown-support"},{"depth":3,"text":"Obsidian WikiLinks","id":"obsidian-wikilinks"},{"depth":3,"text":"Code Blocks","id":"code-blocks"},{"depth":3,"text":"Math rendering","id":"math-rendering"},{"depth":3,"text":"Mermaid Diagrams","id":"mermaid-diagrams"},{"depth":3,"text":"Image Slider","id":"image-slider"}]}],["$","$L13",null,{"children":[false,["$","article",null,{"className":"content","dangerouslySetInnerHTML":{"__html":"$14"},"suppressHydrationWarning":true}]]}]]}],"$undefined","$L15","$L16","$L17","$L18"]}],["$L19","$L1a","$L1b","$L1c"],"$L1d"]}],"p":"$@1e","v":null,"s":"$8"}}]]
+9:[["children",{"s":{"n":"slug","t":"c","k":"hello-world","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$7","s":"$8"},"c":"$Qb"}]]
+1:[["children",{"s":"posts","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L20",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$23",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Hello World: Template Showcase"}],["$","link","1",{"rel":"icon","href":"/Nextify/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L24","2",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@25","v":null,"s":"$8"}},"a":"$@26","u":"$@27","b":"qOloNdpq0ahDbrhQYUSRD"}
+28:I[42100,["$3","$c","$d"],"BackToTop"]
+29:I[61123,["$3","$c","$d"],"ImageViewer"]
+2a:I[99430,["$3","$c","$d"],"MermaidRenderer"]
+2b:I[97367,["$3"],"OutletBoundary"]
+:HL["/Nextify/_next/static/chunks/32ldkb6ro45lr.css","style"]
+:HL["/Nextify/_next/static/chunks/3c4-ozf1dxam2.css","style"]
+15:["$","$L28",null,{}]
+16:["$","$L29","viewer-hello-world",{}]
+17:["$","$L2a","mermaid-hello-world",{}]
+18:["$","div",null,{"className":"paginator","children":[["$","$L10",null,{"className":"link","href":"/posts/test-features/","title":"Markdown Advanced Features Test","children":["← ","Markdown Advanced Features Test"]}],["$","$L10",null,{"className":"link","href":"/posts/macro-lab/","title":"全球宏观实验室","children":["全球宏观实验室"," →"]}]]}]
+19:["$","link","0",{"rel":"stylesheet","href":"/Nextify/_next/static/chunks/32ldkb6ro45lr.css","precedence":"next"}]
+1a:["$","link","1",{"rel":"stylesheet","href":"/Nextify/_next/static/chunks/3c4-ozf1dxam2.css","precedence":"next"}]
+1b:["$","script","script-0",{"src":"/Nextify/_next/static/chunks/0ju8-ua8cj7-n.js","async":true}]
+1c:["$","script","script-1",{"src":"/Nextify/_next/static/chunks/03-8puzyt5h_0.js","async":true}]
+1d:["$","$L2b",null,{"children":["$","$23",null,{"name":"Next.MetadataOutlet","children":"$@2c"}]}]
+27:true
+8:300
+2c:null
+8:C
+26:0
+a:"$undefined"
+6:"$undefined"
+25:"$undefined"
+1e:"$undefined"

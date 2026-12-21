@@ -1,0 +1,28 @@
+2:"$Sreact.fragment"
+3:"/Nextify/_next/static/chunks/3xx6sej_654yj.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+c:I[22016,["$3"],""]
+d:I[97367,["$3"],"OutletBoundary"]
+e:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[97367,["$3"],"$11"]
+13:"MetadataBoundary"
+14:I[97367,["$3"],"$13"]
+15:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","main",null,{"id":"main","className":"archive","children":[["$","h1",null,{"children":"示例"}],["$","div",null,{"className":"post-group","children":["$","ul",null,{"children":[["$","li","coastline-fm",{"className":"post-list-entry","children":[["$","$Lc",null,{"className":"link","href":"/posts/coastline-fm/","children":"海岸线电台"}],["$","time",null,{"dateTime":"2026-12-21T00:00:00.000Z","children":"21 December 2026"}]]}],["$","li","intelligent-ui",{"className":"post-list-entry","children":[["$","$Lc",null,{"className":"link","href":"/posts/intelligent-ui/","children":"正文里的交互示例"}],["$","time",null,{"dateTime":"2026-12-21T00:00:00.000Z","children":"21 December 2026"}]]}],["$","li","macro-lab",{"className":"post-list-entry","children":[["$","$Lc",null,{"className":"link","href":"/posts/macro-lab/","children":"全球宏观实验室"}],["$","time",null,{"dateTime":"2026-12-21T00:00:00.000Z","children":"21 December 2026"}]]}]]}]}],null]}],null,["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$8"}}]]
+9:[["children",{"s":{"n":"category","t":"d","k":"%E7%A4%BA%E4%BE%8B","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$7","s":"$8"},"c":"$Qb"}]]
+1:[["children",{"s":"categories","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"示例"}],["$","meta","1",{"name":"description","content":"A minimalist blog built with Next.js"}],["$","link","2",{"rel":"icon","href":"/Nextify/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L15","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@16","v":null,"s":"$8"}},"a":"$@17","u":"$@18","b":"qOloNdpq0ahDbrhQYUSRD"}
+f:null
+18:true
+8:300
+8:C
+17:0
+a:"$undefined"
+6:"$undefined"
+16:"$undefined"
+10:"$undefined"

@@ -1,0 +1,1805 @@
+1:"$Sreact.fragment"
+2:"/Nextify/_next/static/chunks/3xx6sej_654yj.js"
+3:I[49814,["$2"],"Providers"]
+4:I[92811,["$2"],"Scrollbars"]
+5:"/Nextify/_next/static/chunks/0ju8-ua8cj7-n.js"
+6:"/Nextify/_next/static/chunks/03-8puzyt5h_0.js"
+7:I[22016,["$2","$5","$6"],""]
+8:I[87999,["$2"],"DarkModeToggle"]
+17:I[68027,["$2"],"default",1]
+:HL["/Nextify/_next/static/chunks/3-7fdemi3tjnh.css","style"]
+:HL["/Nextify/_next/static/media/lmmono_normal-s.p.0cv_xjxghfs8d.woff","font",{"crossOrigin":"","type":"font/woff"}]
+:HL["/Nextify/_next/static/media/lmroman_normal-s.p.2h_6tb_3an7r7.woff","font",{"crossOrigin":"","type":"font/woff"}]
+:HL["/Nextify/_next/static/chunks/32ldkb6ro45lr.css","style"]
+:HL["/Nextify/_next/static/chunks/3c4-ozf1dxam2.css","style"]
+9:T840,M10.07031,20.50291a1.00008,1.00008,0,0,0-1.18115-.9834c-1.30908.24024-2.96191.27637-3.40137-.958a5.70754,5.70754,0,0,0-1.83691-2.415,1.20073,1.20073,0,0,1-.1665-.10938,1,1,0,0,0-.93067-.64551H2.54883a.99965.99965,0,0,0-1,.99512c-.00391.81543.811,1.33789,1.1416,1.51465a4.4408,4.4408,0,0,1,.92383,1.35937c.36426,1.02344,1.42285,2.57617,4.46582,2.376.001.03516.00195.06836.00244.09863l.00439.26758a1,1,0,0,0,2,0l-.00488-.31836C10.07715,21.4951,10.07031,21.22068,10.07031,20.50291Zm10.667-15.126c.03174-.125.063-.26367.09034-.41992a6.27792,6.27792,0,0,0-.40821-3.293,1.002,1.002,0,0,0-.61572-.58007c-.356-.12012-1.67041-.35645-4.18408,1.25a13.86918,13.86918,0,0,0-6.354,0C6.76221.751,5.45459.9658,5.10205,1.07908a.99744.99744,0,0,0-.63135.584,6.3003,6.3003,0,0,0-.40332,3.35644c.02442.12793.05078.2461.07813.35449A6.26928,6.26928,0,0,0,2.89014,9.20311a8.42168,8.42168,0,0,0,.04248.92187c.334,4.60254,3.334,5.98438,5.42431,6.459-.04345.125-.083.25878-.11816.40039a1.00023,1.00023,0,0,0,1.94238.47851,1.6784,1.6784,0,0,1,.46778-.87793.99947.99947,0,0,0-.5459-1.74512c-3.4541-.39453-4.95362-1.80175-5.1792-4.89843a6.61076,6.61076,0,0,1-.03369-.73828,4.25769,4.25769,0,0,1,.91943-2.71289,3.022,3.022,0,0,1,.1958-.23145.99988.99988,0,0,0,.188-1.02441,3.3876,3.3876,0,0,1-.15527-.55567A4.09356,4.09356,0,0,1,6.1167,3.06346a7.54263,7.54263,0,0,1,2.415,1.17968,1.00877,1.00877,0,0,0,.82764.13282,11.77716,11.77716,0,0,1,6.17285.001,1.00549,1.00549,0,0,0,.83056-.13769,7.572,7.572,0,0,1,2.40528-1.19043,4.03977,4.03977,0,0,1,.0874,1.57812,3.205,3.205,0,0,1-.16895.60743.9999.9999,0,0,0,.188,1.02441c.07715.08691.1543.18066.22363.26855A4.12186,4.12186,0,0,1,20,9.20311a7.03888,7.03888,0,0,1-.0376.77734c-.22021,3.05566-1.72558,4.46387-5.1958,4.85937a1,1,0,0,0-.54541,1.7461,1.63079,1.63079,0,0,1,.46631.9082,3.06079,3.06079,0,0,1,.09229.81934v2.334C14.77,21.2949,14.77,21.78025,14.77,22.00291a1,1,0,1,0,2,0c0-.2168,0-.69238.00977-1.33984V18.31346a4.8815,4.8815,0,0,0-.15479-1.31153,4.25638,4.25638,0,0,0-.11621-.416,6.51258,6.51258,0,0,0,5.44531-6.42383A8.69677,8.69677,0,0,0,22,9.20311,6.13062,6.13062,0,0,0,20.7373,5.37693Z11:X
+14:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$L15","p":false,"v":null}}]]
+12:[["children",{"s":{"n":"slug","t":"c","k":"intelligent-ui","s":[]},"h":512,"d":{"r":"$L13","p":false,"v":"$11"},"c":"$Q14"}]]
+f:[["children",{"s":"posts","h":512,"d":{"r":"$L10","p":false,"v":"$11"},"c":"$Q12"}]]
+0:{"P":null,"c":["","posts","intelligent-ui",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/Nextify/_next/static/chunks/3-7fdemi3tjnh.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/Nextify/_next/static/chunks/3xx6sej_654yj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-scroll-behavior":"smooth","suppressHydrationWarning":true,"className":"A90KAW_variable JeGk8G_variable _4aME7W_variable","children":["$","body",null,{"children":["$","$L3",null,{"children":[["$","$L4",null,{}],["$","div",null,{"id":"wrapper","children":[[["$","header",null,{"id":"header","children":[["$","h1",null,{"children":[["$","$L7",null,{"href":"/","children":"A minimalist blog built with Next.js"}],["$","$L8",null,{}]]}],["$","nav",null,{"children":[["$","span","/posts/",{"className":"nav-bar-item","children":[["$","span",null,{"className":"icon","children":["$","svg",null,{"width":"1em","height":"1em","viewBox":"0 0 24 24","xmlns":"http://www.w3.org/2000/svg","fill":"currentColor","className":"$undefined","aria-hidden":"true","children":["$","path",null,{"d":"M17,11H16a1,1,0,0,0,0,2h1a1,1,0,0,0,0-2Zm0,4H16a1,1,0,0,0,0,2h1a1,1,0,0,0,0-2ZM11,9h6a1,1,0,0,0,0-2H11a1,1,0,0,0,0,2ZM21,3H7A1,1,0,0,0,6,4V7H3A1,1,0,0,0,2,8V18a3,3,0,0,0,3,3H18a4,4,0,0,0,4-4V4A1,1,0,0,0,21,3ZM6,18a1,1,0,0,1-2,0V9H6Zm14-1a2,2,0,0,1-2,2H7.82A3,3,0,0,0,8,18V5H20Zm-9-4h1a1,1,0,0,0,0-2H11a1,1,0,0,0,0,2Zm0,4h1a1,1,0,0,0,0-2H11a1,1,0,0,0,0,2Z"}]}]}],["$","$L7",null,{"className":"link","href":"/posts/","children":"Blog"}]]}],["$","span","/Nextify/index.xml",{"className":"nav-bar-item","children":[["$","span",null,{"className":"icon","children":["$","svg",null,{"width":"1em","height":"1em","viewBox":"0 0 24 24","xmlns":"http://www.w3.org/2000/svg","fill":"currentColor","className":"$undefined","aria-hidden":"true","children":["$","path",null,{"d":"M2.88,16.88a3,3,0,0,0,0,4.24,3,3,0,0,0,4.24,0,3,3,0,0,0-4.24-4.24Zm2.83,2.83a1,1,0,0,1-1.42-1.42,1,1,0,0,1,1.42,0A1,1,0,0,1,5.71,19.71ZM5,12a1,1,0,0,0,0,2,5,5,0,0,1,5,5,1,1,0,0,0,2,0,7,7,0,0,0-7-7ZM5,8a1,1,0,0,0,0,2,9,9,0,0,1,9,9,1,1,0,0,0,2,0,11.08,11.08,0,0,0-3.22-7.78A11.08,11.08,0,0,0,5,8Zm10.61.39A15.11,15.11,0,0,0,5,4,1,1,0,0,0,5,6,13,13,0,0,1,18,19a1,1,0,0,0,2,0A15.11,15.11,0,0,0,15.61,8.39Z"}]}]}],["$","a",null,{"className":"link","href":"/Nextify/index.xml","children":"RSS"}]]}],["$","span","https://github.com/ASGPIPO",{"className":"nav-bar-item","children":[["$","span",null,{"className":"icon","children":["$","svg",null,{"width":"1em","height":"1em","viewBox":"0 0 24 24","xmlns":"http://www.w3.org/2000/svg","fill":"currentColor","className":"$undefined","aria-hidden":"true","children":["$","path",null,{"d":"$9"}]}]}],"$La"]}]]}],"$Lb"]}],"$Lc"],"$Ld","$Le"]}]]}]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":"$L16","p":false,"v":null}},"m":"$undefined","G":["$17",["$L18"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"qOloNdpq0ahDbrhQYUSRD"}
+19:I[77855,["$2"],"SearchModal"]
+1a:I[39756,["$2"],"default"]
+1b:I[37457,["$2"],"default"]
+1d:I[97367,["$2"],"OutletBoundary"]
+1e:"$Sreact.suspense"
+20:"ViewportBoundary"
+21:I[97367,["$2"],"$20"]
+23:"MetadataBoundary"
+24:I[97367,["$2"],"$23"]
+a:["$","a",null,{"className":"link","href":"https://github.com/ASGPIPO","children":"GitHub"}]
+b:["$","$L19",null,{}]
+c:["$","hr",null,{"className":"head-rule"}]
+d:["$","$L1a",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L1b",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"style":{"flex":1,"display":"flex","alignItems":"center","justifyContent":"center","padding":"2rem"},"children":["$","div",null,{"style":{"display":"flex","alignItems":"center","gap":"1rem"},"children":[["$","h1",null,{"style":{"fontSize":"2rem","fontWeight":"normal","borderRight":"1px solid var(--fg3)","paddingRight":"1rem","margin":0,"lineHeight":1},"children":"404"}],["$","p",null,{"style":{"margin":0,"color":"var(--fg2)","fontSize":"1rem"},"children":"This page could not be found."}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]
+e:["$","footer",null,{"id":"footer","children":[["$","div",null,{"children":["$","span",null,{"children":["Based on"," ",["$","a",null,{"className":"link","href":"https://github.com/michaelneuper/hugo-texify3","target":"_blank","rel":"noopener noreferrer","children":"TeXify3"}]," ","(Next.js port)"]}]}],["$","div",null,{"children":["$","span",null,{"children":["Copyright © ",2026," ","ASGPIPO"]}]}]]}]
+10:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L1b",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+13:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L1b",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+15:["$","$1","c",{"children":["$L1c",[["$","link","0",{"rel":"stylesheet","href":"/Nextify/_next/static/chunks/32ldkb6ro45lr.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/Nextify/_next/static/chunks/3c4-ozf1dxam2.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/Nextify/_next/static/chunks/0ju8-ua8cj7-n.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/Nextify/_next/static/chunks/03-8puzyt5h_0.js","async":true,"nonce":"$undefined"}]],["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}]
+16:["$","$1","h",{"children":[null,["$","$L21",null,{"children":"$L22"}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":"$L25"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+18:["$","link","0",{"rel":"stylesheet","href":"/Nextify/_next/static/chunks/3-7fdemi3tjnh.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+26:I[33567,["$2","$5","$6"],"HashScroll"]
+27:I[29863,["$2","$5","$6"],"SearchLanding"]
+28:I[22281,["$2","$5","$6"],"TocSidebar"]
+29:I[51333,["$2","$5","$6"],"CodeCopyWrapper"]
+2a:I[71780,["$2","$5","$6"],"HtmlCharts"]
+11:C
+2b:Tc139,<style>:where(:root) {
+  --accent: var(--blue, #076678);
+  --gap: 12px;
+  background: var(--bg);
+  --radius: 4px;
+  color-scheme: light;
+}
+:where(:root.darkmode) {
+  --accent: var(--blue, #83a598);
+  color-scheme: dark;
+}
+:where(body) {
+  color: var(--fg1, CanvasText);
+  font: 14px/1.55 var(--font-reading, system-ui, sans-serif);
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+*, *::before, *::after { box-sizing: border-box }
+[hidden] { display: none !important }
+:where(h1, h2, h3, h4, p, pre, blockquote, figure, dl, dd, ul, ol, fieldset, input) { margin: 0 }
+:where(h1, h2, h3, h4) { color: var(--fg, CanvasText); line-height: 1.35; text-wrap: balance }
+:where(h1) { font-size: 1.4em }
+:where(h2) { font-size: 1.2em }
+:where(h3, h4) { font-size: 1.05em }
+:where(small, .note, figcaption) { font-size: .9em }
+:where(small, .muted, .note, figcaption, dt) { color: var(--fg3, #665c54) }
+:where(ol, ul) { padding-inline-start: 1.5em }
+:where(a) { color: var(--accent); text-underline-offset: .2em }
+:where(hr) { width: 100%; margin: 0; border: none; border-top: 1px solid var(--bg2, #bdae93) }
+:where(pre, .scroll) { overflow: auto; max-width: 100%; scrollbar-width: thin }
+:where(pre, code, kbd) {
+  font: .95em/1.6 ui-monospace, monospace;
+  background: var(--bg_s, #ebddb9);
+  border-radius: var(--radius);
+  padding: .1em .3em;
+}
+:where(kbd) { border: 1px solid var(--bg2, #bdae93); border-bottom-width: 2px }
+:where(pre) { padding: .8em }
+:where(pre code) { background: none; padding: 0; font: inherit }
+:where(ins, del) { background: color-mix(in srgb, var(--change) 16%, transparent); padding: .1em .15em }
+:where(ins) { --change: var(--aqua, #427b58); text-decoration: none }
+:where(del) { --change: var(--red, #9d0006) }
+:where(img, svg, video, canvas, progress, meter, textarea, input, select) { max-width: 100% }
+.grid, .stack, .compare { display: grid }
+:where(.grid, .stack, .compare, .row, .spread) { gap: var(--gap) }
+:where(.grid) { grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--min, 12rem)), 1fr)) }
+.compare { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start }
+@media (max-width: 460px) {
+  .compare { grid-template-columns: minmax(0, 1fr) }
+}
+.row, .spread, .tabs { display: flex; flex-wrap: wrap; align-items: center }
+:where(.spread) { justify-content: space-between }
+:where(.tabs) { gap: 6px }
+:where(.grid, .stack, .compare, .row, .spread, .tabs) > * { min-width: 0 }
+:where(.stat small, .stat strong) { display: block }
+:where(.stat strong) { font-size: 1.55em; line-height: 1.3; color: var(--fg, CanvasText) }
+:where(.callout, blockquote) { padding-inline-start: var(--gap); border-inline-start: 3px solid var(--accent) }
+:where(.timeline, .steps) { list-style: none; padding: 0; counter-reset: step }
+:where(.timeline, .steps) > li {
+  position: relative;
+  padding-inline-start: 2.2em;
+  counter-increment: step;
+}
+:where(.timeline, .steps) > li:not(:last-child) { padding-bottom: var(--gap) }
+:where(.timeline, .steps) > li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  inset-block: 1.55em 0;
+  inset-inline-start: .75em;
+  border-inline-start: 1px solid var(--bg2, #bdae93);
+}
+:where(.timeline, .steps) > li::before {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-start: 0;
+  content: counter(step);
+  display: grid;
+  place-items: center;
+  width: 1.55em;
+  height: 1.55em;
+  line-height: 1;
+  border: 1px solid var(--bg3, #a89984);
+  border-radius: 50%;
+}
+:where(.steps) > li[aria-current=step]::before {
+  color: var(--bg, #f2e7c4);
+  background: var(--accent);
+  border-color: transparent;
+}
+:where(.timeline) > li::before {
+  content: "";
+  inset-block-start: .45em;
+  inset-inline-start: .45em;
+  width: .65em;
+  height: .65em;
+  border: 0;
+  background: var(--accent);
+}
+:where(.timeline) > li:not(:last-child)::after { top: 1.1em; bottom: -.45em }
+:where(table) { width: 100%; border-collapse: collapse }
+:where(th, td) { padding: .5em .65em; border-bottom: 1px solid var(--bg2, #bdae93); text-align: start }
+:where(th) { color: var(--fg3, #665c54); font-weight: 600 }
+:where(th:first-child, td:first-child) { padding-inline-start: 0 }
+:where(th:last-child, td:last-child) { padding-inline-end: 0 }
+:where(fieldset) { padding: 0; border: 0; min-width: 0 }
+:where(legend, summary) { font-weight: 600 }
+:where(summary) { cursor: pointer; padding-block: .35em }
+:where(summary)::marker { color: var(--accent) }
+:where(button, input, select, textarea) { font: inherit; color: inherit; accent-color: var(--accent) }
+:where(button, select, textarea, input:not([type=range],[type=radio],[type=checkbox],[type=file],[type=color])) {
+  padding: .4em .75em;
+  border-radius: var(--radius);
+  border: 1px solid var(--bg3, #a89984);
+  background: transparent;
+  min-height: 2.4em;
+}
+:where(select option) { background: var(--bg, Canvas); color: var(--fg1, CanvasText) }
+:where(button, select, input:is([type=checkbox],[type=radio],[type=range])) { cursor: pointer }
+:where(input:is([type=checkbox],[type=radio])) { vertical-align: -.1em }
+:where(input[type=range]) { width: 100%; min-height: 1.75em }
+:where(.row, .spread) > input[type=range] { flex: 1 1 8em }
+@media (forced-colors: none) {
+  :where(input[type=range], meter, progress[value]) {
+    appearance: none;
+    overflow: hidden;
+    --track: color-mix(in srgb, var(--fg1) 23%, var(--bg));
+  }
+  :where(meter, progress[value]) {
+    height: 4px;
+    border: none;
+    border-radius: 2px;
+    background: var(--track);
+  }
+  meter::-webkit-meter-inner-element { display: block; height: 100% }
+  meter::-webkit-meter-bar {
+    position: static;
+    height: 100%;
+    border: none;
+    background: transparent;
+  }
+  meter::-webkit-meter-optimum-value { background: var(--aqua) }
+  meter::-webkit-meter-suboptimum-value { background: var(--yellow) }
+  meter::-webkit-meter-even-less-good-value { background: var(--red) }
+  meter::-moz-meter-bar { background: var(--aqua) }
+  meter:-moz-meter-sub-optimum::-moz-meter-bar { background: var(--yellow) }
+  meter:-moz-meter-sub-sub-optimum::-moz-meter-bar { background: var(--red) }
+  progress[value]::-webkit-progress-bar { background: transparent }
+  progress[value]::-webkit-progress-value { background: var(--accent) }
+  progress[value]::-moz-progress-bar { background: var(--accent) }
+  :where(input[type=range]) {
+    background: transparent;
+    --knob: var(--accent);
+  }
+  :where(input[type=range]:is(:hover, :active):enabled) {
+    --knob: color-mix(in srgb, var(--accent) 75%, var(--fg));
+  }
+  :where(input[type=range])::-webkit-slider-runnable-track {
+    height: 4px;
+    border-radius: 2px;
+    background: var(--track);
+  }
+  :where(input[type=range])::-webkit-slider-thumb {
+    appearance: none;
+    margin-top: -6px;
+    width: 16px;
+    height: 16px;
+    border: 2px solid var(--bg);
+    border-radius: 50%;
+    background: var(--knob);
+    box-shadow: -100vw 0 0 calc(100vw - 17px) var(--accent);
+    clip-path: polygon(-100vw 6px, 0 6px, 0 0, 100% 0, 100% 100%, 0 100%, 0 10px, -100vw 10px);
+  }
+  :where(input[type=range]:dir(rtl))::-webkit-slider-thumb { transform: scaleX(-1) }
+  :where(input[type=range])::-moz-range-track {
+    height: 4px;
+    border-radius: 2px;
+    background: var(--track);
+  }
+  :where(input[type=range])::-moz-range-progress {
+    height: 4px;
+    border-radius: 2px;
+    background: var(--accent);
+  }
+  :where(input[type=range])::-moz-range-thumb {
+    width: 12px;
+    height: 12px;
+    border: 2px solid var(--bg);
+    border-radius: 50%;
+    background: var(--knob);
+  }
+}
+:where(input[type=number]) { width: 7em }
+:where(progress, meter) { width: 100%; accent-color: var(--accent) }
+:where(output) { color: var(--accent); font-weight: 600 }
+:where(button:hover:enabled, summary:hover) { background-color: var(--bg_s, #ebddb9) }
+button:where(.primary, [aria-pressed=true], [aria-selected=true]) {
+  background: var(--fg1, #3c3836);
+  color: var(--bg, #f2e7c4);
+  border-color: transparent;
+}
+:where(button, input, select, textarea):disabled { cursor: not-allowed; opacity: .55 }
+:where(:focus-visible) { outline: 2px solid var(--accent); outline-offset: -2px }
+button:where(.primary, [aria-pressed=true], [aria-selected=true]):focus-visible {
+  outline-color: currentColor;
+  outline-offset: -4px;
+}
+@media (pointer: coarse) {
+  :where(button, summary, select, input[type=range]) { min-height: 40px }
+}
+
+.tabs[aria-orientation=vertical] { flex-direction: column; align-items: stretch }
+@media (prefers-reduced-motion: no-preference) {
+  :where(button) { transition: background-color .14s, color .14s }
+  :where([role=tabpanel], .ui-chart) { animation: reveal .14s ease-out }
+  @keyframes reveal { from { opacity: .65 } }
+}
+
+.ui-steps > input[type=range] { flex-basis: 3em }
+.ui-quiz { display: grid; gap: 6px }
+.ui-quiz legend { margin-bottom: var(--gap) }
+.ui-quiz button { text-align: start }
+.ui-quiz button[aria-disabled] { cursor: default }
+.ui-quiz button[data-result] {
+  border-color: var(--result);
+  background: color-mix(in srgb, var(--result) 10%, transparent);
+}
+.ui-quiz [data-result=correct] { --result: var(--aqua) }
+.ui-quiz [data-result=wrong] { --result: var(--red) }
+.ui-quiz + :empty { display: none }
+.ui-quiz ~ button { justify-self: start }
+.ui-table :is(th, td) { white-space: nowrap; font-variant-numeric: tabular-nums }
+.ui-table th { padding-block: 0 }
+.ui-table button { padding-inline: 0; border: none }
+.ui-table button::after { content: "↕"; margin-inline-start: .4em; color: var(--fg3) }
+.ui-table [aria-sort] button { color: var(--accent) }
+.ui-table [aria-sort=ascending] button::after { content: "↑" }
+.ui-table [aria-sort=descending] button::after { content: "↓" }
+</style>
+<style>.ui-chart {
+  --plot-height: 172px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--gap);
+  margin: 0;
+  font-size: 13px;
+}
+.ui-chart figcaption { color: var(--fg1); font-size: 1.08em; font-weight: 650 }
+.ui-chart-legend, .ui-chart-readout {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 16px;
+  color: var(--fg2);
+  font-weight: 400;
+}
+.ui-chart-key::before {
+  content: "";
+  display: inline-block;
+  background: var(--ink);
+  width: .7em;
+  height: .7em;
+  margin-right: .4em;
+  border-radius: 1px;
+}
+.ui-chart-scroll { overflow-x: auto; scrollbar-width: thin }
+.ui-chart-axes {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 8px;
+  padding-top: 10px;
+}
+.ui-chart-ticks {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: var(--plot-height);
+  line-height: 0;
+  text-align: right;
+  font-size: 12px;
+  color: var(--fg3);
+}
+.ui-chart-item {
+  display: flex;
+  align-items: center;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  font: inherit;
+  border-radius: 2px;
+  min-width: 0;
+  color: var(--fg2);
+}
+.ui-chart-item:is(:hover, [aria-pressed=true]) {
+  background: color-mix(in srgb, var(--fg2) 9%, transparent);
+  color: var(--fg);
+}
+.ui-chart-item[aria-pressed=true] .ui-chart-label { font-weight: bold }
+.ui-chart-vertical { position: relative; display: flex; isolation: isolate }
+.ui-chart-vertical::before, .ui-chart-vertical svg {
+  position: absolute;
+  width: 100%;
+  height: var(--plot-height);
+  pointer-events: none;
+}
+.ui-chart-vertical::before {
+  content: "";
+  border-bottom: 1px solid var(--bg3);
+  background-image:
+    linear-gradient(to top, transparent var(--zero, 0%), var(--fg3) var(--zero, 0%), var(--fg3) calc(var(--zero, 0%) + 1px), transparent 0),
+    linear-gradient(to bottom, var(--bg2) 1px, transparent 1px);
+  background-size: 100% 100%, 100% calc(100% / var(--steps));
+  z-index: -1;
+}
+.ui-chart-vertical .ui-chart-item { flex: 1; flex-direction: column-reverse; justify-content: start }
+.ui-chart-vertical .ui-chart-label { width: 100%; font-size: 12px; padding-block: 6px }
+.ui-chart-track { display: flex; flex: 1; min-width: 0; gap: 2px }
+.ui-chart-track i { border-radius: 2px }
+.ui-chart-vertical .ui-chart-track {
+  flex: none;
+  align-items: end;
+  justify-content: center;
+  height: var(--plot-height);
+  width: 80%;
+}
+.ui-chart-vertical i { flex: 1; max-width: 30px; border-radius: 2px 2px 0 0 }
+.ui-chart-vertical .stacked { flex-direction: column-reverse; align-items: center; justify-content: flex-start; gap: 0 }
+.ui-chart-vertical .stacked i { flex: none; width: 100%; border-radius: 0 }
+.ui-chart-horizontal { display: grid; grid-template-columns: fit-content(35%) 1fr max-content; align-items: center }
+.ui-chart-horizontal .ui-chart-item {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: subgrid;
+  gap: 10px;
+  text-align: start;
+  padding: 7px 4px;
+}
+.ui-chart-horizontal .ui-chart-track {
+  flex-direction: column;
+  background: linear-gradient(to right, transparent var(--zero, -2px), var(--fg3) var(--zero, -2px), var(--fg3) calc(var(--zero, -2px) + 1px), transparent 0);
+}
+.ui-chart-horizontal .stacked { flex-direction: row; gap: 0; overflow: hidden; border-radius: 2px }
+.ui-chart-horizontal .stacked i { border-radius: 0 }
+.ui-chart-horizontal i { height: 12px }
+.ui-chart-horizontal b { text-align: right }
+.ui-chart-spark { width: 100%; height: 36px; display: block }
+.ui-chart-spark, .ui-chart-vertical svg { overflow: visible; fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round }
+.ui-chart-vertical:has(svg) .ui-chart-track { position: relative }
+.ui-chart-vertical:has(svg) i {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  transform: translateY(50%);
+}
+.ui-chart-matrix { border-collapse: separate; border-spacing: 2px }
+.ui-chart-matrix :is(th, td) { text-align: center; border: 0; padding: 8px 5px; white-space: nowrap }
+.ui-chart-matrix th:first-child { text-align: start; padding-inline-start: 0 }
+.ui-chart-matrix td {
+  border-radius: 2px;
+  background: var(--cell);
+  color: var(--text);
+}
+@supports (color: contrast-color(red)) {
+  .ui-chart-matrix td { color: contrast-color(var(--cell)) }
+}
+.ui-chart-axes > .ui-chart-scroll { margin-top: -6px; padding-top: 6px }
+.ui-chart-histogram .ui-chart-track { width: calc(100% - 2px) }
+.ui-chart-histogram i { max-width: none }
+.ui-chart-parts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+  align-items: center;
+  gap: var(--gap);
+}
+.ui-chart-circle { width: min(100%, 10rem); margin-inline: auto }
+.ui-chart-circle svg { display: block; width: 100%; transform: rotate(-90deg) }
+.ui-chart-circle circle { cursor: pointer; opacity: .66 }
+.ui-chart-circle circle:is(.selected, :hover) { opacity: 1 }
+.ui-chart-list { display: grid; gap: 2px }
+.ui-chart-list .ui-chart-item {
+  justify-content: space-between;
+  gap: 8px;
+  text-align: left;
+  padding: .4em .6em;
+}
+.ui-chart-list b { font-variant-numeric: tabular-nums }
+.ui-chart-axes:has(.ui-chart-scatter) { padding: 14px 2em 6px 0; gap: 12px 16px }
+.ui-chart-scatter {
+  position: relative;
+  height: var(--plot-height);
+  background:
+    linear-gradient(to right, var(--bg2) 1px, transparent 1px) 0 0 / calc(100% / var(--cols)) 100%,
+    linear-gradient(to top, var(--bg2) 1px, transparent 1px) 0 0 / 100% calc(100% / var(--rows));
+  border: solid var(--bg2);
+  border-width: 1px 1px 0 0;
+}
+.ui-chart-x {
+  position: relative;
+  grid-column: 2;
+  height: 1.55em;
+  font-size: 12px;
+  color: var(--fg3);
+}
+.ui-chart-x span { position: absolute; transform: translateX(-50%); white-space: nowrap }
+.ui-chart-point {
+  position: absolute;
+  transform: translate(-50%, 50%);
+  width: 24px;
+  height: 24px;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  border-radius: 50%;
+}
+.ui-chart-point::before {
+  content: "";
+  display: block;
+  margin: auto;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--ink);
+}
+.ui-chart-point:is(:hover, [aria-pressed=true])::before {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+</style>
+<script>(() => {
+  const resolve = target => typeof target === "string" ? document.querySelector(target) : target;
+
+  function inputValue(current, raw) {
+    if (typeof current === "number") return Number(raw);
+    if (typeof current === "boolean" && (raw === "true" || raw === "false")) return raw === "true";
+    return raw;
+  }
+
+  function bind(initial, render, root = document) {
+    const container = resolve(root);
+    const groups = [...container.querySelectorAll(".tabs[data-bind]")];
+    for (const group of groups) {
+      const buttons = [...group.querySelectorAll("button")];
+      for (const button of buttons) button.dataset.bind = group.dataset.bind;
+      group.setAttribute("role", "group");
+      navigate(group, buttons);
+    }
+    const nodes = [...container.querySelectorAll("[data-bind], [data-show]")];
+    const controls = nodes.filter(el => el.hasAttribute("data-bind"));
+    const bounds = new Map();
+    const sliders = new Map();
+    let state = initial;
+
+    function set(patch) {
+      state = { ...state, ...patch };
+      for (const [key, [min, max]] of bounds) {
+        state[key] = Math.max(min, Math.min(max, state[key]));
+        const slider = sliders.get(key);
+        if (slider) {
+          slider.value = state[key];
+          state[key] = slider.valueAsNumber;
+        }
+      }
+      for (const el of nodes) {
+        const { bind: key, show, value, step } = el.dataset;
+        if (show !== undefined) {
+          el.hidden = value === undefined ? !state[show] : String(state[show]) !== value;
+        }
+        if (key === undefined || groups.includes(el)) continue;
+        const current = state[key];
+        if (el.matches("button")) {
+          if (step !== undefined) {
+            if (!bounds.has(key)) continue;
+            const [min, max] = bounds.get(key);
+            el.disabled = Number(step) < 0 ? current <= min : current >= max;
+          } else {
+            const pressed = el.hasAttribute("value") ? String(current) === el.value : !!current;
+            el.setAttribute("aria-pressed", String(pressed));
+          }
+        } else if (el.type === "checkbox") {
+          el.checked = !!current;
+        } else if (el.type === "radio") {
+          el.checked = String(current) === el.value;
+        } else if (el.matches("input,select,textarea,progress,meter")) {
+          if (el.valueAsNumber !== current && String(el.value) !== String(current)) el.value = current;
+        } else {
+          el.textContent = current ?? "";
+        }
+      }
+      render?.(state, set);
+    }
+
+    for (const el of controls) {
+      const { bind: key, step } = el.dataset;
+      if (el.matches("button")) {
+        if (!el.hasAttribute("type")) el.type = "button";
+        el.addEventListener("click", () => {
+          const current = state[key];
+          if (step !== undefined) {
+            const slider = sliders.get(key);
+            let next = Number(current) + Number(step);
+            if (slider && slider.step !== "any" && Number(step) !== 0) {
+              slider.value = next;
+              if (slider.valueAsNumber === current) slider.stepUp(Math.sign(Number(step)));
+              next = slider.valueAsNumber;
+            }
+            set({ [key]: Number.isInteger(next) ? next : Number(next.toPrecision(15)) });
+          } else if (!el.hasAttribute("value")) {
+            set({ [key]: !current });
+          } else {
+            set({ [key]: inputValue(current, el.value) });
+          }
+        });
+      } else if (el.matches("input,select,textarea")) {
+        const numeric = el.type === "range" || el.type === "number";
+        if (numeric) {
+          const range = el.type === "range";
+          if (range) sliders.set(key, el);
+          const [min, max] = bounds.get(key) ?? [-Infinity, Infinity];
+          bounds.set(key, [
+            Math.max(min, Number(el.min || (range ? 0 : -Infinity))),
+            Math.min(max, Number(el.max || (range ? 100 : Infinity))),
+          ]);
+          if (!range) el.addEventListener("blur", () => {
+            if (el.valueAsNumber !== state[key]) el.value = state[key];
+          });
+        }
+        el.addEventListener("input", () => {
+          if (numeric && (!el.validity.valid || el.value === "")) return;
+          const value = el.type === "checkbox" ? el.checked : el.value;
+          set({ [key]: numeric ? el.valueAsNumber : inputValue(state[key], value) });
+        });
+      }
+    }
+    for (const [key, slider] of sliders) {
+      const [min, max] = bounds.get(key);
+      slider.value = max;
+      if (slider.valueAsNumber > max && slider.step !== "any") slider.stepDown();
+      const upper = slider.valueAsNumber;
+      slider.value = min;
+      if (slider.valueAsNumber < min && slider.step !== "any") slider.stepUp();
+      if (slider.valueAsNumber > upper) throw new RangeError(key + " 的控件没有共同取值");
+      bounds.set(key, [slider.valueAsNumber, upper]);
+    }
+    set(initial);
+    return set;
+  }
+
+  function navigate(group, buttons) {
+    const vertical = group.getAttribute("aria-orientation") === "vertical";
+    group.addEventListener("keydown", event => {
+      const enabled = buttons.filter(item => !item.disabled);
+      const index = enabled.indexOf(event.target);
+      if (index < 0) return;
+      const next = {
+        [vertical ? "ArrowUp" : "ArrowLeft"]: (index + enabled.length - 1) % enabled.length,
+        [vertical ? "ArrowDown" : "ArrowRight"]: (index + 1) % enabled.length,
+        Home: 0,
+        End: enabled.length - 1,
+      }[event.key];
+      if (next === undefined) return;
+      event.preventDefault();
+      enabled[next].focus();
+      enabled[next].click();
+    });
+  }
+
+  let tabId = 0;
+  const initialized = new WeakSet();
+  function tabs(target, onSelect) {
+    const group = resolve(target);
+    const buttons = [...group.querySelectorAll("button")];
+    const panels = buttons.map(button => document.getElementById(button.getAttribute("aria-controls") ?? ""));
+    const hasPanels = group.hasAttribute("data-tabs") || buttons.some(button => button.hasAttribute("aria-controls"));
+    if (hasPanels && (!panels.every(Boolean) || new Set(panels).size !== buttons.length)) {
+      throw new TypeError("每个标签按钮都需要用 aria-controls 指向不同的有效面板");
+    }
+    initialized.add(group);
+    const active = hasPanels ? "aria-selected" : "aria-pressed";
+    group.classList.add("tabs");
+    group.setAttribute("role", hasPanels ? "tablist" : "group");
+
+    function select(button) {
+      buttons.forEach((item, index) => {
+        const selected = item === button;
+        item.setAttribute(active, String(selected));
+        if (hasPanels) {
+          item.tabIndex = selected ? 0 : -1;
+          panels[index].hidden = !selected;
+        }
+      });
+      onSelect?.(button.value, button);
+    }
+
+    buttons.forEach((button, index) => {
+      if (!button.hasAttribute("type")) button.type = "button";
+      if (hasPanels) {
+        button.id ||= "ui-tab-" + ++tabId;
+        button.setAttribute("role", "tab");
+        const panel = panels[index];
+        panel.setAttribute("role", "tabpanel");
+        panel.setAttribute("aria-labelledby", button.id);
+        panel.tabIndex = 0;
+      }
+      button.addEventListener("click", () => select(button));
+    });
+    navigate(group, buttons);
+    const enabled = buttons.filter(item => !item.disabled);
+    if (enabled.length) select(enabled.find(item => item.getAttribute(active) === "true") ?? enabled[0]);
+  }
+
+  window.ui = { bind, tabs };
+  function initTabs() {
+    for (const group of document.querySelectorAll("[data-tabs]")) {
+      if (initialized.has(group)) continue;
+      try {
+        tabs(group);
+      } catch (error) {
+        console.error("标签组初始化失败", group, error);
+      }
+    }
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", initTabs);
+  else initTabs();
+})();
+</script>
+<script>(() => {
+  const colors = ["var(--blue)", "var(--orange)", "var(--aqua)", "var(--purple)", "var(--yellow)", "var(--red)", "var(--green)", "var(--gray)"];
+  const number = new Intl.NumberFormat("zh-CN", { maximumSignificantDigits: 15 });
+  const percent = new Intl.NumberFormat("zh-CN", { style: "percent", maximumFractionDigits: 1 });
+  const total = values => values.reduce((a, b) => a + b, 0);
+
+  function element(tag, className, text) {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text != null) node.textContent = text;
+    return node;
+  }
+
+  const resolve = target => typeof target === "string" ? document.querySelector(target) : target;
+
+  function mount(root, options) {
+    const previous = root.querySelector(".ui-chart-scroll, .ui-chart-x");
+    if (previous) resize.unobserve(previous);
+    const box = element("figure", "ui-chart");
+    if (options.title) box.append(element("figcaption", "", options.title));
+    root.replaceChildren(box);
+    return box;
+  }
+
+  function seriesFor({ labels, series }) {
+    return series.map(({ name, values, color }, index) => {
+      if (values.length !== labels.length || !Array.from(values).every(n => n === null || Number.isFinite(n))) {
+        throw new TypeError(`${name} 的数据应与标签一一对应，且必须是有限数字或 null`);
+      }
+      return { name, values, color: color ?? colors[index % colors.length] };
+    });
+  }
+
+  function key(item, text = item.name) {
+    const label = element("span", "ui-chart-key", text);
+    label.style.setProperty("--ink", item.color);
+    return label;
+  }
+
+  function axis(values, vertical, share) {
+    if (share) return { low: 0, high: 1, steps: 4 };
+    const low = Math.min(0, ...values);
+    const high = Math.max(0, ...values) || (low ? 0 : 1);
+    if (!vertical) return { low, high };
+    const raw = (high - low) / 4;
+    const unit = 10 ** Math.floor(Math.log10(raw));
+    const integers = values.every(Number.isInteger);
+    const step = [1, 2, 2.5, 5, 10].map(n => n * unit)
+      .find(n => n >= raw && (!integers || Number.isInteger(n)));
+    const first = Math.floor(low / step);
+    const last = Math.ceil(high / step);
+    return { low: first * step, high: last * step, steps: last - first, step, last };
+  }
+
+  const selection = new WeakMap();
+  function selectable(root, buttons, options, update, horizontal = false) {
+    const labelAt = i => options.labels ? options.labels[i] : options.points[i].label ?? i;
+    const previous = selection.get(root);
+    const remembered = previous && previous.index < buttons.length && labelAt(previous.index) === previous.label;
+    const initial = options.selected ?? (remembered ? previous.index : options.defaultSelected);
+    let selected;
+    function select(i, notify) {
+      if (selected === i) return;
+      if (selected !== undefined) {
+        buttons[selected].setAttribute("aria-pressed", "false");
+        buttons[selected].tabIndex = -1;
+      }
+      selected = i;
+      selection.set(root, { index: i, label: labelAt(i) });
+      buttons[i].tabIndex = 0;
+      buttons[i].setAttribute("aria-pressed", "true");
+      update(i);
+      if (notify) options.onSelect?.(i);
+    }
+    const delta = horizontal ? { ArrowLeft: -1, ArrowRight: 1 } : { ArrowUp: -1, ArrowDown: 1 };
+    buttons.forEach((button, i) => {
+      button.type = "button";
+      button.tabIndex = -1;
+      button.setAttribute("aria-pressed", "false");
+      button.addEventListener("click", () => select(i, true));
+      button.addEventListener("keydown", event => {
+        const next = event.key === "Home" ? 0 : event.key === "End" ? buttons.length - 1 : i + delta[event.key];
+        if (!buttons[next]) return;
+        event.preventDefault();
+        buttons[next].focus();
+        select(next, true);
+      });
+    });
+    select(Number.isInteger(initial) && buttons[initial] ? initial : 0, false);
+  }
+
+  function reveal(scroller) {
+    const current = scroller.querySelector('[aria-pressed=true]');
+    if (!current || scroller.scrollWidth <= scroller.clientWidth) return;
+    const item = current.getBoundingClientRect();
+    const bounds = scroller.getBoundingClientRect();
+    if (item.right > bounds.right) scroller.scrollLeft += Math.ceil(item.right - bounds.right);
+    else if (item.left < bounds.left) scroller.scrollLeft -= Math.ceil(bounds.left - item.left);
+  }
+
+  function spaceTicks(row) {
+    const labels = [...row.children];
+    const widest = Math.max(...labels.map(el => el.offsetWidth));
+    const step = row.clientWidth / (labels.length - 1);
+    const stride = Math.ceil((widest + 6) / step);
+    labels.forEach((el, i) => {
+      el.style.visibility = i === 0 || i === labels.length - 1 ||
+        (i % stride === 0 && labels.length - 1 - i >= stride) ? "visible" : "hidden";
+    });
+  }
+
+  const resize = new ResizeObserver(entries => {
+    for (const { target } of entries) {
+      if (!target.isConnected) resize.unobserve(target);
+      else if (target.classList.contains("ui-chart-x")) spaceTicks(target);
+      else reveal(target);
+    }
+  });
+
+  function ticksFor({ steps, step, last }, format, share = false) {
+    const ticks = element("div", "ui-chart-ticks");
+    for (let i = 0; i <= steps; i++) {
+      const n = share ? 1 - i / steps : Number(((last - i) * step).toPrecision(12));
+      ticks.append(element("span", "", share ? percent.format(n) : format(n)));
+    }
+    return ticks;
+  }
+
+  function plot(target, options, type) {
+    const line = type === "line" || type === "area";
+    const { labels, format = number.format, mode = "grouped", summary } = options;
+    const series = seriesFor(options);
+    const root = resolve(target);
+    const focused = root.contains(document.activeElement);
+    if (!labels.length || !series.length) {
+      mount(root, options).append(element("span", "muted", "暂无数据"));
+      return;
+    }
+
+    const vertical = line || options.orientation === "vertical";
+    const stack = !line && mode !== "grouped";
+    const share = stack && mode === "percent";
+    const rows = labels.map((label, i) => series.map(s => s.values[i]));
+    const values = rows.flat();
+    const totals = rows.map(total);
+    if (stack && values.some(n => n === null || n < 0)) {
+      throw new RangeError("堆叠和占比图需要完整的非负数");
+    }
+    const box = mount(root, options);
+    const scaleY = axis(stack ? totals : values.filter(n => n !== null), vertical, share);
+    const { low, high, steps } = scaleY;
+    const scale = n => n === null ? null : (n - low) / (high - low);
+    const zero = scale(0);
+    const view = element("div", vertical ? "ui-chart-vertical" : "ui-chart-horizontal");
+    if (low < 0) view.style.setProperty("--zero", zero * 100 + "%");
+    const legend = element("div", "ui-chart-legend");
+    if (options.legend !== false) {
+      for (const item of series) legend.append(key(item));
+      box.append(legend);
+    }
+    const readout = element("output", "ui-chart-readout");
+    readout.setAttribute("aria-live", "polite");
+    const buttons = [];
+    const describe = i => series.map((s, index) => {
+      const n = s.values[i];
+      if (n === null) return s.name + " —";
+      const sum = totals[i];
+      const ratio = share ? " · " + (sum ? percent.format(n / sum) : "—") : "";
+      return s.name + " " + format(n, index) + ratio;
+    });
+
+    let scroller;
+    if (vertical) {
+      scroller = element("div", "ui-chart-scroll");
+      const axes = element("div", "ui-chart-axes");
+      scroller.append(view);
+      axes.append(ticksFor(scaleY, options.tickFormat ?? number.format, share), scroller);
+      box.append(axes);
+      view.style.setProperty("--steps", steps);
+      const minWidth = type === "histogram" ? 48 : stack || line ? 22 : Math.max(22, series.length * 10);
+      view.style.minWidth = labels.length * minWidth + "px";
+      if (type === "histogram") view.classList.add("ui-chart-histogram");
+      if (line) {
+        for (const item of series) view.append(curve(item.values.map(scale), item.color, true, type === "area" ? zero : undefined));
+      }
+    } else {
+      box.append(view);
+    }
+    box.append(readout);
+
+    labels.forEach((label, i) => {
+      const button = element("button", "ui-chart-item");
+      const accessible = [options.labelFormat?.(label, i) ?? label, ...describe(i)];
+      const track = element("span", stack ? "ui-chart-track stacked" : "ui-chart-track");
+      const sum = totals[i];
+      series.forEach((s, k) => {
+        const value = rows[i][k];
+        const part = element("i");
+        part.style.backgroundColor = s.color;
+        if (value === null) {
+          part.style.visibility = "hidden";
+        } else if (line) {
+          part.style.bottom = scale(value) * 100 + "%";
+        } else {
+          const size = share ? value / (sum || 1) : Math.abs(value) / (high - low);
+          part.style[vertical ? "height" : "width"] = size * 100 + "%";
+          if (low < 0) {
+            part.style.position = "relative";
+            part.style[vertical ? "bottom" : "left"] = Math.min(zero, scale(value)) * 100 + "%";
+          }
+        }
+        track.append(part);
+      });
+      button.append(element("span", "ui-chart-label", label), track);
+      if (!vertical && (summary || stack || series.length === 1)) {
+        let text;
+        if (summary) {
+          text = summary(rows[i], i);
+          accessible.push(text);
+        } else if (share && !options.showTotal) text = sum ? "100%" : "—";
+        else if (series.length > 1) text = number.format(sum);
+        else text = rows[i][0] === null ? "—" : format(sum, 0);
+        button.append(element("b", "", text));
+      }
+      button.setAttribute("aria-label", accessible.join("，"));
+      buttons.push(button);
+      view.append(button);
+    });
+    if (scroller) resize.observe(scroller);
+    selectable(root, buttons, options, i => {
+      readout.replaceChildren(element("strong", "", options.labelFormat?.(labels[i], i) ?? labels[i]),
+        ...describe(i).map((text, k) => key(series[k], text)));
+      if (scroller) reveal(scroller);
+    }, vertical);
+    if (focused) box.querySelector('[aria-pressed=true]').focus({ preventScroll: true });
+  }
+
+  function curve(values, color, centered, baseline) {
+    const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+    svg.setAttribute("viewBox", "0 0 100 100");
+    svg.setAttribute("preserveAspectRatio", "none");
+    const path = document.createElementNS(svg.namespaceURI, "path");
+    const width = Math.max(1, values.length - (centered ? 0 : 1));
+    const x = i => 100 * (i + (centered ? .5 : 0)) / width;
+    const y = n => 100 * (1 - n);
+    let start = 0;
+    const line = [];
+    const fill = [];
+    values.forEach((n, i) => {
+      if (n === null) return;
+      if (i === 0 || values[i - 1] === null) start = i;
+      const command = (i === start ? "M" : "L") + x(i) + "," + y(n);
+      line.push(command);
+      if (baseline === undefined) return;
+      fill.push(command);
+      if (values[i + 1] == null) fill.push(`L${x(i)},${y(baseline)} L${x(start)},${y(baseline)} Z`);
+    });
+    if (fill.length) {
+      const area = path.cloneNode();
+      area.setAttribute("d", fill.join(" "));
+      area.setAttribute("fill", "currentColor");
+      area.setAttribute("fill-opacity", ".18");
+      area.setAttribute("stroke", "none");
+      svg.append(area);
+    }
+    path.setAttribute("d", line.join(" "));
+    path.setAttribute("vector-effect", "non-scaling-stroke");
+    svg.style.color = color;
+    svg.append(path);
+    return svg;
+  }
+
+  function sparkline(target, values, { color = "var(--accent)", label = "趋势" } = {}) {
+    const root = resolve(target);
+    if (!Array.from(values).every(Number.isFinite)) throw new TypeError("趋势线需要完整的有限数字");
+    if (!values.length) return root.replaceChildren(element("span", "muted", "暂无数据"));
+    const min = Math.min(...values);
+    const range = Math.max(...values) - min;
+    const svg = curve(values.map(n => range ? (n - min) / range : .5), color, false);
+    if (values.length === 1) {
+      svg.firstChild.setAttribute("d", "M50,50h0");
+      svg.firstChild.setAttribute("stroke-linecap", "round");
+      svg.firstChild.setAttribute("stroke-width", "6");
+    }
+    svg.classList.add("ui-chart-spark");
+    svg.setAttribute("role", "img");
+    svg.setAttribute("aria-label", label + " " + values.join("、"));
+    root.replaceChildren(svg);
+  }
+
+  function heatmap(target, options) {
+    const { labels, format = number.format, color = "var(--accent)" } = options;
+    const series = seriesFor(options);
+    const box = mount(resolve(target), options);
+    if (!labels.length || !series.length) {
+      box.append(element("span", "muted", "暂无数据"));
+      return;
+    }
+    const maxima = series.map(item => Math.max(0, ...item.values.map(Math.abs)));
+    const maximum = Math.max(...maxima);
+    const scroller = element("div", "ui-chart-scroll");
+    const table = element("table", "ui-chart-matrix");
+    const header = table.createTHead().insertRow();
+    header.append(element("th", "", options.corner ?? ""));
+    for (const item of series) header.append(element("th", "", item.name));
+    const body = table.createTBody();
+    labels.forEach((label, i) => {
+      const row = body.insertRow();
+      const title = element("th", "", label);
+      title.scope = "row";
+      row.append(title);
+      series.forEach((item, k) => {
+        const cell = row.insertCell();
+        const n = item.values[i];
+        const limit = options.scale === "column" ? maxima[k] : maximum;
+        const intensity = Math.abs(n) / (limit || 1);
+        const ink = n < 0 ? (options.negativeColor ?? "var(--orange)") : (options.series[k].color ?? color);
+        cell.textContent = n === null ? "—" : format(n, k);
+        cell.style.setProperty("--cell", `color-mix(in srgb, ${ink} ${100 * intensity}%, var(--bg))`);
+        cell.style.setProperty("--text", intensity > .66 ? "var(--bg)" : "var(--fg)");
+      });
+    });
+    scroller.append(table);
+    box.append(scroller);
+  }
+
+  function histogram(target, options) {
+    const { values, bins = Math.min(20, Math.max(1, Math.ceil(Math.sqrt(values.length)))), name = "频数" } = options;
+    if (!Number.isInteger(bins) || bins < 1 || bins > 100) throw new RangeError("分组数应为 1 到 100 的整数");
+    if (!Array.from(values).every(Number.isFinite)) throw new TypeError("直方图需要完整的有限数字");
+    if (!values.length) return mount(resolve(target), options).append(element("span", "muted", "暂无数据"));
+    const min = values.reduce((a, b) => Math.min(a, b));
+    const max = values.reduce((a, b) => Math.max(a, b));
+    const count = min === max ? 1 : bins;
+    const width = (max - min) / count;
+    const counts = Array(count).fill(0);
+    for (const n of values) {
+      const index = width ? Number(((n - min) / width).toPrecision(15)) : 0;
+      counts[Math.min(count - 1, Math.floor(index))]++;
+    }
+    const edge = i => (options.binFormat ?? number.format)(i === count ? max : min + i * width);
+    const labels = counts.map((_, i) => width ? edge(i) + "–" + edge(i + 1) : edge(i));
+    plot(target, { ...options, labels, orientation: "vertical", mode: "grouped", legend: false,
+      series: [{ name, values: counts, color: options.color }] }, "histogram");
+  }
+
+  function circular(target, options, hollow) {
+    const { labels, values, format = number.format } = options;
+    if (labels.length !== values.length || !Array.from(values).every(n => Number.isFinite(n) && n >= 0)) {
+      throw new TypeError("扇区需要与标签一一对应的非负数");
+    }
+    const box = mount(resolve(target), options);
+    const sum = total(values);
+    if (!sum) return box.append(element("span", "muted", "暂无占比数据"));
+    const layout = element("div", "ui-chart-parts");
+    const chart = element("div", "ui-chart-circle");
+    const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+    svg.setAttribute("viewBox", "0 0 100 100");
+    svg.setAttribute("aria-hidden", "true");
+    const list = element("div", "ui-chart-list");
+    const output = element("output", "ui-chart-readout");
+    chart.append(svg);
+    layout.append(chart, list);
+    box.append(layout, output);
+    const parts = [];
+    let offset = 0;
+    const buttons = labels.map((label, i) => {
+      const color = options.colors?.[i] ?? colors[i % colors.length];
+      const share = values[i] / sum;
+      const button = element("button", "ui-chart-item");
+      button.append(key({ color }, label), element("b", "", percent.format(share)));
+      button.setAttribute("aria-label", [label, format(values[i], i), percent.format(share)].join("，"));
+      list.append(button);
+      const part = document.createElementNS(svg.namespaceURI, "circle");
+      part.setAttribute("cx", "50");
+      part.setAttribute("cy", "50");
+      part.setAttribute("r", hollow ? "35" : "25");
+      part.setAttribute("fill", "none");
+      part.setAttribute("stroke", color);
+      part.setAttribute("stroke-width", hollow ? "30" : "50");
+      part.setAttribute("pathLength", "1");
+      part.setAttribute("stroke-dasharray", share + " 1");
+      part.setAttribute("stroke-dashoffset", -offset);
+      part.addEventListener("click", () => button.click());
+      offset += share;
+      svg.append(part);
+      parts.push(part);
+      return button;
+    });
+    selectable(box.parentElement, buttons, options, i => {
+      parts.forEach((part, k) => part.classList.toggle("selected", k === i));
+      output.replaceChildren(element("strong", "", labels[i]), format(values[i], i) + " · " + percent.format(values[i] / sum));
+    });
+  }
+
+  function scatter(target, options) {
+    const { points, xFormat = number.format, yFormat = number.format, xLabel = "X", yLabel = "Y" } = options;
+    if (!Array.from(points).every(p => Number.isFinite(p?.x) && Number.isFinite(p?.y))) {
+      throw new TypeError("散点坐标必须为有限数字");
+    }
+    const box = mount(resolve(target), options);
+    if (!points.length) return box.append(element("span", "muted", "暂无数据"));
+    const x = axis(points.map(p => p.x), true);
+    const y = axis(points.map(p => p.y), true);
+    const axes = element("div", "ui-chart-axes");
+    const plot = element("div", "ui-chart-scatter");
+    const readout = element("output", "ui-chart-readout");
+    plot.style.setProperty("--cols", x.steps);
+    plot.style.setProperty("--rows", y.steps);
+    const ticks = ticksFor(x, xFormat);
+    ticks.className = "ui-chart-x";
+    Array.from(ticks.children).forEach((el, i) => el.style.left = 100 * (1 - i / x.steps) + "%");
+    axes.append(ticksFor(y, yFormat), plot, ticks);
+    resize.observe(ticks);
+    box.append(axes, readout);
+    const buttons = points.map(({ x: a, y: b, label, color }, i) => {
+      const point = element("button", "ui-chart-point");
+      point.setAttribute("aria-label", [label ?? i + 1, xLabel + " " + xFormat(a), yLabel + " " + yFormat(b)].join("，"));
+      point.style.left = 100 * (a - x.low) / (x.high - x.low) + "%";
+      point.style.bottom = 100 * (b - y.low) / (y.high - y.low) + "%";
+      point.style.setProperty("--ink", color ?? "var(--accent)");
+      plot.append(point);
+      return point;
+    });
+    selectable(box.parentElement, buttons, options, i => {
+      const { label, x, y } = points[i];
+      readout.replaceChildren(element("strong", "", label ?? i + 1), xLabel + " " + xFormat(x) + " · " + yLabel + " " + yFormat(y));
+    }, true);
+  }
+
+  Object.assign(window.ui, {
+    histogram,
+    scatter,
+    pie: (target, options) => circular(target, options, false),
+    donut: (target, options) => circular(target, options, true),
+    bars: (target, options) => plot(target, options, "bars"),
+    line: (target, options) => plot(target, options, "line"),
+    area: (target, options) => plot(target, options, "area"),
+    sparkline,
+    heatmap,
+  });
+})();
+</script>
+<script>(() => {
+  function element(tag, text) {
+    const el = document.createElement(tag);
+    if (text != null) el.textContent = text;
+    if (tag === "button") el.type = "button";
+    return el;
+  }
+
+  function mount(target, ...children) {
+    const root = typeof target === "string" ? document.querySelector(target) : target;
+    const box = element("div");
+    box.className = "stack";
+    box.append(...children);
+    root.replaceChildren(box);
+  }
+
+  function steps(target, { items, selected = 0, onSelect }) {
+    if (!items.length) return mount(target, element("span", "暂无步骤"));
+    const previous = element("button", "上一步");
+    const next = element("button", "下一步");
+    const progress = element("input");
+    progress.type = "range";
+    progress.min = 0;
+    progress.max = items.length - 1;
+    progress.setAttribute("aria-label", "步骤");
+    progress.disabled = items.length === 1;
+    const controls = element("div");
+    controls.className = "row ui-steps";
+    controls.append(previous, progress, next);
+    const current = element("div");
+    current.setAttribute("aria-live", "polite");
+    mount(target, current, controls);
+    function show(index) {
+      progress.value = index;
+      const i = progress.valueAsNumber;
+      previous.disabled = i === 0;
+      next.disabled = i === items.length - 1;
+      const position = (i + 1) + " / " + items.length;
+      progress.setAttribute("aria-valuetext", position);
+      current.replaceChildren(element("small", position), element("p", items[i]));
+      onSelect?.(i);
+    }
+    previous.onclick = () => show(progress.valueAsNumber - 1);
+    next.onclick = () => show(progress.valueAsNumber + 1);
+    progress.oninput = () => show(progress.valueAsNumber);
+    show(selected);
+  }
+
+  function quiz(target, { question, choices, answer, explanation }) {
+    if (!Number.isInteger(answer) || answer < 0 || answer >= choices.length) {
+      throw new RangeError("正确答案须为有效的选项下标");
+    }
+    const group = element("fieldset");
+    group.className = "ui-quiz";
+    group.append(element("legend", question));
+    const feedback = element("div");
+    feedback.setAttribute("role", "status");
+    const retry = element("button", "再试一次");
+    retry.hidden = true;
+    const buttons = choices.map((choice, i) => {
+      const button = element("button", choice);
+      button.onclick = () => {
+        if (!retry.hidden) return;
+        buttons.forEach((item, k) => {
+          item.setAttribute("aria-disabled", "true");
+          item.tabIndex = -1;
+          if (k === answer) item.dataset.result = "correct";
+          else if (k === i) item.dataset.result = "wrong";
+        });
+        const message = i === answer ? "回答正确。" : "正确答案是「" + choices[answer] + "」。";
+        feedback.textContent = message + (explanation ?? "");
+        retry.hidden = false;
+      };
+      group.append(button);
+      return button;
+    });
+    retry.onclick = () => {
+      for (const button of buttons) {
+        button.removeAttribute("aria-disabled");
+        button.tabIndex = 0;
+        delete button.dataset.result;
+      }
+      feedback.textContent = "";
+      retry.hidden = true;
+      buttons[0].focus();
+    };
+    mount(target, group, feedback, retry);
+  }
+
+  function table(target, { columns, rows, format = value => value ?? "—", search = true }) {
+    if (rows.some(row => row.length !== columns.length)) throw new TypeError("表格数据与列数不匹配");
+    const input = element("input");
+    input.type = "search";
+    input.placeholder = "筛选行";
+    input.setAttribute("aria-label", "筛选行");
+    input.hidden = !search;
+    const grid = element("table");
+    const head = grid.createTHead().insertRow();
+    const body = grid.createTBody();
+    const scroll = element("div");
+    scroll.className = "scroll ui-table";
+    scroll.append(grid);
+    const status = element("small");
+    status.setAttribute("role", "status");
+    mount(target, input, scroll, status);
+    const collator = new Intl.Collator("zh-CN", { numeric: true });
+    const entries = rows.map(row => ({ row, cells: row.map((value, k) => String(format(value, k))) }));
+    let sort = -1;
+    let direction = 1;
+    function render() {
+      const query = input.value.trim().toLowerCase();
+      const filtered = entries.filter(({ cells }) => cells.some(text => text.toLowerCase().includes(query)));
+      if (sort >= 0) filtered.sort(({ row: a }, { row: b }) => {
+        const x = a[sort], y = b[sort];
+        if (x == null || y == null) return Number(x == null) - Number(y == null);
+        return direction * (typeof x === "number" && typeof y === "number" ? x - y : collator.compare(x, y));
+      });
+      body.replaceChildren();
+      for (const { cells } of filtered) {
+        const tr = body.insertRow();
+        for (const text of cells) tr.insertCell().textContent = text;
+      }
+      status.textContent = filtered.length ? filtered.length + " / " + rows.length + " 行" : "暂无匹配数据";
+    }
+    columns.forEach((name, k) => {
+      const th = element("th");
+      th.scope = "col";
+      const button = element("button", name);
+      button.onclick = () => {
+        direction = sort === k ? -direction : 1;
+        sort = k;
+        head.querySelector("[aria-sort]")?.removeAttribute("aria-sort");
+        th.setAttribute("aria-sort", direction === 1 ? "ascending" : "descending");
+        render();
+      };
+      th.append(button);
+      head.append(th);
+    });
+    input.oninput = render;
+    render();
+  }
+
+  Object.assign(window.ui, { steps, quiz, table });
+})();
+</script>1c:["$","main",null,{"id":"main","className":"post","children":[["$","$L26","intelligent-ui",{}],["$","$L27","landing-intelligent-ui",{}],["$","div",null,{"className":"post-heading","children":[["$","h1",null,{"className":"post-title","children":"正文里的交互示例"}],["$","div",null,{"className":"publish-metadata","children":[["$","svg",null,{"width":"0.75em","height":"0.75em","viewBox":"0 0 24 24","fill":"none","xmlns":"http://www.w3.org/2000/svg","aria-hidden":"true","children":["$","path",null,{"d":"M3 9H21M7 3V5M17 3V5M6 13H8M6 17H8M11 13H13M11 17H13M16 13H18M16 17H18M6.2 21H17.8C18.9201 21 19.4802 21 19.908 20.782C20.2843 20.5903 20.5903 20.2843 20.782 19.908C21 19.4802 21 18.9201 21 17.8V8.2C21 7.07989 21 6.51984 20.782 6.09202C20.5903 5.71569 20.2843 5.40973 19.908 5.21799C19.4802 5 18.9201 5 17.8 5H6.2C5.0799 5 4.51984 5 4.09202 5.21799C3.71569 5.40973 3.40973 5.71569 3.21799 6.09202C3 6.51984 3 7.07989 3 8.2V17.8C3 18.9201 3 19.4802 3.21799 19.908C3.40973 20.2843 3.71569 20.5903 4.09202 20.782C4.51984 21 5.07989 21 6.2 21Z","stroke":"currentColor","strokeWidth":"2","strokeLinecap":"round","strokeLinejoin":"round"}]}]," ",["$","time",null,{"dateTime":"2026-12-21T00:00:00.000Z","children":"21 December 2026"}]," ",["$","span",null,{"children":[["$","svg",null,{"width":"0.75em","height":"0.75em","viewBox":"0 0 24 24","fill":"none","xmlns":"http://www.w3.org/2000/svg","aria-hidden":"true","children":["$","path",null,{"d":"M15.4998 5.49994L18.3282 8.32837M3 20.9997L3.04745 20.6675C3.21536 19.4922 3.29932 18.9045 3.49029 18.3558C3.65975 17.8689 3.89124 17.4059 4.17906 16.9783C4.50341 16.4963 4.92319 16.0765 5.76274 15.237L17.4107 3.58896C18.1918 2.80791 19.4581 2.80791 20.2392 3.58896C21.0202 4.37001 21.0202 5.63634 20.2392 6.41739L8.37744 18.2791C7.61579 19.0408 7.23497 19.4216 6.8012 19.7244C6.41618 19.9932 6.00093 20.2159 5.56398 20.3879C5.07171 20.5817 4.54375 20.6882 3.48793 20.9012L3 20.9997Z","stroke":"currentColor","strokeWidth":"2","strokeLinecap":"round","strokeLinejoin":"round"}]}]," ",428," words"]}]," ",["$","span",null,{"children":[["$","svg",null,{"width":"0.75em","height":"0.75em","viewBox":"0 0 24 24","fill":"none","xmlns":"http://www.w3.org/2000/svg","aria-hidden":"true","children":["$","path",null,{"d":"M12 7V12L14.5 13.5M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z","stroke":"currentColor","strokeWidth":"2","strokeLinecap":"round","strokeLinejoin":"round"}]}]," ~",1," ","min"]}]]}]]}],["$","div",null,{"className":"post-tags","children":[["$","$L7","交互",{"className":"link tag","href":"/tags/%E4%BA%A4%E4%BA%92/","children":["#","交互"]}],["$","$L7","可视化",{"className":"link tag","href":"/tags/%E5%8F%AF%E8%A7%86%E5%8C%96/","children":["#","可视化"]}]]}],false,["$","div",null,{"className":"post-body","children":[["$","$L28",null,{"toc":[{"depth":2,"text":"一次请求慢在哪里","id":"一次请求慢在哪里"},{"depth":2,"text":"在数组里找 31","id":"在数组里找-31"},{"depth":2,"text":"图片压缩能省多少流量","id":"图片压缩能省多少流量"},{"depth":2,"text":"缓存命中率高，未命中就少吗","id":"缓存命中率高未命中就少吗"},{"depth":2,"text":"一个字符改变了边界条件","id":"一个字符改变了边界条件"},{"depth":2,"text":"曲线上的点是怎么算出来的","id":"曲线上的点是怎么算出来的"},{"depth":2,"text":"负增长和缺报怎么区分","id":"负增长和缺报怎么区分"},{"depth":2,"text":"年度回顾 · 模型发布次数","id":"年度回顾--模型发布次数"}]}],["$","$L29",null,{"children":[["$","$L2a","intelligent-ui",{"assets":"$2b"}],"$L2c"]}]]}],"$undefined","$L2d","$L2e","$L2f","$L30"]}]
+32:I[42100,["$2","$5","$6"],"BackToTop"]
+33:I[61123,["$2","$5","$6"],"ImageViewer"]
+34:I[99430,["$2","$5","$6"],"MermaidRenderer"]
+31:T6b76,<p>每个示例都可以单独复制进 Markdown。下方数据用于演示，脚本和样式只作用于各自的区块。</p>
+<h2 id="一次请求慢在哪里">一次请求慢在哪里</h2>
+<p>选择一条路径看最近七天的延迟。切到占比后，仍然能看见每条路径的总耗时。</p>
+<iframe class="html-chart" title="请求耗时分解与一周趋势" sandbox="allow-scripts" referrerpolicy="no-referrer" loading="lazy" height="320" data-ui="<!doctype html>
+<html lang=&#x22;zh-CN&#x22;>
+<meta charset=&#x22;utf-8&#x22;>
+<meta http-equiv=&#x22;Content-Security-Policy&#x22; content=&#x22;default-src &#x27;none&#x27;; style-src &#x27;unsafe-inline&#x27;; script-src &#x27;unsafe-inline&#x27;; img-src data:; font-src data:; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;&#x22;>
+<style>
+  * { box-sizing: border-box }
+  html { overflow: hidden }
+  body { display: flow-root; margin: 0; color: var(--fg1, CanvasText); font: 14px/1.55 var(--font-reading, system-ui, sans-serif); font-variant-numeric: tabular-nums }
+  button, input, select { font: inherit; color: inherit }
+  button { cursor: pointer }
+</style>
+<script>
+(() => {
+  const { id, theme } = __CHART_INIT__;
+  const root = document.documentElement;
+  const { port1, port2 } = new MessageChannel();
+  function apply({ dark, colors }) {
+    root.classList.toggle(&#x22;darkmode&#x22;, dark);
+    root.style.colorScheme = dark ? &#x22;dark&#x22; : &#x22;light&#x22;;
+    for (const [key, value] of Object.entries(colors)) root.style.setProperty(key, value);
+  }
+  apply(theme);
+  port1.onmessage = event => apply(event.data);
+  parent.postMessage({ type: &#x22;html-chart:connect&#x22;, id }, &#x22;*&#x22;, [port2]);
+  function report() {
+    const height = Math.ceil(root.getBoundingClientRect().height);
+    root.style.overflowY = height > 10000 ? &#x22;auto&#x22; : &#x22;hidden&#x22;;
+    port1.postMessage(Math.max(1, height));
+  }
+  new ResizeObserver(report).observe(root);
+  document.addEventListener(&#x22;DOMContentLoaded&#x22;, report);
+  addEventListener(&#x22;load&#x22;, report);
+  document.fonts?.ready.then(report);
+})();
+</script>
+<body>
+<div class=&#x22;stack&#x22;>
+  <div class=&#x22;spread&#x22;>
+    <strong>请求耗时 · ms</strong>
+    <div id=&#x22;mode&#x22; aria-label=&#x22;耗时显示方式&#x22;>
+      <button value=&#x22;stacked&#x22;>耗时</button>
+      <button value=&#x22;percent&#x22;>占比</button>
+    </div>
+  </div>
+  <div id=&#x22;cost&#x22;></div>
+  <div class=&#x22;compare callout&#x22;>
+    <div class=&#x22;stat&#x22;><small id=&#x22;name&#x22;></small><strong id=&#x22;change&#x22;></strong></div>
+    <div id=&#x22;trend&#x22;></div>
+  </div>
+</div>
+<script>
+  const labels = [&#x22;搜索&#x22;, &#x22;首页&#x22;, &#x22;归档&#x22;, &#x22;文章&#x22;]
+  const series = [
+    { name: &#x22;网络&#x22;, values: [72, 63, 41, 45] },
+    { name: &#x22;计算&#x22;, values: [102, 34, 19, 12] },
+    { name: &#x22;传输&#x22;, values: [26, 55, 38, 19] }
+  ]
+  const historyMs = [
+    [240, 180, 206, 225, 218, 216], [145, 136, 152, 161, 157, 150],
+    [105, 108, 100, 90, 86, 97], [69, 75, 78, 71, 70, 79]
+  ]
+  let selected = 0
+  function detail(i) {
+    selected = i
+    const today = series.reduce((sum, s) => sum + s.values[i], 0)
+    const diff = today - historyMs[i][0]
+    document.querySelector(&#x22;#name&#x22;).textContent = labels[i] + &#x22; · 近七天首尾变化&#x22;
+    document.querySelector(&#x22;#change&#x22;).textContent = (diff > 0 ? &#x22;+&#x22; : &#x22;&#x22;) + diff + &#x22; ms&#x22;
+    ui.sparkline(&#x22;#trend&#x22;, [...historyMs[i], today], { label: &#x22;每天的耗时，单位毫秒&#x22; })
+  }
+  ui.tabs(&#x22;#mode&#x22;, mode => ui.bars(&#x22;#cost&#x22;, { labels, series, mode, showTotal: true, selected, onSelect: detail }))
+  detail(selected)
+</script>"></iframe>
+<h2 id="在数组里找-31">在数组里找 31</h2>
+<p>拖动进度条或逐步执行二分查找。每次比较后，已经排除的元素会变淡。</p>
+<iframe class="html-chart" title="二分查找过程" sandbox="allow-scripts" referrerpolicy="no-referrer" loading="lazy" height="320" data-ui="<!doctype html>
+<html lang=&#x22;zh-CN&#x22;>
+<meta charset=&#x22;utf-8&#x22;>
+<meta http-equiv=&#x22;Content-Security-Policy&#x22; content=&#x22;default-src &#x27;none&#x27;; style-src &#x27;unsafe-inline&#x27;; script-src &#x27;unsafe-inline&#x27;; img-src data:; font-src data:; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;&#x22;>
+<style>
+  * { box-sizing: border-box }
+  html { overflow: hidden }
+  body { display: flow-root; margin: 0; color: var(--fg1, CanvasText); font: 14px/1.55 var(--font-reading, system-ui, sans-serif); font-variant-numeric: tabular-nums }
+  button, input, select { font: inherit; color: inherit }
+  button { cursor: pointer }
+</style>
+<script>
+(() => {
+  const { id, theme } = __CHART_INIT__;
+  const root = document.documentElement;
+  const { port1, port2 } = new MessageChannel();
+  function apply({ dark, colors }) {
+    root.classList.toggle(&#x22;darkmode&#x22;, dark);
+    root.style.colorScheme = dark ? &#x22;dark&#x22; : &#x22;light&#x22;;
+    for (const [key, value] of Object.entries(colors)) root.style.setProperty(key, value);
+  }
+  apply(theme);
+  port1.onmessage = event => apply(event.data);
+  parent.postMessage({ type: &#x22;html-chart:connect&#x22;, id }, &#x22;*&#x22;, [port2]);
+  function report() {
+    const height = Math.ceil(root.getBoundingClientRect().height);
+    root.style.overflowY = height > 10000 ? &#x22;auto&#x22; : &#x22;hidden&#x22;;
+    port1.postMessage(Math.max(1, height));
+  }
+  new ResizeObserver(report).observe(root);
+  document.addEventListener(&#x22;DOMContentLoaded&#x22;, report);
+  addEventListener(&#x22;load&#x22;, report);
+  document.fonts?.ready.then(report);
+})();
+</script>
+<body>
+<style>
+  #array { display: flex; gap: 3px }
+  #array span { flex: 1; text-align: center; padding: .7em 0; background: var(--bg1); border-radius: var(--radius) }
+  #array .out { background: transparent; color: var(--fg3) }
+  #array .mid { background: var(--accent); color: var(--bg); font-weight: 700 }
+</style>
+<div class=&#x22;stack&#x22;>
+  <div id=&#x22;array&#x22;></div>
+  <div class=&#x22;row&#x22;>
+    <button data-bind=&#x22;step&#x22; data-step=&#x22;-1&#x22;>上一步</button>
+    <input type=&#x22;range&#x22; min=&#x22;0&#x22; max=&#x22;2&#x22; data-bind=&#x22;step&#x22; aria-label=&#x22;查找步骤&#x22;>
+    <button data-bind=&#x22;step&#x22; data-step=&#x22;1&#x22;>下一步</button>
+  </div>
+  <ol class=&#x22;steps&#x22;>
+    <li>17 小于 31，排除左半段和 17。</li>
+    <li>38 大于 31，排除 38 和它右侧的元素。</li>
+    <li>找到 31，它的下标是 5。</li>
+  </ol>
+</div>
+<script>
+  const values = [2, 5, 9, 12, 17, 31, 38, 44, 52]
+  const frames = [[0, 4, 8], [5, 6, 8], [5, 5, 5]]
+  ui.bind({ step: 0 }, ({ step }) => {
+    const [lo, mid, hi] = frames[step]
+    const cells = values.map((value, i) => {
+      const cell = document.createElement(&#x22;span&#x22;)
+      cell.textContent = value
+      cell.className = i === mid ? &#x22;mid&#x22; : i < lo || i > hi ? &#x22;out&#x22; : &#x22;&#x22;
+      return cell
+    })
+    document.querySelector(&#x22;#array&#x22;).replaceChildren(...cells)
+    document.querySelectorAll(&#x22;li&#x22;).forEach((li, i) =>
+      li.setAttribute(&#x22;aria-current&#x22;, step === i ? &#x22;step&#x22; : &#x22;false&#x22;))
+  })
+</script>"></iframe>
+<h2 id="图片压缩能省多少流量">图片压缩能省多少流量</h2>
+<p>调整单图大小、压缩比例和访问量，估算每天的传输量。假设每次访问都完整加载一张图。</p>
+<iframe class="html-chart" title="图片流量试算" sandbox="allow-scripts" referrerpolicy="no-referrer" loading="lazy" height="320" data-ui="<!doctype html>
+<html lang=&#x22;zh-CN&#x22;>
+<meta charset=&#x22;utf-8&#x22;>
+<meta http-equiv=&#x22;Content-Security-Policy&#x22; content=&#x22;default-src &#x27;none&#x27;; style-src &#x27;unsafe-inline&#x27;; script-src &#x27;unsafe-inline&#x27;; img-src data:; font-src data:; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;&#x22;>
+<style>
+  * { box-sizing: border-box }
+  html { overflow: hidden }
+  body { display: flow-root; margin: 0; color: var(--fg1, CanvasText); font: 14px/1.55 var(--font-reading, system-ui, sans-serif); font-variant-numeric: tabular-nums }
+  button, input, select { font: inherit; color: inherit }
+  button { cursor: pointer }
+</style>
+<script>
+(() => {
+  const { id, theme } = __CHART_INIT__;
+  const root = document.documentElement;
+  const { port1, port2 } = new MessageChannel();
+  function apply({ dark, colors }) {
+    root.classList.toggle(&#x22;darkmode&#x22;, dark);
+    root.style.colorScheme = dark ? &#x22;dark&#x22; : &#x22;light&#x22;;
+    for (const [key, value] of Object.entries(colors)) root.style.setProperty(key, value);
+  }
+  apply(theme);
+  port1.onmessage = event => apply(event.data);
+  parent.postMessage({ type: &#x22;html-chart:connect&#x22;, id }, &#x22;*&#x22;, [port2]);
+  function report() {
+    const height = Math.ceil(root.getBoundingClientRect().height);
+    root.style.overflowY = height > 10000 ? &#x22;auto&#x22; : &#x22;hidden&#x22;;
+    port1.postMessage(Math.max(1, height));
+  }
+  new ResizeObserver(report).observe(root);
+  document.addEventListener(&#x22;DOMContentLoaded&#x22;, report);
+  addEventListener(&#x22;load&#x22;, report);
+  document.fonts?.ready.then(report);
+})();
+</script>
+<body>
+<div class=&#x22;stack&#x22;>
+  <label>原图大小 · <output data-bind=&#x22;kb&#x22;></output> KB
+    <input type=&#x22;range&#x22; min=&#x22;50&#x22; max=&#x22;2000&#x22; step=&#x22;50&#x22; data-bind=&#x22;kb&#x22;>
+  </label>
+  <label>体积减少 · <output data-bind=&#x22;cut&#x22;></output>%
+    <input type=&#x22;range&#x22; min=&#x22;0&#x22; max=&#x22;90&#x22; step=&#x22;5&#x22; data-bind=&#x22;cut&#x22;>
+  </label>
+  <div class=&#x22;spread&#x22;>
+    <label>每天访问 <input type=&#x22;number&#x22; min=&#x22;1&#x22; max=&#x22;1000000&#x22; data-bind=&#x22;visits&#x22;> 次</label>
+    <button id=&#x22;reset&#x22;>重置</button>
+  </div>
+  <div class=&#x22;compare&#x22;>
+    <div class=&#x22;stat&#x22;><small>每日传输</small><strong id=&#x22;cost&#x22;></strong></div>
+    <div class=&#x22;stat&#x22;><small>每日节省</small><strong id=&#x22;saved&#x22; style=&#x22;color:var(--aqua)&#x22;></strong></div>
+  </div>
+  <meter id=&#x22;ratio&#x22; min=&#x22;0&#x22; max=&#x22;100&#x22; aria-label=&#x22;压缩后体积占比&#x22;></meter>
+</div>
+<script>
+  const initial = { kb: 800, cut: 65, visits: 5000 }
+  const set = ui.bind(initial, ({ kb, cut, visits }) => {
+    const gb = kb * visits / 1e6
+    document.querySelector(&#x22;#cost&#x22;).textContent = (gb * (1 - cut / 100)).toFixed(2) + &#x22; GB&#x22;
+    document.querySelector(&#x22;#saved&#x22;).textContent = (gb * cut / 100).toFixed(2) + &#x22; GB&#x22;
+    document.querySelector(&#x22;#ratio&#x22;).value = 100 - cut
+  })
+  document.querySelector(&#x22;#reset&#x22;).onclick = () => set(initial)
+</script>"></iframe>
+<h2 id="缓存命中率高未命中就少吗">缓存命中率高，未命中就少吗</h2>
+<p>切换指标，看看访问量如何影响未命中次数。每个视图里颜色越浓，数值越高。</p>
+<iframe class="html-chart" title="分时缓存命中率与未命中次数" sandbox="allow-scripts" referrerpolicy="no-referrer" loading="lazy" height="320" data-ui="<!doctype html>
+<html lang=&#x22;zh-CN&#x22;>
+<meta charset=&#x22;utf-8&#x22;>
+<meta http-equiv=&#x22;Content-Security-Policy&#x22; content=&#x22;default-src &#x27;none&#x27;; style-src &#x27;unsafe-inline&#x27;; script-src &#x27;unsafe-inline&#x27;; img-src data:; font-src data:; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;&#x22;>
+<style>
+  * { box-sizing: border-box }
+  html { overflow: hidden }
+  body { display: flow-root; margin: 0; color: var(--fg1, CanvasText); font: 14px/1.55 var(--font-reading, system-ui, sans-serif); font-variant-numeric: tabular-nums }
+  button, input, select { font: inherit; color: inherit }
+  button { cursor: pointer }
+</style>
+<script>
+(() => {
+  const { id, theme } = __CHART_INIT__;
+  const root = document.documentElement;
+  const { port1, port2 } = new MessageChannel();
+  function apply({ dark, colors }) {
+    root.classList.toggle(&#x22;darkmode&#x22;, dark);
+    root.style.colorScheme = dark ? &#x22;dark&#x22; : &#x22;light&#x22;;
+    for (const [key, value] of Object.entries(colors)) root.style.setProperty(key, value);
+  }
+  apply(theme);
+  port1.onmessage = event => apply(event.data);
+  parent.postMessage({ type: &#x22;html-chart:connect&#x22;, id }, &#x22;*&#x22;, [port2]);
+  function report() {
+    const height = Math.ceil(root.getBoundingClientRect().height);
+    root.style.overflowY = height > 10000 ? &#x22;auto&#x22; : &#x22;hidden&#x22;;
+    port1.postMessage(Math.max(1, height));
+  }
+  new ResizeObserver(report).observe(root);
+  document.addEventListener(&#x22;DOMContentLoaded&#x22;, report);
+  addEventListener(&#x22;load&#x22;, report);
+  document.fonts?.ready.then(report);
+})();
+</script>
+<body>
+<div class=&#x22;stack&#x22;>
+  <div id=&#x22;mode&#x22; aria-label=&#x22;缓存指标&#x22;>
+    <button value=&#x22;rate&#x22;>命中率</button><button value=&#x22;miss&#x22;>未命中次数</button>
+  </div>
+  <div id=&#x22;matrix&#x22;></div>
+</div>
+<script>
+  const labels = [&#x22;首页&#x22;, &#x22;文章&#x22;, &#x22;搜索&#x22;, &#x22;归档&#x22;]
+  const periods = [&#x22;早晨&#x22;, &#x22;中午&#x22;, &#x22;下午&#x22;, &#x22;晚间&#x22;]
+  const visits = [[2500, 400, 100, 50], [900, 700, 150, 50], [750, 400, 120, 100], [800, 850, 200, 50]]
+  const rates = [[94, 75, 35, 80], [92, 87, 42, 88], [96, 81, 55, 90], [91, 84, 32, 86]]
+  ui.tabs(&#x22;#mode&#x22;, mode => {
+    const rate = mode === &#x22;rate&#x22;
+    ui.heatmap(&#x22;#matrix&#x22;, {
+      corner: &#x22;页面&#x22;, labels, color: rate ? &#x22;var(--blue)&#x22; : &#x22;var(--orange)&#x22;,
+      series: periods.map((name, k) => ({
+        name, values: rates[k].map((n, i) => rate ? n : Math.round(visits[k][i] * (100 - n) / 100))
+      })),
+      format: n => rate ? n + &#x22;%&#x22; : n
+    })
+  })
+</script>"></iframe>
+<h2 id="一个字符改变了边界条件">一个字符改变了边界条件</h2>
+<p>这段只用 HTML。左右方向键可以切换面板。</p>
+<iframe class="html-chart" title="数组遍历的边界条件" sandbox="allow-scripts" referrerpolicy="no-referrer" loading="lazy" height="320" data-ui="<!doctype html>
+<html lang=&#x22;zh-CN&#x22;>
+<meta charset=&#x22;utf-8&#x22;>
+<meta http-equiv=&#x22;Content-Security-Policy&#x22; content=&#x22;default-src &#x27;none&#x27;; style-src &#x27;unsafe-inline&#x27;; script-src &#x27;unsafe-inline&#x27;; img-src data:; font-src data:; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;&#x22;>
+<style>
+  * { box-sizing: border-box }
+  html { overflow: hidden }
+  body { display: flow-root; margin: 0; color: var(--fg1, CanvasText); font: 14px/1.55 var(--font-reading, system-ui, sans-serif); font-variant-numeric: tabular-nums }
+  button, input, select { font: inherit; color: inherit }
+  button { cursor: pointer }
+</style>
+<script>
+(() => {
+  const { id, theme } = __CHART_INIT__;
+  const root = document.documentElement;
+  const { port1, port2 } = new MessageChannel();
+  function apply({ dark, colors }) {
+    root.classList.toggle(&#x22;darkmode&#x22;, dark);
+    root.style.colorScheme = dark ? &#x22;dark&#x22; : &#x22;light&#x22;;
+    for (const [key, value] of Object.entries(colors)) root.style.setProperty(key, value);
+  }
+  apply(theme);
+  port1.onmessage = event => apply(event.data);
+  parent.postMessage({ type: &#x22;html-chart:connect&#x22;, id }, &#x22;*&#x22;, [port2]);
+  function report() {
+    const height = Math.ceil(root.getBoundingClientRect().height);
+    root.style.overflowY = height > 10000 ? &#x22;auto&#x22; : &#x22;hidden&#x22;;
+    port1.postMessage(Math.max(1, height));
+  }
+  new ResizeObserver(report).observe(root);
+  document.addEventListener(&#x22;DOMContentLoaded&#x22;, report);
+  addEventListener(&#x22;load&#x22;, report);
+  document.fonts?.ready.then(report);
+})();
+</script>
+<body>
+<div class=&#x22;stack&#x22;>
+  <div data-tabs aria-label=&#x22;代码版本&#x22;>
+    <button aria-controls=&#x22;diff&#x22;>对比</button>
+    <button aria-controls=&#x22;fixed&#x22;>修复后</button>
+    <button aria-controls=&#x22;why&#x22;>原因</button>
+  </div>
+  <pre id=&#x22;diff&#x22;>for (let i = 0; i <del>&#x26;lt;=</del> <ins>&#x26;lt;</ins> a.length; i++) {
+  visit(a[i])
+}</pre>
+  <pre id=&#x22;fixed&#x22;>for (let i = 0; i &#x26;lt; a.length; i++) {
+  visit(a[i])
+}</pre>
+  <p id=&#x22;why&#x22; class=&#x22;callout&#x22;>数组有 3 个元素时，合法下标是 0、1、2。原来还会调用一次 <code>visit(a[3])</code>，传入 undefined。</p>
+</div>"></iframe>
+<h2 id="曲线上的点是怎么算出来的">曲线上的点是怎么算出来的</h2>
+<p>拖动滑杆，观察两条虚线上的点。连接它们，再按同一比例取点，就得到二次贝塞尔曲线上的位置。</p>
+<iframe class="html-chart" title="二次贝塞尔曲线的线性插值" sandbox="allow-scripts" referrerpolicy="no-referrer" loading="lazy" height="320" data-ui="<!doctype html>
+<html lang=&#x22;zh-CN&#x22;>
+<meta charset=&#x22;utf-8&#x22;>
+<meta http-equiv=&#x22;Content-Security-Policy&#x22; content=&#x22;default-src &#x27;none&#x27;; style-src &#x27;unsafe-inline&#x27;; script-src &#x27;unsafe-inline&#x27;; img-src data:; font-src data:; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;&#x22;>
+<style>
+  * { box-sizing: border-box }
+  html { overflow: hidden }
+  body { display: flow-root; margin: 0; color: var(--fg1, CanvasText); font: 14px/1.55 var(--font-reading, system-ui, sans-serif); font-variant-numeric: tabular-nums }
+  button, input, select { font: inherit; color: inherit }
+  button { cursor: pointer }
+</style>
+<script>
+(() => {
+  const { id, theme } = __CHART_INIT__;
+  const root = document.documentElement;
+  const { port1, port2 } = new MessageChannel();
+  function apply({ dark, colors }) {
+    root.classList.toggle(&#x22;darkmode&#x22;, dark);
+    root.style.colorScheme = dark ? &#x22;dark&#x22; : &#x22;light&#x22;;
+    for (const [key, value] of Object.entries(colors)) root.style.setProperty(key, value);
+  }
+  apply(theme);
+  port1.onmessage = event => apply(event.data);
+  parent.postMessage({ type: &#x22;html-chart:connect&#x22;, id }, &#x22;*&#x22;, [port2]);
+  function report() {
+    const height = Math.ceil(root.getBoundingClientRect().height);
+    root.style.overflowY = height > 10000 ? &#x22;auto&#x22; : &#x22;hidden&#x22;;
+    port1.postMessage(Math.max(1, height));
+  }
+  new ResizeObserver(report).observe(root);
+  document.addEventListener(&#x22;DOMContentLoaded&#x22;, report);
+  addEventListener(&#x22;load&#x22;, report);
+  document.fonts?.ready.then(report);
+})();
+</script>
+<body>
+<style>
+  svg { width: 100%; max-width: 480px; margin: auto; display: block }
+  text { fill: var(--fg2); font: 13px ui-monospace, monospace }
+  #point { fill: var(--orange); stroke: var(--bg); stroke-width: 2 }
+</style>
+<div class=&#x22;stack&#x22;>
+  <svg viewBox=&#x22;0 0 320 160&#x22; role=&#x22;img&#x22; aria-label=&#x22;从 A 经控制点 B 到 C 的二次贝塞尔曲线&#x22;>
+    <path d=&#x22;M20 136 L105 16 L300 136&#x22; fill=&#x22;none&#x22; stroke=&#x22;var(--fg3)&#x22; stroke-dasharray=&#x22;3 3&#x22;/>
+    <path d=&#x22;M20 136 Q105 16 300 136&#x22; fill=&#x22;none&#x22; stroke=&#x22;var(--blue)&#x22; stroke-width=&#x22;2.5&#x22;/>
+    <text x=&#x22;8&#x22; y=&#x22;152&#x22;>A</text><text x=&#x22;101&#x22; y=&#x22;11&#x22;>B</text><text x=&#x22;303&#x22; y=&#x22;152&#x22;>C</text>
+    <line id=&#x22;join&#x22; stroke=&#x22;var(--aqua)&#x22; stroke-width=&#x22;1.5&#x22;/>
+    <g fill=&#x22;var(--aqua)&#x22;><circle id=&#x22;left&#x22; r=&#x22;4&#x22;/><circle id=&#x22;right&#x22; r=&#x22;4&#x22;/></g>
+    <circle id=&#x22;point&#x22; r=&#x22;6&#x22;/>
+  </svg>
+  <div class=&#x22;row&#x22;>
+    <label for=&#x22;t&#x22;>t = <output data-bind=&#x22;t&#x22;></output></label>
+    <input id=&#x22;t&#x22; type=&#x22;range&#x22; min=&#x22;0&#x22; max=&#x22;1&#x22; step=&#x22;0.01&#x22; data-bind=&#x22;t&#x22;>
+    <output id=&#x22;position&#x22;></output>
+  </div>
+</div>
+<script>
+  function attrs(id, props) {
+    const el = document.getElementById(id)
+    for (const [key, value] of Object.entries(props)) el.setAttribute(key, value)
+  }
+  ui.bind({ t: 0.4 }, ({ t }) => {
+    const mix = (a, b) => a + (b - a) * t
+    const x1 = mix(20, 105), y1 = mix(136, 16)
+    const x2 = mix(105, 300), y2 = mix(16, 136)
+    const cx = mix(x1, x2), cy = mix(y1, y2)
+    attrs(&#x22;left&#x22;, { cx: x1, cy: y1 })
+    attrs(&#x22;right&#x22;, { cx: x2, cy: y2 })
+    attrs(&#x22;join&#x22;, { x1, y1, x2, y2 })
+    attrs(&#x22;point&#x22;, { cx, cy })
+    document.querySelector(&#x22;#position&#x22;).textContent = &#x22;(&#x22; + cx.toFixed(1) + &#x22;, &#x22; + cy.toFixed(1) + &#x22;)&#x22;
+  })
+</script>"></iframe>
+<h2 id="负增长和缺报怎么区分">负增长和缺报怎么区分</h2>
+<p>模拟六个月的销售环比。三月没有上报，五月与上月持平。两个月的柱子都看不见，点月份可以看读数，切到折线图可以看到三月的缺口。</p>
+<iframe class="html-chart" title="销售额环比变化" sandbox="allow-scripts" referrerpolicy="no-referrer" loading="lazy" height="320" data-ui="<!doctype html>
+<html lang=&#x22;zh-CN&#x22;>
+<meta charset=&#x22;utf-8&#x22;>
+<meta http-equiv=&#x22;Content-Security-Policy&#x22; content=&#x22;default-src &#x27;none&#x27;; style-src &#x27;unsafe-inline&#x27;; script-src &#x27;unsafe-inline&#x27;; img-src data:; font-src data:; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;&#x22;>
+<style>
+  * { box-sizing: border-box }
+  html { overflow: hidden }
+  body { display: flow-root; margin: 0; color: var(--fg1, CanvasText); font: 14px/1.55 var(--font-reading, system-ui, sans-serif); font-variant-numeric: tabular-nums }
+  button, input, select { font: inherit; color: inherit }
+  button { cursor: pointer }
+</style>
+<script>
+(() => {
+  const { id, theme } = __CHART_INIT__;
+  const root = document.documentElement;
+  const { port1, port2 } = new MessageChannel();
+  function apply({ dark, colors }) {
+    root.classList.toggle(&#x22;darkmode&#x22;, dark);
+    root.style.colorScheme = dark ? &#x22;dark&#x22; : &#x22;light&#x22;;
+    for (const [key, value] of Object.entries(colors)) root.style.setProperty(key, value);
+  }
+  apply(theme);
+  port1.onmessage = event => apply(event.data);
+  parent.postMessage({ type: &#x22;html-chart:connect&#x22;, id }, &#x22;*&#x22;, [port2]);
+  function report() {
+    const height = Math.ceil(root.getBoundingClientRect().height);
+    root.style.overflowY = height > 10000 ? &#x22;auto&#x22; : &#x22;hidden&#x22;;
+    port1.postMessage(Math.max(1, height));
+  }
+  new ResizeObserver(report).observe(root);
+  document.addEventListener(&#x22;DOMContentLoaded&#x22;, report);
+  addEventListener(&#x22;load&#x22;, report);
+  document.fonts?.ready.then(report);
+})();
+</script>
+<body>
+<div class=&#x22;stack&#x22;>
+  <div class=&#x22;spread&#x22;>
+    <strong>月度销售额环比</strong>
+    <div id=&#x22;view&#x22; aria-label=&#x22;展示形式&#x22;>
+      <button value=&#x22;bars&#x22;>柱状</button>
+      <button value=&#x22;line&#x22;>折线</button>
+    </div>
+  </div>
+  <div id=&#x22;growth&#x22;></div>
+  <ul class=&#x22;timeline&#x22;>
+    <li>三月缺报，记为 <code>null</code>。</li>
+    <li>五月持平，记为 <code>0</code>。</li>
+  </ul>
+</div>
+<script>
+  let selected = 2
+  ui.tabs(&#x22;#view&#x22;, view => {
+    ui[view](&#x22;#growth&#x22;, {
+      labels: [&#x22;1月&#x22;, &#x22;2月&#x22;, &#x22;3月&#x22;, &#x22;4月&#x22;, &#x22;5月&#x22;, &#x22;6月&#x22;],
+      series: [{ name: &#x22;环比&#x22;, values: [2, -1, null, -2, 0, 4] }],
+      orientation: &#x22;vertical&#x22;, legend: false,
+      format: n => n + &#x22;%&#x22;, tickFormat: n => n + &#x22;%&#x22;,
+      selected, onSelect: i => selected = i
+    })
+  })
+</script>"></iframe>
+<h2 id="年度回顾--模型发布次数">年度回顾 · 模型发布次数</h2>
+<iframe class="html-chart" title="2026 年 OpenAI 与 Anthropic 的模型发布次数" sandbox="allow-scripts" referrerpolicy="no-referrer" loading="lazy" height="320" data-ui="<!doctype html>
+<html lang=&#x22;zh-CN&#x22;>
+<meta charset=&#x22;utf-8&#x22;>
+<meta http-equiv=&#x22;Content-Security-Policy&#x22; content=&#x22;default-src &#x27;none&#x27;; style-src &#x27;unsafe-inline&#x27;; script-src &#x27;unsafe-inline&#x27;; img-src data:; font-src data:; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;&#x22;>
+<style>
+  * { box-sizing: border-box }
+  html { overflow: hidden }
+  body { display: flow-root; margin: 0; color: var(--fg1, CanvasText); font: 14px/1.55 var(--font-reading, system-ui, sans-serif); font-variant-numeric: tabular-nums }
+  button, input, select { font: inherit; color: inherit }
+  button { cursor: pointer }
+</style>
+<script>
+(() => {
+  const { id, theme } = __CHART_INIT__;
+  const root = document.documentElement;
+  const { port1, port2 } = new MessageChannel();
+  function apply({ dark, colors }) {
+    root.classList.toggle(&#x22;darkmode&#x22;, dark);
+    root.style.colorScheme = dark ? &#x22;dark&#x22; : &#x22;light&#x22;;
+    for (const [key, value] of Object.entries(colors)) root.style.setProperty(key, value);
+  }
+  apply(theme);
+  port1.onmessage = event => apply(event.data);
+  parent.postMessage({ type: &#x22;html-chart:connect&#x22;, id }, &#x22;*&#x22;, [port2]);
+  function report() {
+    const height = Math.ceil(root.getBoundingClientRect().height);
+    root.style.overflowY = height > 10000 ? &#x22;auto&#x22; : &#x22;hidden&#x22;;
+    port1.postMessage(Math.max(1, height));
+  }
+  new ResizeObserver(report).observe(root);
+  document.addEventListener(&#x22;DOMContentLoaded&#x22;, report);
+  addEventListener(&#x22;load&#x22;, report);
+  document.fonts?.ready.then(report);
+})();
+</script>
+<body>
+<style>
+  .ui-chart-readout strong::after { content: &#x22;月&#x22; }
+  @media (min-width: 420px) { .ui-chart-label::after { content: &#x22;月&#x22; } }
+</style>
+<div class=&#x22;stack&#x22;>
+  <div class=&#x22;spread&#x22;>
+    <strong>2026 年模型发布次数</strong>
+    <div id=&#x22;mode&#x22; aria-label=&#x22;统计方式&#x22;>
+      <button value=&#x22;month&#x22;>按月</button>
+      <button value=&#x22;sum&#x22;>累计</button>
+    </div>
+  </div>
+  <div id=&#x22;releases&#x22;></div>
+</div>
+<script>
+  const labels = Array.from({ length: 12 }, (_, i) => i + 1)
+  const series = [
+    { name: &#x22;OpenAI&#x22;, color: &#x22;#10a37f&#x22;, values: [0,1,3,1,0,0,1,0,3,1,2,1] },
+    { name: &#x22;Anthropic&#x22;, color: &#x22;#d97757&#x22;, values: [0,2,0,2,1,2,1,0,3,1,1,0] }
+  ]
+  let selected = 8
+  ui.tabs(&#x22;#mode&#x22;, mode => {
+    const options = { labels, selected, onSelect: i => selected = i }
+    if (mode === &#x22;month&#x22;) {
+      ui.bars(&#x22;#releases&#x22;, { ...options, series, orientation: &#x22;vertical&#x22; })
+    } else {
+      const totals = series.map(item => {
+        let sum = 0
+        return { ...item, values: item.values.map(n => sum += n) }
+      })
+      ui.line(&#x22;#releases&#x22;, { ...options, series: totals })
+    }
+  })
+</script>"></iframe>2c:["$","article",null,{"className":"content","dangerouslySetInnerHTML":{"__html":"$31"},"suppressHydrationWarning":true}]
+2d:["$","$L32",null,{}]
+2e:["$","$L33","viewer-intelligent-ui",{}]
+2f:["$","$L34","mermaid-intelligent-ui",{}]
+30:["$","div",null,{"className":"paginator","children":[["$","$L7",null,{"className":"link","href":"/posts/macro-lab/","title":"全球宏观实验室","children":["← ","全球宏观实验室"]}],["$","$L7",null,{"className":"link","href":"/posts/coastline-fm/","title":"海岸线电台","children":["海岸线电台"," →"]}]]}]
+22:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+35:I[27201,["$2"],"IconMark"]
+1f:null
+25:[["$","title","0",{"children":"正文里的交互示例"}],["$","meta","1",{"name":"description","content":"从二分查找到贝塞尔曲线，八个可操作的 Markdown 示例。"}],["$","link","2",{"rel":"icon","href":"/Nextify/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L35","3",{}]]

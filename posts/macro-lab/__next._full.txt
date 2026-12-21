@@ -1,0 +1,1836 @@
+1:"$Sreact.fragment"
+2:"/Nextify/_next/static/chunks/3xx6sej_654yj.js"
+3:I[49814,["$2"],"Providers"]
+4:I[92811,["$2"],"Scrollbars"]
+5:"/Nextify/_next/static/chunks/0ju8-ua8cj7-n.js"
+6:"/Nextify/_next/static/chunks/03-8puzyt5h_0.js"
+7:I[22016,["$2","$5","$6"],""]
+8:I[87999,["$2"],"DarkModeToggle"]
+17:I[68027,["$2"],"default",1]
+:HL["/Nextify/_next/static/chunks/3-7fdemi3tjnh.css","style"]
+:HL["/Nextify/_next/static/media/lmmono_normal-s.p.0cv_xjxghfs8d.woff","font",{"crossOrigin":"","type":"font/woff"}]
+:HL["/Nextify/_next/static/media/lmroman_normal-s.p.2h_6tb_3an7r7.woff","font",{"crossOrigin":"","type":"font/woff"}]
+:HL["/Nextify/_next/static/chunks/32ldkb6ro45lr.css","style"]
+:HL["/Nextify/_next/static/chunks/3c4-ozf1dxam2.css","style"]
+9:T840,M10.07031,20.50291a1.00008,1.00008,0,0,0-1.18115-.9834c-1.30908.24024-2.96191.27637-3.40137-.958a5.70754,5.70754,0,0,0-1.83691-2.415,1.20073,1.20073,0,0,1-.1665-.10938,1,1,0,0,0-.93067-.64551H2.54883a.99965.99965,0,0,0-1,.99512c-.00391.81543.811,1.33789,1.1416,1.51465a4.4408,4.4408,0,0,1,.92383,1.35937c.36426,1.02344,1.42285,2.57617,4.46582,2.376.001.03516.00195.06836.00244.09863l.00439.26758a1,1,0,0,0,2,0l-.00488-.31836C10.07715,21.4951,10.07031,21.22068,10.07031,20.50291Zm10.667-15.126c.03174-.125.063-.26367.09034-.41992a6.27792,6.27792,0,0,0-.40821-3.293,1.002,1.002,0,0,0-.61572-.58007c-.356-.12012-1.67041-.35645-4.18408,1.25a13.86918,13.86918,0,0,0-6.354,0C6.76221.751,5.45459.9658,5.10205,1.07908a.99744.99744,0,0,0-.63135.584,6.3003,6.3003,0,0,0-.40332,3.35644c.02442.12793.05078.2461.07813.35449A6.26928,6.26928,0,0,0,2.89014,9.20311a8.42168,8.42168,0,0,0,.04248.92187c.334,4.60254,3.334,5.98438,5.42431,6.459-.04345.125-.083.25878-.11816.40039a1.00023,1.00023,0,0,0,1.94238.47851,1.6784,1.6784,0,0,1,.46778-.87793.99947.99947,0,0,0-.5459-1.74512c-3.4541-.39453-4.95362-1.80175-5.1792-4.89843a6.61076,6.61076,0,0,1-.03369-.73828,4.25769,4.25769,0,0,1,.91943-2.71289,3.022,3.022,0,0,1,.1958-.23145.99988.99988,0,0,0,.188-1.02441,3.3876,3.3876,0,0,1-.15527-.55567A4.09356,4.09356,0,0,1,6.1167,3.06346a7.54263,7.54263,0,0,1,2.415,1.17968,1.00877,1.00877,0,0,0,.82764.13282,11.77716,11.77716,0,0,1,6.17285.001,1.00549,1.00549,0,0,0,.83056-.13769,7.572,7.572,0,0,1,2.40528-1.19043,4.03977,4.03977,0,0,1,.0874,1.57812,3.205,3.205,0,0,1-.16895.60743.9999.9999,0,0,0,.188,1.02441c.07715.08691.1543.18066.22363.26855A4.12186,4.12186,0,0,1,20,9.20311a7.03888,7.03888,0,0,1-.0376.77734c-.22021,3.05566-1.72558,4.46387-5.1958,4.85937a1,1,0,0,0-.54541,1.7461,1.63079,1.63079,0,0,1,.46631.9082,3.06079,3.06079,0,0,1,.09229.81934v2.334C14.77,21.2949,14.77,21.78025,14.77,22.00291a1,1,0,1,0,2,0c0-.2168,0-.69238.00977-1.33984V18.31346a4.8815,4.8815,0,0,0-.15479-1.31153,4.25638,4.25638,0,0,0-.11621-.416,6.51258,6.51258,0,0,0,5.44531-6.42383A8.69677,8.69677,0,0,0,22,9.20311,6.13062,6.13062,0,0,0,20.7373,5.37693Z11:X
+14:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$L15","p":false,"v":null}}]]
+12:[["children",{"s":{"n":"slug","t":"c","k":"macro-lab","s":[]},"h":512,"d":{"r":"$L13","p":false,"v":"$11"},"c":"$Q14"}]]
+f:[["children",{"s":"posts","h":512,"d":{"r":"$L10","p":false,"v":"$11"},"c":"$Q12"}]]
+0:{"P":null,"c":["","posts","macro-lab",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/Nextify/_next/static/chunks/3-7fdemi3tjnh.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/Nextify/_next/static/chunks/3xx6sej_654yj.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-scroll-behavior":"smooth","suppressHydrationWarning":true,"className":"A90KAW_variable JeGk8G_variable _4aME7W_variable","children":["$","body",null,{"children":["$","$L3",null,{"children":[["$","$L4",null,{}],["$","div",null,{"id":"wrapper","children":[[["$","header",null,{"id":"header","children":[["$","h1",null,{"children":[["$","$L7",null,{"href":"/","children":"A minimalist blog built with Next.js"}],["$","$L8",null,{}]]}],["$","nav",null,{"children":[["$","span","/posts/",{"className":"nav-bar-item","children":[["$","span",null,{"className":"icon","children":["$","svg",null,{"width":"1em","height":"1em","viewBox":"0 0 24 24","xmlns":"http://www.w3.org/2000/svg","fill":"currentColor","className":"$undefined","aria-hidden":"true","children":["$","path",null,{"d":"M17,11H16a1,1,0,0,0,0,2h1a1,1,0,0,0,0-2Zm0,4H16a1,1,0,0,0,0,2h1a1,1,0,0,0,0-2ZM11,9h6a1,1,0,0,0,0-2H11a1,1,0,0,0,0,2ZM21,3H7A1,1,0,0,0,6,4V7H3A1,1,0,0,0,2,8V18a3,3,0,0,0,3,3H18a4,4,0,0,0,4-4V4A1,1,0,0,0,21,3ZM6,18a1,1,0,0,1-2,0V9H6Zm14-1a2,2,0,0,1-2,2H7.82A3,3,0,0,0,8,18V5H20Zm-9-4h1a1,1,0,0,0,0-2H11a1,1,0,0,0,0,2Zm0,4h1a1,1,0,0,0,0-2H11a1,1,0,0,0,0,2Z"}]}]}],["$","$L7",null,{"className":"link","href":"/posts/","children":"Blog"}]]}],["$","span","/Nextify/index.xml",{"className":"nav-bar-item","children":[["$","span",null,{"className":"icon","children":["$","svg",null,{"width":"1em","height":"1em","viewBox":"0 0 24 24","xmlns":"http://www.w3.org/2000/svg","fill":"currentColor","className":"$undefined","aria-hidden":"true","children":["$","path",null,{"d":"M2.88,16.88a3,3,0,0,0,0,4.24,3,3,0,0,0,4.24,0,3,3,0,0,0-4.24-4.24Zm2.83,2.83a1,1,0,0,1-1.42-1.42,1,1,0,0,1,1.42,0A1,1,0,0,1,5.71,19.71ZM5,12a1,1,0,0,0,0,2,5,5,0,0,1,5,5,1,1,0,0,0,2,0,7,7,0,0,0-7-7ZM5,8a1,1,0,0,0,0,2,9,9,0,0,1,9,9,1,1,0,0,0,2,0,11.08,11.08,0,0,0-3.22-7.78A11.08,11.08,0,0,0,5,8Zm10.61.39A15.11,15.11,0,0,0,5,4,1,1,0,0,0,5,6,13,13,0,0,1,18,19a1,1,0,0,0,2,0A15.11,15.11,0,0,0,15.61,8.39Z"}]}]}],["$","a",null,{"className":"link","href":"/Nextify/index.xml","children":"RSS"}]]}],["$","span","https://github.com/ASGPIPO",{"className":"nav-bar-item","children":[["$","span",null,{"className":"icon","children":["$","svg",null,{"width":"1em","height":"1em","viewBox":"0 0 24 24","xmlns":"http://www.w3.org/2000/svg","fill":"currentColor","className":"$undefined","aria-hidden":"true","children":["$","path",null,{"d":"$9"}]}]}],"$La"]}]]}],"$Lb"]}],"$Lc"],"$Ld","$Le"]}]]}]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":"$L16","p":false,"v":null}},"m":"$undefined","G":["$17",["$L18"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"qOloNdpq0ahDbrhQYUSRD"}
+19:I[77855,["$2"],"SearchModal"]
+1a:I[39756,["$2"],"default"]
+1b:I[37457,["$2"],"default"]
+1d:I[97367,["$2"],"OutletBoundary"]
+1e:"$Sreact.suspense"
+20:"ViewportBoundary"
+21:I[97367,["$2"],"$20"]
+23:"MetadataBoundary"
+24:I[97367,["$2"],"$23"]
+a:["$","a",null,{"className":"link","href":"https://github.com/ASGPIPO","children":"GitHub"}]
+b:["$","$L19",null,{}]
+c:["$","hr",null,{"className":"head-rule"}]
+d:["$","$L1a",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L1b",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"style":{"flex":1,"display":"flex","alignItems":"center","justifyContent":"center","padding":"2rem"},"children":["$","div",null,{"style":{"display":"flex","alignItems":"center","gap":"1rem"},"children":[["$","h1",null,{"style":{"fontSize":"2rem","fontWeight":"normal","borderRight":"1px solid var(--fg3)","paddingRight":"1rem","margin":0,"lineHeight":1},"children":"404"}],["$","p",null,{"style":{"margin":0,"color":"var(--fg2)","fontSize":"1rem"},"children":"This page could not be found."}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]
+e:["$","footer",null,{"id":"footer","children":[["$","div",null,{"children":["$","span",null,{"children":["Based on"," ",["$","a",null,{"className":"link","href":"https://github.com/michaelneuper/hugo-texify3","target":"_blank","rel":"noopener noreferrer","children":"TeXify3"}]," ","(Next.js port)"]}]}],["$","div",null,{"children":["$","span",null,{"children":["Copyright © ",2026," ","ASGPIPO"]}]}]]}]
+10:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L1b",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+13:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L1b",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+15:["$","$1","c",{"children":["$L1c",[["$","link","0",{"rel":"stylesheet","href":"/Nextify/_next/static/chunks/32ldkb6ro45lr.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/Nextify/_next/static/chunks/3c4-ozf1dxam2.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/Nextify/_next/static/chunks/0ju8-ua8cj7-n.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/Nextify/_next/static/chunks/03-8puzyt5h_0.js","async":true,"nonce":"$undefined"}]],["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}]
+16:["$","$1","h",{"children":[null,["$","$L21",null,{"children":"$L22"}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":"$L25"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+18:["$","link","0",{"rel":"stylesheet","href":"/Nextify/_next/static/chunks/3-7fdemi3tjnh.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+26:I[33567,["$2","$5","$6"],"HashScroll"]
+27:I[29863,["$2","$5","$6"],"SearchLanding"]
+28:I[51333,["$2","$5","$6"],"CodeCopyWrapper"]
+29:I[71780,["$2","$5","$6"],"HtmlCharts"]
+11:C
+2a:Tc139,<style>:where(:root) {
+  --accent: var(--blue, #076678);
+  --gap: 12px;
+  background: var(--bg);
+  --radius: 4px;
+  color-scheme: light;
+}
+:where(:root.darkmode) {
+  --accent: var(--blue, #83a598);
+  color-scheme: dark;
+}
+:where(body) {
+  color: var(--fg1, CanvasText);
+  font: 14px/1.55 var(--font-reading, system-ui, sans-serif);
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+*, *::before, *::after { box-sizing: border-box }
+[hidden] { display: none !important }
+:where(h1, h2, h3, h4, p, pre, blockquote, figure, dl, dd, ul, ol, fieldset, input) { margin: 0 }
+:where(h1, h2, h3, h4) { color: var(--fg, CanvasText); line-height: 1.35; text-wrap: balance }
+:where(h1) { font-size: 1.4em }
+:where(h2) { font-size: 1.2em }
+:where(h3, h4) { font-size: 1.05em }
+:where(small, .note, figcaption) { font-size: .9em }
+:where(small, .muted, .note, figcaption, dt) { color: var(--fg3, #665c54) }
+:where(ol, ul) { padding-inline-start: 1.5em }
+:where(a) { color: var(--accent); text-underline-offset: .2em }
+:where(hr) { width: 100%; margin: 0; border: none; border-top: 1px solid var(--bg2, #bdae93) }
+:where(pre, .scroll) { overflow: auto; max-width: 100%; scrollbar-width: thin }
+:where(pre, code, kbd) {
+  font: .95em/1.6 ui-monospace, monospace;
+  background: var(--bg_s, #ebddb9);
+  border-radius: var(--radius);
+  padding: .1em .3em;
+}
+:where(kbd) { border: 1px solid var(--bg2, #bdae93); border-bottom-width: 2px }
+:where(pre) { padding: .8em }
+:where(pre code) { background: none; padding: 0; font: inherit }
+:where(ins, del) { background: color-mix(in srgb, var(--change) 16%, transparent); padding: .1em .15em }
+:where(ins) { --change: var(--aqua, #427b58); text-decoration: none }
+:where(del) { --change: var(--red, #9d0006) }
+:where(img, svg, video, canvas, progress, meter, textarea, input, select) { max-width: 100% }
+.grid, .stack, .compare { display: grid }
+:where(.grid, .stack, .compare, .row, .spread) { gap: var(--gap) }
+:where(.grid) { grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--min, 12rem)), 1fr)) }
+.compare { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start }
+@media (max-width: 460px) {
+  .compare { grid-template-columns: minmax(0, 1fr) }
+}
+.row, .spread, .tabs { display: flex; flex-wrap: wrap; align-items: center }
+:where(.spread) { justify-content: space-between }
+:where(.tabs) { gap: 6px }
+:where(.grid, .stack, .compare, .row, .spread, .tabs) > * { min-width: 0 }
+:where(.stat small, .stat strong) { display: block }
+:where(.stat strong) { font-size: 1.55em; line-height: 1.3; color: var(--fg, CanvasText) }
+:where(.callout, blockquote) { padding-inline-start: var(--gap); border-inline-start: 3px solid var(--accent) }
+:where(.timeline, .steps) { list-style: none; padding: 0; counter-reset: step }
+:where(.timeline, .steps) > li {
+  position: relative;
+  padding-inline-start: 2.2em;
+  counter-increment: step;
+}
+:where(.timeline, .steps) > li:not(:last-child) { padding-bottom: var(--gap) }
+:where(.timeline, .steps) > li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  inset-block: 1.55em 0;
+  inset-inline-start: .75em;
+  border-inline-start: 1px solid var(--bg2, #bdae93);
+}
+:where(.timeline, .steps) > li::before {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-start: 0;
+  content: counter(step);
+  display: grid;
+  place-items: center;
+  width: 1.55em;
+  height: 1.55em;
+  line-height: 1;
+  border: 1px solid var(--bg3, #a89984);
+  border-radius: 50%;
+}
+:where(.steps) > li[aria-current=step]::before {
+  color: var(--bg, #f2e7c4);
+  background: var(--accent);
+  border-color: transparent;
+}
+:where(.timeline) > li::before {
+  content: "";
+  inset-block-start: .45em;
+  inset-inline-start: .45em;
+  width: .65em;
+  height: .65em;
+  border: 0;
+  background: var(--accent);
+}
+:where(.timeline) > li:not(:last-child)::after { top: 1.1em; bottom: -.45em }
+:where(table) { width: 100%; border-collapse: collapse }
+:where(th, td) { padding: .5em .65em; border-bottom: 1px solid var(--bg2, #bdae93); text-align: start }
+:where(th) { color: var(--fg3, #665c54); font-weight: 600 }
+:where(th:first-child, td:first-child) { padding-inline-start: 0 }
+:where(th:last-child, td:last-child) { padding-inline-end: 0 }
+:where(fieldset) { padding: 0; border: 0; min-width: 0 }
+:where(legend, summary) { font-weight: 600 }
+:where(summary) { cursor: pointer; padding-block: .35em }
+:where(summary)::marker { color: var(--accent) }
+:where(button, input, select, textarea) { font: inherit; color: inherit; accent-color: var(--accent) }
+:where(button, select, textarea, input:not([type=range],[type=radio],[type=checkbox],[type=file],[type=color])) {
+  padding: .4em .75em;
+  border-radius: var(--radius);
+  border: 1px solid var(--bg3, #a89984);
+  background: transparent;
+  min-height: 2.4em;
+}
+:where(select option) { background: var(--bg, Canvas); color: var(--fg1, CanvasText) }
+:where(button, select, input:is([type=checkbox],[type=radio],[type=range])) { cursor: pointer }
+:where(input:is([type=checkbox],[type=radio])) { vertical-align: -.1em }
+:where(input[type=range]) { width: 100%; min-height: 1.75em }
+:where(.row, .spread) > input[type=range] { flex: 1 1 8em }
+@media (forced-colors: none) {
+  :where(input[type=range], meter, progress[value]) {
+    appearance: none;
+    overflow: hidden;
+    --track: color-mix(in srgb, var(--fg1) 23%, var(--bg));
+  }
+  :where(meter, progress[value]) {
+    height: 4px;
+    border: none;
+    border-radius: 2px;
+    background: var(--track);
+  }
+  meter::-webkit-meter-inner-element { display: block; height: 100% }
+  meter::-webkit-meter-bar {
+    position: static;
+    height: 100%;
+    border: none;
+    background: transparent;
+  }
+  meter::-webkit-meter-optimum-value { background: var(--aqua) }
+  meter::-webkit-meter-suboptimum-value { background: var(--yellow) }
+  meter::-webkit-meter-even-less-good-value { background: var(--red) }
+  meter::-moz-meter-bar { background: var(--aqua) }
+  meter:-moz-meter-sub-optimum::-moz-meter-bar { background: var(--yellow) }
+  meter:-moz-meter-sub-sub-optimum::-moz-meter-bar { background: var(--red) }
+  progress[value]::-webkit-progress-bar { background: transparent }
+  progress[value]::-webkit-progress-value { background: var(--accent) }
+  progress[value]::-moz-progress-bar { background: var(--accent) }
+  :where(input[type=range]) {
+    background: transparent;
+    --knob: var(--accent);
+  }
+  :where(input[type=range]:is(:hover, :active):enabled) {
+    --knob: color-mix(in srgb, var(--accent) 75%, var(--fg));
+  }
+  :where(input[type=range])::-webkit-slider-runnable-track {
+    height: 4px;
+    border-radius: 2px;
+    background: var(--track);
+  }
+  :where(input[type=range])::-webkit-slider-thumb {
+    appearance: none;
+    margin-top: -6px;
+    width: 16px;
+    height: 16px;
+    border: 2px solid var(--bg);
+    border-radius: 50%;
+    background: var(--knob);
+    box-shadow: -100vw 0 0 calc(100vw - 17px) var(--accent);
+    clip-path: polygon(-100vw 6px, 0 6px, 0 0, 100% 0, 100% 100%, 0 100%, 0 10px, -100vw 10px);
+  }
+  :where(input[type=range]:dir(rtl))::-webkit-slider-thumb { transform: scaleX(-1) }
+  :where(input[type=range])::-moz-range-track {
+    height: 4px;
+    border-radius: 2px;
+    background: var(--track);
+  }
+  :where(input[type=range])::-moz-range-progress {
+    height: 4px;
+    border-radius: 2px;
+    background: var(--accent);
+  }
+  :where(input[type=range])::-moz-range-thumb {
+    width: 12px;
+    height: 12px;
+    border: 2px solid var(--bg);
+    border-radius: 50%;
+    background: var(--knob);
+  }
+}
+:where(input[type=number]) { width: 7em }
+:where(progress, meter) { width: 100%; accent-color: var(--accent) }
+:where(output) { color: var(--accent); font-weight: 600 }
+:where(button:hover:enabled, summary:hover) { background-color: var(--bg_s, #ebddb9) }
+button:where(.primary, [aria-pressed=true], [aria-selected=true]) {
+  background: var(--fg1, #3c3836);
+  color: var(--bg, #f2e7c4);
+  border-color: transparent;
+}
+:where(button, input, select, textarea):disabled { cursor: not-allowed; opacity: .55 }
+:where(:focus-visible) { outline: 2px solid var(--accent); outline-offset: -2px }
+button:where(.primary, [aria-pressed=true], [aria-selected=true]):focus-visible {
+  outline-color: currentColor;
+  outline-offset: -4px;
+}
+@media (pointer: coarse) {
+  :where(button, summary, select, input[type=range]) { min-height: 40px }
+}
+
+.tabs[aria-orientation=vertical] { flex-direction: column; align-items: stretch }
+@media (prefers-reduced-motion: no-preference) {
+  :where(button) { transition: background-color .14s, color .14s }
+  :where([role=tabpanel], .ui-chart) { animation: reveal .14s ease-out }
+  @keyframes reveal { from { opacity: .65 } }
+}
+
+.ui-steps > input[type=range] { flex-basis: 3em }
+.ui-quiz { display: grid; gap: 6px }
+.ui-quiz legend { margin-bottom: var(--gap) }
+.ui-quiz button { text-align: start }
+.ui-quiz button[aria-disabled] { cursor: default }
+.ui-quiz button[data-result] {
+  border-color: var(--result);
+  background: color-mix(in srgb, var(--result) 10%, transparent);
+}
+.ui-quiz [data-result=correct] { --result: var(--aqua) }
+.ui-quiz [data-result=wrong] { --result: var(--red) }
+.ui-quiz + :empty { display: none }
+.ui-quiz ~ button { justify-self: start }
+.ui-table :is(th, td) { white-space: nowrap; font-variant-numeric: tabular-nums }
+.ui-table th { padding-block: 0 }
+.ui-table button { padding-inline: 0; border: none }
+.ui-table button::after { content: "↕"; margin-inline-start: .4em; color: var(--fg3) }
+.ui-table [aria-sort] button { color: var(--accent) }
+.ui-table [aria-sort=ascending] button::after { content: "↑" }
+.ui-table [aria-sort=descending] button::after { content: "↓" }
+</style>
+<style>.ui-chart {
+  --plot-height: 172px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--gap);
+  margin: 0;
+  font-size: 13px;
+}
+.ui-chart figcaption { color: var(--fg1); font-size: 1.08em; font-weight: 650 }
+.ui-chart-legend, .ui-chart-readout {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 16px;
+  color: var(--fg2);
+  font-weight: 400;
+}
+.ui-chart-key::before {
+  content: "";
+  display: inline-block;
+  background: var(--ink);
+  width: .7em;
+  height: .7em;
+  margin-right: .4em;
+  border-radius: 1px;
+}
+.ui-chart-scroll { overflow-x: auto; scrollbar-width: thin }
+.ui-chart-axes {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 8px;
+  padding-top: 10px;
+}
+.ui-chart-ticks {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: var(--plot-height);
+  line-height: 0;
+  text-align: right;
+  font-size: 12px;
+  color: var(--fg3);
+}
+.ui-chart-item {
+  display: flex;
+  align-items: center;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  font: inherit;
+  border-radius: 2px;
+  min-width: 0;
+  color: var(--fg2);
+}
+.ui-chart-item:is(:hover, [aria-pressed=true]) {
+  background: color-mix(in srgb, var(--fg2) 9%, transparent);
+  color: var(--fg);
+}
+.ui-chart-item[aria-pressed=true] .ui-chart-label { font-weight: bold }
+.ui-chart-vertical { position: relative; display: flex; isolation: isolate }
+.ui-chart-vertical::before, .ui-chart-vertical svg {
+  position: absolute;
+  width: 100%;
+  height: var(--plot-height);
+  pointer-events: none;
+}
+.ui-chart-vertical::before {
+  content: "";
+  border-bottom: 1px solid var(--bg3);
+  background-image:
+    linear-gradient(to top, transparent var(--zero, 0%), var(--fg3) var(--zero, 0%), var(--fg3) calc(var(--zero, 0%) + 1px), transparent 0),
+    linear-gradient(to bottom, var(--bg2) 1px, transparent 1px);
+  background-size: 100% 100%, 100% calc(100% / var(--steps));
+  z-index: -1;
+}
+.ui-chart-vertical .ui-chart-item { flex: 1; flex-direction: column-reverse; justify-content: start }
+.ui-chart-vertical .ui-chart-label { width: 100%; font-size: 12px; padding-block: 6px }
+.ui-chart-track { display: flex; flex: 1; min-width: 0; gap: 2px }
+.ui-chart-track i { border-radius: 2px }
+.ui-chart-vertical .ui-chart-track {
+  flex: none;
+  align-items: end;
+  justify-content: center;
+  height: var(--plot-height);
+  width: 80%;
+}
+.ui-chart-vertical i { flex: 1; max-width: 30px; border-radius: 2px 2px 0 0 }
+.ui-chart-vertical .stacked { flex-direction: column-reverse; align-items: center; justify-content: flex-start; gap: 0 }
+.ui-chart-vertical .stacked i { flex: none; width: 100%; border-radius: 0 }
+.ui-chart-horizontal { display: grid; grid-template-columns: fit-content(35%) 1fr max-content; align-items: center }
+.ui-chart-horizontal .ui-chart-item {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: subgrid;
+  gap: 10px;
+  text-align: start;
+  padding: 7px 4px;
+}
+.ui-chart-horizontal .ui-chart-track {
+  flex-direction: column;
+  background: linear-gradient(to right, transparent var(--zero, -2px), var(--fg3) var(--zero, -2px), var(--fg3) calc(var(--zero, -2px) + 1px), transparent 0);
+}
+.ui-chart-horizontal .stacked { flex-direction: row; gap: 0; overflow: hidden; border-radius: 2px }
+.ui-chart-horizontal .stacked i { border-radius: 0 }
+.ui-chart-horizontal i { height: 12px }
+.ui-chart-horizontal b { text-align: right }
+.ui-chart-spark { width: 100%; height: 36px; display: block }
+.ui-chart-spark, .ui-chart-vertical svg { overflow: visible; fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round }
+.ui-chart-vertical:has(svg) .ui-chart-track { position: relative }
+.ui-chart-vertical:has(svg) i {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  transform: translateY(50%);
+}
+.ui-chart-matrix { border-collapse: separate; border-spacing: 2px }
+.ui-chart-matrix :is(th, td) { text-align: center; border: 0; padding: 8px 5px; white-space: nowrap }
+.ui-chart-matrix th:first-child { text-align: start; padding-inline-start: 0 }
+.ui-chart-matrix td {
+  border-radius: 2px;
+  background: var(--cell);
+  color: var(--text);
+}
+@supports (color: contrast-color(red)) {
+  .ui-chart-matrix td { color: contrast-color(var(--cell)) }
+}
+.ui-chart-axes > .ui-chart-scroll { margin-top: -6px; padding-top: 6px }
+.ui-chart-histogram .ui-chart-track { width: calc(100% - 2px) }
+.ui-chart-histogram i { max-width: none }
+.ui-chart-parts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+  align-items: center;
+  gap: var(--gap);
+}
+.ui-chart-circle { width: min(100%, 10rem); margin-inline: auto }
+.ui-chart-circle svg { display: block; width: 100%; transform: rotate(-90deg) }
+.ui-chart-circle circle { cursor: pointer; opacity: .66 }
+.ui-chart-circle circle:is(.selected, :hover) { opacity: 1 }
+.ui-chart-list { display: grid; gap: 2px }
+.ui-chart-list .ui-chart-item {
+  justify-content: space-between;
+  gap: 8px;
+  text-align: left;
+  padding: .4em .6em;
+}
+.ui-chart-list b { font-variant-numeric: tabular-nums }
+.ui-chart-axes:has(.ui-chart-scatter) { padding: 14px 2em 6px 0; gap: 12px 16px }
+.ui-chart-scatter {
+  position: relative;
+  height: var(--plot-height);
+  background:
+    linear-gradient(to right, var(--bg2) 1px, transparent 1px) 0 0 / calc(100% / var(--cols)) 100%,
+    linear-gradient(to top, var(--bg2) 1px, transparent 1px) 0 0 / 100% calc(100% / var(--rows));
+  border: solid var(--bg2);
+  border-width: 1px 1px 0 0;
+}
+.ui-chart-x {
+  position: relative;
+  grid-column: 2;
+  height: 1.55em;
+  font-size: 12px;
+  color: var(--fg3);
+}
+.ui-chart-x span { position: absolute; transform: translateX(-50%); white-space: nowrap }
+.ui-chart-point {
+  position: absolute;
+  transform: translate(-50%, 50%);
+  width: 24px;
+  height: 24px;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  border-radius: 50%;
+}
+.ui-chart-point::before {
+  content: "";
+  display: block;
+  margin: auto;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--ink);
+}
+.ui-chart-point:is(:hover, [aria-pressed=true])::before {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+</style>
+<script>(() => {
+  const resolve = target => typeof target === "string" ? document.querySelector(target) : target;
+
+  function inputValue(current, raw) {
+    if (typeof current === "number") return Number(raw);
+    if (typeof current === "boolean" && (raw === "true" || raw === "false")) return raw === "true";
+    return raw;
+  }
+
+  function bind(initial, render, root = document) {
+    const container = resolve(root);
+    const groups = [...container.querySelectorAll(".tabs[data-bind]")];
+    for (const group of groups) {
+      const buttons = [...group.querySelectorAll("button")];
+      for (const button of buttons) button.dataset.bind = group.dataset.bind;
+      group.setAttribute("role", "group");
+      navigate(group, buttons);
+    }
+    const nodes = [...container.querySelectorAll("[data-bind], [data-show]")];
+    const controls = nodes.filter(el => el.hasAttribute("data-bind"));
+    const bounds = new Map();
+    const sliders = new Map();
+    let state = initial;
+
+    function set(patch) {
+      state = { ...state, ...patch };
+      for (const [key, [min, max]] of bounds) {
+        state[key] = Math.max(min, Math.min(max, state[key]));
+        const slider = sliders.get(key);
+        if (slider) {
+          slider.value = state[key];
+          state[key] = slider.valueAsNumber;
+        }
+      }
+      for (const el of nodes) {
+        const { bind: key, show, value, step } = el.dataset;
+        if (show !== undefined) {
+          el.hidden = value === undefined ? !state[show] : String(state[show]) !== value;
+        }
+        if (key === undefined || groups.includes(el)) continue;
+        const current = state[key];
+        if (el.matches("button")) {
+          if (step !== undefined) {
+            if (!bounds.has(key)) continue;
+            const [min, max] = bounds.get(key);
+            el.disabled = Number(step) < 0 ? current <= min : current >= max;
+          } else {
+            const pressed = el.hasAttribute("value") ? String(current) === el.value : !!current;
+            el.setAttribute("aria-pressed", String(pressed));
+          }
+        } else if (el.type === "checkbox") {
+          el.checked = !!current;
+        } else if (el.type === "radio") {
+          el.checked = String(current) === el.value;
+        } else if (el.matches("input,select,textarea,progress,meter")) {
+          if (el.valueAsNumber !== current && String(el.value) !== String(current)) el.value = current;
+        } else {
+          el.textContent = current ?? "";
+        }
+      }
+      render?.(state, set);
+    }
+
+    for (const el of controls) {
+      const { bind: key, step } = el.dataset;
+      if (el.matches("button")) {
+        if (!el.hasAttribute("type")) el.type = "button";
+        el.addEventListener("click", () => {
+          const current = state[key];
+          if (step !== undefined) {
+            const slider = sliders.get(key);
+            let next = Number(current) + Number(step);
+            if (slider && slider.step !== "any" && Number(step) !== 0) {
+              slider.value = next;
+              if (slider.valueAsNumber === current) slider.stepUp(Math.sign(Number(step)));
+              next = slider.valueAsNumber;
+            }
+            set({ [key]: Number.isInteger(next) ? next : Number(next.toPrecision(15)) });
+          } else if (!el.hasAttribute("value")) {
+            set({ [key]: !current });
+          } else {
+            set({ [key]: inputValue(current, el.value) });
+          }
+        });
+      } else if (el.matches("input,select,textarea")) {
+        const numeric = el.type === "range" || el.type === "number";
+        if (numeric) {
+          const range = el.type === "range";
+          if (range) sliders.set(key, el);
+          const [min, max] = bounds.get(key) ?? [-Infinity, Infinity];
+          bounds.set(key, [
+            Math.max(min, Number(el.min || (range ? 0 : -Infinity))),
+            Math.min(max, Number(el.max || (range ? 100 : Infinity))),
+          ]);
+          if (!range) el.addEventListener("blur", () => {
+            if (el.valueAsNumber !== state[key]) el.value = state[key];
+          });
+        }
+        el.addEventListener("input", () => {
+          if (numeric && (!el.validity.valid || el.value === "")) return;
+          const value = el.type === "checkbox" ? el.checked : el.value;
+          set({ [key]: numeric ? el.valueAsNumber : inputValue(state[key], value) });
+        });
+      }
+    }
+    for (const [key, slider] of sliders) {
+      const [min, max] = bounds.get(key);
+      slider.value = max;
+      if (slider.valueAsNumber > max && slider.step !== "any") slider.stepDown();
+      const upper = slider.valueAsNumber;
+      slider.value = min;
+      if (slider.valueAsNumber < min && slider.step !== "any") slider.stepUp();
+      if (slider.valueAsNumber > upper) throw new RangeError(key + " 的控件没有共同取值");
+      bounds.set(key, [slider.valueAsNumber, upper]);
+    }
+    set(initial);
+    return set;
+  }
+
+  function navigate(group, buttons) {
+    const vertical = group.getAttribute("aria-orientation") === "vertical";
+    group.addEventListener("keydown", event => {
+      const enabled = buttons.filter(item => !item.disabled);
+      const index = enabled.indexOf(event.target);
+      if (index < 0) return;
+      const next = {
+        [vertical ? "ArrowUp" : "ArrowLeft"]: (index + enabled.length - 1) % enabled.length,
+        [vertical ? "ArrowDown" : "ArrowRight"]: (index + 1) % enabled.length,
+        Home: 0,
+        End: enabled.length - 1,
+      }[event.key];
+      if (next === undefined) return;
+      event.preventDefault();
+      enabled[next].focus();
+      enabled[next].click();
+    });
+  }
+
+  let tabId = 0;
+  const initialized = new WeakSet();
+  function tabs(target, onSelect) {
+    const group = resolve(target);
+    const buttons = [...group.querySelectorAll("button")];
+    const panels = buttons.map(button => document.getElementById(button.getAttribute("aria-controls") ?? ""));
+    const hasPanels = group.hasAttribute("data-tabs") || buttons.some(button => button.hasAttribute("aria-controls"));
+    if (hasPanels && (!panels.every(Boolean) || new Set(panels).size !== buttons.length)) {
+      throw new TypeError("每个标签按钮都需要用 aria-controls 指向不同的有效面板");
+    }
+    initialized.add(group);
+    const active = hasPanels ? "aria-selected" : "aria-pressed";
+    group.classList.add("tabs");
+    group.setAttribute("role", hasPanels ? "tablist" : "group");
+
+    function select(button) {
+      buttons.forEach((item, index) => {
+        const selected = item === button;
+        item.setAttribute(active, String(selected));
+        if (hasPanels) {
+          item.tabIndex = selected ? 0 : -1;
+          panels[index].hidden = !selected;
+        }
+      });
+      onSelect?.(button.value, button);
+    }
+
+    buttons.forEach((button, index) => {
+      if (!button.hasAttribute("type")) button.type = "button";
+      if (hasPanels) {
+        button.id ||= "ui-tab-" + ++tabId;
+        button.setAttribute("role", "tab");
+        const panel = panels[index];
+        panel.setAttribute("role", "tabpanel");
+        panel.setAttribute("aria-labelledby", button.id);
+        panel.tabIndex = 0;
+      }
+      button.addEventListener("click", () => select(button));
+    });
+    navigate(group, buttons);
+    const enabled = buttons.filter(item => !item.disabled);
+    if (enabled.length) select(enabled.find(item => item.getAttribute(active) === "true") ?? enabled[0]);
+  }
+
+  window.ui = { bind, tabs };
+  function initTabs() {
+    for (const group of document.querySelectorAll("[data-tabs]")) {
+      if (initialized.has(group)) continue;
+      try {
+        tabs(group);
+      } catch (error) {
+        console.error("标签组初始化失败", group, error);
+      }
+    }
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", initTabs);
+  else initTabs();
+})();
+</script>
+<script>(() => {
+  const colors = ["var(--blue)", "var(--orange)", "var(--aqua)", "var(--purple)", "var(--yellow)", "var(--red)", "var(--green)", "var(--gray)"];
+  const number = new Intl.NumberFormat("zh-CN", { maximumSignificantDigits: 15 });
+  const percent = new Intl.NumberFormat("zh-CN", { style: "percent", maximumFractionDigits: 1 });
+  const total = values => values.reduce((a, b) => a + b, 0);
+
+  function element(tag, className, text) {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text != null) node.textContent = text;
+    return node;
+  }
+
+  const resolve = target => typeof target === "string" ? document.querySelector(target) : target;
+
+  function mount(root, options) {
+    const previous = root.querySelector(".ui-chart-scroll, .ui-chart-x");
+    if (previous) resize.unobserve(previous);
+    const box = element("figure", "ui-chart");
+    if (options.title) box.append(element("figcaption", "", options.title));
+    root.replaceChildren(box);
+    return box;
+  }
+
+  function seriesFor({ labels, series }) {
+    return series.map(({ name, values, color }, index) => {
+      if (values.length !== labels.length || !Array.from(values).every(n => n === null || Number.isFinite(n))) {
+        throw new TypeError(`${name} 的数据应与标签一一对应，且必须是有限数字或 null`);
+      }
+      return { name, values, color: color ?? colors[index % colors.length] };
+    });
+  }
+
+  function key(item, text = item.name) {
+    const label = element("span", "ui-chart-key", text);
+    label.style.setProperty("--ink", item.color);
+    return label;
+  }
+
+  function axis(values, vertical, share) {
+    if (share) return { low: 0, high: 1, steps: 4 };
+    const low = Math.min(0, ...values);
+    const high = Math.max(0, ...values) || (low ? 0 : 1);
+    if (!vertical) return { low, high };
+    const raw = (high - low) / 4;
+    const unit = 10 ** Math.floor(Math.log10(raw));
+    const integers = values.every(Number.isInteger);
+    const step = [1, 2, 2.5, 5, 10].map(n => n * unit)
+      .find(n => n >= raw && (!integers || Number.isInteger(n)));
+    const first = Math.floor(low / step);
+    const last = Math.ceil(high / step);
+    return { low: first * step, high: last * step, steps: last - first, step, last };
+  }
+
+  const selection = new WeakMap();
+  function selectable(root, buttons, options, update, horizontal = false) {
+    const labelAt = i => options.labels ? options.labels[i] : options.points[i].label ?? i;
+    const previous = selection.get(root);
+    const remembered = previous && previous.index < buttons.length && labelAt(previous.index) === previous.label;
+    const initial = options.selected ?? (remembered ? previous.index : options.defaultSelected);
+    let selected;
+    function select(i, notify) {
+      if (selected === i) return;
+      if (selected !== undefined) {
+        buttons[selected].setAttribute("aria-pressed", "false");
+        buttons[selected].tabIndex = -1;
+      }
+      selected = i;
+      selection.set(root, { index: i, label: labelAt(i) });
+      buttons[i].tabIndex = 0;
+      buttons[i].setAttribute("aria-pressed", "true");
+      update(i);
+      if (notify) options.onSelect?.(i);
+    }
+    const delta = horizontal ? { ArrowLeft: -1, ArrowRight: 1 } : { ArrowUp: -1, ArrowDown: 1 };
+    buttons.forEach((button, i) => {
+      button.type = "button";
+      button.tabIndex = -1;
+      button.setAttribute("aria-pressed", "false");
+      button.addEventListener("click", () => select(i, true));
+      button.addEventListener("keydown", event => {
+        const next = event.key === "Home" ? 0 : event.key === "End" ? buttons.length - 1 : i + delta[event.key];
+        if (!buttons[next]) return;
+        event.preventDefault();
+        buttons[next].focus();
+        select(next, true);
+      });
+    });
+    select(Number.isInteger(initial) && buttons[initial] ? initial : 0, false);
+  }
+
+  function reveal(scroller) {
+    const current = scroller.querySelector('[aria-pressed=true]');
+    if (!current || scroller.scrollWidth <= scroller.clientWidth) return;
+    const item = current.getBoundingClientRect();
+    const bounds = scroller.getBoundingClientRect();
+    if (item.right > bounds.right) scroller.scrollLeft += Math.ceil(item.right - bounds.right);
+    else if (item.left < bounds.left) scroller.scrollLeft -= Math.ceil(bounds.left - item.left);
+  }
+
+  function spaceTicks(row) {
+    const labels = [...row.children];
+    const widest = Math.max(...labels.map(el => el.offsetWidth));
+    const step = row.clientWidth / (labels.length - 1);
+    const stride = Math.ceil((widest + 6) / step);
+    labels.forEach((el, i) => {
+      el.style.visibility = i === 0 || i === labels.length - 1 ||
+        (i % stride === 0 && labels.length - 1 - i >= stride) ? "visible" : "hidden";
+    });
+  }
+
+  const resize = new ResizeObserver(entries => {
+    for (const { target } of entries) {
+      if (!target.isConnected) resize.unobserve(target);
+      else if (target.classList.contains("ui-chart-x")) spaceTicks(target);
+      else reveal(target);
+    }
+  });
+
+  function ticksFor({ steps, step, last }, format, share = false) {
+    const ticks = element("div", "ui-chart-ticks");
+    for (let i = 0; i <= steps; i++) {
+      const n = share ? 1 - i / steps : Number(((last - i) * step).toPrecision(12));
+      ticks.append(element("span", "", share ? percent.format(n) : format(n)));
+    }
+    return ticks;
+  }
+
+  function plot(target, options, type) {
+    const line = type === "line" || type === "area";
+    const { labels, format = number.format, mode = "grouped", summary } = options;
+    const series = seriesFor(options);
+    const root = resolve(target);
+    const focused = root.contains(document.activeElement);
+    if (!labels.length || !series.length) {
+      mount(root, options).append(element("span", "muted", "暂无数据"));
+      return;
+    }
+
+    const vertical = line || options.orientation === "vertical";
+    const stack = !line && mode !== "grouped";
+    const share = stack && mode === "percent";
+    const rows = labels.map((label, i) => series.map(s => s.values[i]));
+    const values = rows.flat();
+    const totals = rows.map(total);
+    if (stack && values.some(n => n === null || n < 0)) {
+      throw new RangeError("堆叠和占比图需要完整的非负数");
+    }
+    const box = mount(root, options);
+    const scaleY = axis(stack ? totals : values.filter(n => n !== null), vertical, share);
+    const { low, high, steps } = scaleY;
+    const scale = n => n === null ? null : (n - low) / (high - low);
+    const zero = scale(0);
+    const view = element("div", vertical ? "ui-chart-vertical" : "ui-chart-horizontal");
+    if (low < 0) view.style.setProperty("--zero", zero * 100 + "%");
+    const legend = element("div", "ui-chart-legend");
+    if (options.legend !== false) {
+      for (const item of series) legend.append(key(item));
+      box.append(legend);
+    }
+    const readout = element("output", "ui-chart-readout");
+    readout.setAttribute("aria-live", "polite");
+    const buttons = [];
+    const describe = i => series.map((s, index) => {
+      const n = s.values[i];
+      if (n === null) return s.name + " —";
+      const sum = totals[i];
+      const ratio = share ? " · " + (sum ? percent.format(n / sum) : "—") : "";
+      return s.name + " " + format(n, index) + ratio;
+    });
+
+    let scroller;
+    if (vertical) {
+      scroller = element("div", "ui-chart-scroll");
+      const axes = element("div", "ui-chart-axes");
+      scroller.append(view);
+      axes.append(ticksFor(scaleY, options.tickFormat ?? number.format, share), scroller);
+      box.append(axes);
+      view.style.setProperty("--steps", steps);
+      const minWidth = type === "histogram" ? 48 : stack || line ? 22 : Math.max(22, series.length * 10);
+      view.style.minWidth = labels.length * minWidth + "px";
+      if (type === "histogram") view.classList.add("ui-chart-histogram");
+      if (line) {
+        for (const item of series) view.append(curve(item.values.map(scale), item.color, true, type === "area" ? zero : undefined));
+      }
+    } else {
+      box.append(view);
+    }
+    box.append(readout);
+
+    labels.forEach((label, i) => {
+      const button = element("button", "ui-chart-item");
+      const accessible = [options.labelFormat?.(label, i) ?? label, ...describe(i)];
+      const track = element("span", stack ? "ui-chart-track stacked" : "ui-chart-track");
+      const sum = totals[i];
+      series.forEach((s, k) => {
+        const value = rows[i][k];
+        const part = element("i");
+        part.style.backgroundColor = s.color;
+        if (value === null) {
+          part.style.visibility = "hidden";
+        } else if (line) {
+          part.style.bottom = scale(value) * 100 + "%";
+        } else {
+          const size = share ? value / (sum || 1) : Math.abs(value) / (high - low);
+          part.style[vertical ? "height" : "width"] = size * 100 + "%";
+          if (low < 0) {
+            part.style.position = "relative";
+            part.style[vertical ? "bottom" : "left"] = Math.min(zero, scale(value)) * 100 + "%";
+          }
+        }
+        track.append(part);
+      });
+      button.append(element("span", "ui-chart-label", label), track);
+      if (!vertical && (summary || stack || series.length === 1)) {
+        let text;
+        if (summary) {
+          text = summary(rows[i], i);
+          accessible.push(text);
+        } else if (share && !options.showTotal) text = sum ? "100%" : "—";
+        else if (series.length > 1) text = number.format(sum);
+        else text = rows[i][0] === null ? "—" : format(sum, 0);
+        button.append(element("b", "", text));
+      }
+      button.setAttribute("aria-label", accessible.join("，"));
+      buttons.push(button);
+      view.append(button);
+    });
+    if (scroller) resize.observe(scroller);
+    selectable(root, buttons, options, i => {
+      readout.replaceChildren(element("strong", "", options.labelFormat?.(labels[i], i) ?? labels[i]),
+        ...describe(i).map((text, k) => key(series[k], text)));
+      if (scroller) reveal(scroller);
+    }, vertical);
+    if (focused) box.querySelector('[aria-pressed=true]').focus({ preventScroll: true });
+  }
+
+  function curve(values, color, centered, baseline) {
+    const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+    svg.setAttribute("viewBox", "0 0 100 100");
+    svg.setAttribute("preserveAspectRatio", "none");
+    const path = document.createElementNS(svg.namespaceURI, "path");
+    const width = Math.max(1, values.length - (centered ? 0 : 1));
+    const x = i => 100 * (i + (centered ? .5 : 0)) / width;
+    const y = n => 100 * (1 - n);
+    let start = 0;
+    const line = [];
+    const fill = [];
+    values.forEach((n, i) => {
+      if (n === null) return;
+      if (i === 0 || values[i - 1] === null) start = i;
+      const command = (i === start ? "M" : "L") + x(i) + "," + y(n);
+      line.push(command);
+      if (baseline === undefined) return;
+      fill.push(command);
+      if (values[i + 1] == null) fill.push(`L${x(i)},${y(baseline)} L${x(start)},${y(baseline)} Z`);
+    });
+    if (fill.length) {
+      const area = path.cloneNode();
+      area.setAttribute("d", fill.join(" "));
+      area.setAttribute("fill", "currentColor");
+      area.setAttribute("fill-opacity", ".18");
+      area.setAttribute("stroke", "none");
+      svg.append(area);
+    }
+    path.setAttribute("d", line.join(" "));
+    path.setAttribute("vector-effect", "non-scaling-stroke");
+    svg.style.color = color;
+    svg.append(path);
+    return svg;
+  }
+
+  function sparkline(target, values, { color = "var(--accent)", label = "趋势" } = {}) {
+    const root = resolve(target);
+    if (!Array.from(values).every(Number.isFinite)) throw new TypeError("趋势线需要完整的有限数字");
+    if (!values.length) return root.replaceChildren(element("span", "muted", "暂无数据"));
+    const min = Math.min(...values);
+    const range = Math.max(...values) - min;
+    const svg = curve(values.map(n => range ? (n - min) / range : .5), color, false);
+    if (values.length === 1) {
+      svg.firstChild.setAttribute("d", "M50,50h0");
+      svg.firstChild.setAttribute("stroke-linecap", "round");
+      svg.firstChild.setAttribute("stroke-width", "6");
+    }
+    svg.classList.add("ui-chart-spark");
+    svg.setAttribute("role", "img");
+    svg.setAttribute("aria-label", label + " " + values.join("、"));
+    root.replaceChildren(svg);
+  }
+
+  function heatmap(target, options) {
+    const { labels, format = number.format, color = "var(--accent)" } = options;
+    const series = seriesFor(options);
+    const box = mount(resolve(target), options);
+    if (!labels.length || !series.length) {
+      box.append(element("span", "muted", "暂无数据"));
+      return;
+    }
+    const maxima = series.map(item => Math.max(0, ...item.values.map(Math.abs)));
+    const maximum = Math.max(...maxima);
+    const scroller = element("div", "ui-chart-scroll");
+    const table = element("table", "ui-chart-matrix");
+    const header = table.createTHead().insertRow();
+    header.append(element("th", "", options.corner ?? ""));
+    for (const item of series) header.append(element("th", "", item.name));
+    const body = table.createTBody();
+    labels.forEach((label, i) => {
+      const row = body.insertRow();
+      const title = element("th", "", label);
+      title.scope = "row";
+      row.append(title);
+      series.forEach((item, k) => {
+        const cell = row.insertCell();
+        const n = item.values[i];
+        const limit = options.scale === "column" ? maxima[k] : maximum;
+        const intensity = Math.abs(n) / (limit || 1);
+        const ink = n < 0 ? (options.negativeColor ?? "var(--orange)") : (options.series[k].color ?? color);
+        cell.textContent = n === null ? "—" : format(n, k);
+        cell.style.setProperty("--cell", `color-mix(in srgb, ${ink} ${100 * intensity}%, var(--bg))`);
+        cell.style.setProperty("--text", intensity > .66 ? "var(--bg)" : "var(--fg)");
+      });
+    });
+    scroller.append(table);
+    box.append(scroller);
+  }
+
+  function histogram(target, options) {
+    const { values, bins = Math.min(20, Math.max(1, Math.ceil(Math.sqrt(values.length)))), name = "频数" } = options;
+    if (!Number.isInteger(bins) || bins < 1 || bins > 100) throw new RangeError("分组数应为 1 到 100 的整数");
+    if (!Array.from(values).every(Number.isFinite)) throw new TypeError("直方图需要完整的有限数字");
+    if (!values.length) return mount(resolve(target), options).append(element("span", "muted", "暂无数据"));
+    const min = values.reduce((a, b) => Math.min(a, b));
+    const max = values.reduce((a, b) => Math.max(a, b));
+    const count = min === max ? 1 : bins;
+    const width = (max - min) / count;
+    const counts = Array(count).fill(0);
+    for (const n of values) {
+      const index = width ? Number(((n - min) / width).toPrecision(15)) : 0;
+      counts[Math.min(count - 1, Math.floor(index))]++;
+    }
+    const edge = i => (options.binFormat ?? number.format)(i === count ? max : min + i * width);
+    const labels = counts.map((_, i) => width ? edge(i) + "–" + edge(i + 1) : edge(i));
+    plot(target, { ...options, labels, orientation: "vertical", mode: "grouped", legend: false,
+      series: [{ name, values: counts, color: options.color }] }, "histogram");
+  }
+
+  function circular(target, options, hollow) {
+    const { labels, values, format = number.format } = options;
+    if (labels.length !== values.length || !Array.from(values).every(n => Number.isFinite(n) && n >= 0)) {
+      throw new TypeError("扇区需要与标签一一对应的非负数");
+    }
+    const box = mount(resolve(target), options);
+    const sum = total(values);
+    if (!sum) return box.append(element("span", "muted", "暂无占比数据"));
+    const layout = element("div", "ui-chart-parts");
+    const chart = element("div", "ui-chart-circle");
+    const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+    svg.setAttribute("viewBox", "0 0 100 100");
+    svg.setAttribute("aria-hidden", "true");
+    const list = element("div", "ui-chart-list");
+    const output = element("output", "ui-chart-readout");
+    chart.append(svg);
+    layout.append(chart, list);
+    box.append(layout, output);
+    const parts = [];
+    let offset = 0;
+    const buttons = labels.map((label, i) => {
+      const color = options.colors?.[i] ?? colors[i % colors.length];
+      const share = values[i] / sum;
+      const button = element("button", "ui-chart-item");
+      button.append(key({ color }, label), element("b", "", percent.format(share)));
+      button.setAttribute("aria-label", [label, format(values[i], i), percent.format(share)].join("，"));
+      list.append(button);
+      const part = document.createElementNS(svg.namespaceURI, "circle");
+      part.setAttribute("cx", "50");
+      part.setAttribute("cy", "50");
+      part.setAttribute("r", hollow ? "35" : "25");
+      part.setAttribute("fill", "none");
+      part.setAttribute("stroke", color);
+      part.setAttribute("stroke-width", hollow ? "30" : "50");
+      part.setAttribute("pathLength", "1");
+      part.setAttribute("stroke-dasharray", share + " 1");
+      part.setAttribute("stroke-dashoffset", -offset);
+      part.addEventListener("click", () => button.click());
+      offset += share;
+      svg.append(part);
+      parts.push(part);
+      return button;
+    });
+    selectable(box.parentElement, buttons, options, i => {
+      parts.forEach((part, k) => part.classList.toggle("selected", k === i));
+      output.replaceChildren(element("strong", "", labels[i]), format(values[i], i) + " · " + percent.format(values[i] / sum));
+    });
+  }
+
+  function scatter(target, options) {
+    const { points, xFormat = number.format, yFormat = number.format, xLabel = "X", yLabel = "Y" } = options;
+    if (!Array.from(points).every(p => Number.isFinite(p?.x) && Number.isFinite(p?.y))) {
+      throw new TypeError("散点坐标必须为有限数字");
+    }
+    const box = mount(resolve(target), options);
+    if (!points.length) return box.append(element("span", "muted", "暂无数据"));
+    const x = axis(points.map(p => p.x), true);
+    const y = axis(points.map(p => p.y), true);
+    const axes = element("div", "ui-chart-axes");
+    const plot = element("div", "ui-chart-scatter");
+    const readout = element("output", "ui-chart-readout");
+    plot.style.setProperty("--cols", x.steps);
+    plot.style.setProperty("--rows", y.steps);
+    const ticks = ticksFor(x, xFormat);
+    ticks.className = "ui-chart-x";
+    Array.from(ticks.children).forEach((el, i) => el.style.left = 100 * (1 - i / x.steps) + "%");
+    axes.append(ticksFor(y, yFormat), plot, ticks);
+    resize.observe(ticks);
+    box.append(axes, readout);
+    const buttons = points.map(({ x: a, y: b, label, color }, i) => {
+      const point = element("button", "ui-chart-point");
+      point.setAttribute("aria-label", [label ?? i + 1, xLabel + " " + xFormat(a), yLabel + " " + yFormat(b)].join("，"));
+      point.style.left = 100 * (a - x.low) / (x.high - x.low) + "%";
+      point.style.bottom = 100 * (b - y.low) / (y.high - y.low) + "%";
+      point.style.setProperty("--ink", color ?? "var(--accent)");
+      plot.append(point);
+      return point;
+    });
+    selectable(box.parentElement, buttons, options, i => {
+      const { label, x, y } = points[i];
+      readout.replaceChildren(element("strong", "", label ?? i + 1), xLabel + " " + xFormat(x) + " · " + yLabel + " " + yFormat(y));
+    }, true);
+  }
+
+  Object.assign(window.ui, {
+    histogram,
+    scatter,
+    pie: (target, options) => circular(target, options, false),
+    donut: (target, options) => circular(target, options, true),
+    bars: (target, options) => plot(target, options, "bars"),
+    line: (target, options) => plot(target, options, "line"),
+    area: (target, options) => plot(target, options, "area"),
+    sparkline,
+    heatmap,
+  });
+})();
+</script>
+<script>(() => {
+  function element(tag, text) {
+    const el = document.createElement(tag);
+    if (text != null) el.textContent = text;
+    if (tag === "button") el.type = "button";
+    return el;
+  }
+
+  function mount(target, ...children) {
+    const root = typeof target === "string" ? document.querySelector(target) : target;
+    const box = element("div");
+    box.className = "stack";
+    box.append(...children);
+    root.replaceChildren(box);
+  }
+
+  function steps(target, { items, selected = 0, onSelect }) {
+    if (!items.length) return mount(target, element("span", "暂无步骤"));
+    const previous = element("button", "上一步");
+    const next = element("button", "下一步");
+    const progress = element("input");
+    progress.type = "range";
+    progress.min = 0;
+    progress.max = items.length - 1;
+    progress.setAttribute("aria-label", "步骤");
+    progress.disabled = items.length === 1;
+    const controls = element("div");
+    controls.className = "row ui-steps";
+    controls.append(previous, progress, next);
+    const current = element("div");
+    current.setAttribute("aria-live", "polite");
+    mount(target, current, controls);
+    function show(index) {
+      progress.value = index;
+      const i = progress.valueAsNumber;
+      previous.disabled = i === 0;
+      next.disabled = i === items.length - 1;
+      const position = (i + 1) + " / " + items.length;
+      progress.setAttribute("aria-valuetext", position);
+      current.replaceChildren(element("small", position), element("p", items[i]));
+      onSelect?.(i);
+    }
+    previous.onclick = () => show(progress.valueAsNumber - 1);
+    next.onclick = () => show(progress.valueAsNumber + 1);
+    progress.oninput = () => show(progress.valueAsNumber);
+    show(selected);
+  }
+
+  function quiz(target, { question, choices, answer, explanation }) {
+    if (!Number.isInteger(answer) || answer < 0 || answer >= choices.length) {
+      throw new RangeError("正确答案须为有效的选项下标");
+    }
+    const group = element("fieldset");
+    group.className = "ui-quiz";
+    group.append(element("legend", question));
+    const feedback = element("div");
+    feedback.setAttribute("role", "status");
+    const retry = element("button", "再试一次");
+    retry.hidden = true;
+    const buttons = choices.map((choice, i) => {
+      const button = element("button", choice);
+      button.onclick = () => {
+        if (!retry.hidden) return;
+        buttons.forEach((item, k) => {
+          item.setAttribute("aria-disabled", "true");
+          item.tabIndex = -1;
+          if (k === answer) item.dataset.result = "correct";
+          else if (k === i) item.dataset.result = "wrong";
+        });
+        const message = i === answer ? "回答正确。" : "正确答案是「" + choices[answer] + "」。";
+        feedback.textContent = message + (explanation ?? "");
+        retry.hidden = false;
+      };
+      group.append(button);
+      return button;
+    });
+    retry.onclick = () => {
+      for (const button of buttons) {
+        button.removeAttribute("aria-disabled");
+        button.tabIndex = 0;
+        delete button.dataset.result;
+      }
+      feedback.textContent = "";
+      retry.hidden = true;
+      buttons[0].focus();
+    };
+    mount(target, group, feedback, retry);
+  }
+
+  function table(target, { columns, rows, format = value => value ?? "—", search = true }) {
+    if (rows.some(row => row.length !== columns.length)) throw new TypeError("表格数据与列数不匹配");
+    const input = element("input");
+    input.type = "search";
+    input.placeholder = "筛选行";
+    input.setAttribute("aria-label", "筛选行");
+    input.hidden = !search;
+    const grid = element("table");
+    const head = grid.createTHead().insertRow();
+    const body = grid.createTBody();
+    const scroll = element("div");
+    scroll.className = "scroll ui-table";
+    scroll.append(grid);
+    const status = element("small");
+    status.setAttribute("role", "status");
+    mount(target, input, scroll, status);
+    const collator = new Intl.Collator("zh-CN", { numeric: true });
+    const entries = rows.map(row => ({ row, cells: row.map((value, k) => String(format(value, k))) }));
+    let sort = -1;
+    let direction = 1;
+    function render() {
+      const query = input.value.trim().toLowerCase();
+      const filtered = entries.filter(({ cells }) => cells.some(text => text.toLowerCase().includes(query)));
+      if (sort >= 0) filtered.sort(({ row: a }, { row: b }) => {
+        const x = a[sort], y = b[sort];
+        if (x == null || y == null) return Number(x == null) - Number(y == null);
+        return direction * (typeof x === "number" && typeof y === "number" ? x - y : collator.compare(x, y));
+      });
+      body.replaceChildren();
+      for (const { cells } of filtered) {
+        const tr = body.insertRow();
+        for (const text of cells) tr.insertCell().textContent = text;
+      }
+      status.textContent = filtered.length ? filtered.length + " / " + rows.length + " 行" : "暂无匹配数据";
+    }
+    columns.forEach((name, k) => {
+      const th = element("th");
+      th.scope = "col";
+      const button = element("button", name);
+      button.onclick = () => {
+        direction = sort === k ? -direction : 1;
+        sort = k;
+        head.querySelector("[aria-sort]")?.removeAttribute("aria-sort");
+        th.setAttribute("aria-sort", direction === 1 ? "ascending" : "descending");
+        render();
+      };
+      th.append(button);
+      head.append(th);
+    });
+    input.oninput = render;
+    render();
+  }
+
+  Object.assign(window.ui, { steps, quiz, table });
+})();
+</script>1c:["$","main",null,{"id":"main","className":"post","children":[["$","$L26","macro-lab",{}],["$","$L27","landing-macro-lab",{}],["$","div",null,{"className":"post-heading","children":[["$","h1",null,{"className":"post-title","children":"全球宏观实验室"}],["$","div",null,{"className":"publish-metadata","children":[["$","svg",null,{"width":"0.75em","height":"0.75em","viewBox":"0 0 24 24","fill":"none","xmlns":"http://www.w3.org/2000/svg","aria-hidden":"true","children":["$","path",null,{"d":"M3 9H21M7 3V5M17 3V5M6 13H8M6 17H8M11 13H13M11 17H13M16 13H18M16 17H18M6.2 21H17.8C18.9201 21 19.4802 21 19.908 20.782C20.2843 20.5903 20.5903 20.2843 20.782 19.908C21 19.4802 21 18.9201 21 17.8V8.2C21 7.07989 21 6.51984 20.782 6.09202C20.5903 5.71569 20.2843 5.40973 19.908 5.21799C19.4802 5 18.9201 5 17.8 5H6.2C5.0799 5 4.51984 5 4.09202 5.21799C3.71569 5.40973 3.40973 5.71569 3.21799 6.09202C3 6.51984 3 7.07989 3 8.2V17.8C3 18.9201 3 19.4802 3.21799 19.908C3.40973 20.2843 3.71569 20.5903 4.09202 20.782C4.51984 21 5.07989 21 6.2 21Z","stroke":"currentColor","strokeWidth":"2","strokeLinecap":"round","strokeLinejoin":"round"}]}]," ",["$","time",null,{"dateTime":"2026-12-21T00:00:00.000Z","children":"21 December 2026"}]," ",["$","span",null,{"children":[["$","svg",null,{"width":"0.75em","height":"0.75em","viewBox":"0 0 24 24","fill":"none","xmlns":"http://www.w3.org/2000/svg","aria-hidden":"true","children":["$","path",null,{"d":"M15.4998 5.49994L18.3282 8.32837M3 20.9997L3.04745 20.6675C3.21536 19.4922 3.29932 18.9045 3.49029 18.3558C3.65975 17.8689 3.89124 17.4059 4.17906 16.9783C4.50341 16.4963 4.92319 16.0765 5.76274 15.237L17.4107 3.58896C18.1918 2.80791 19.4581 2.80791 20.2392 3.58896C21.0202 4.37001 21.0202 5.63634 20.2392 6.41739L8.37744 18.2791C7.61579 19.0408 7.23497 19.4216 6.8012 19.7244C6.41618 19.9932 6.00093 20.2159 5.56398 20.3879C5.07171 20.5817 4.54375 20.6882 3.48793 20.9012L3 20.9997Z","stroke":"currentColor","strokeWidth":"2","strokeLinecap":"round","strokeLinejoin":"round"}]}]," ",57," words"]}]," ",["$","span",null,{"children":[["$","svg",null,{"width":"0.75em","height":"0.75em","viewBox":"0 0 24 24","fill":"none","xmlns":"http://www.w3.org/2000/svg","aria-hidden":"true","children":["$","path",null,{"d":"M12 7V12L14.5 13.5M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z","stroke":"currentColor","strokeWidth":"2","strokeLinecap":"round","strokeLinejoin":"round"}]}]," ~",1," ","min"]}]]}]]}],["$","div",null,{"className":"post-tags","children":[["$","$L7","经济",{"className":"link tag","href":"/tags/%E7%BB%8F%E6%B5%8E/","children":["#","经济"]}],["$","$L7","可视化",{"className":"link tag","href":"/tags/%E5%8F%AF%E8%A7%86%E5%8C%96/","children":["#","可视化"]}]]}],false,["$","div",null,{"className":"post-body","children":[false,["$","$L28",null,{"children":[["$","$L29","macro-lab",{"assets":"$2a"}],"$L2b"]}]]}],"$undefined","$L2c","$L2d","$L2e","$L2f"]}]
+31:I[42100,["$2","$5","$6"],"BackToTop"]
+32:I[61123,["$2","$5","$6"],"ImageViewer"]
+33:I[99430,["$2","$5","$6"],"MermaidRenderer"]
+30:T11943,<p>切换地图上方的指标，点选一个经济体查看详情。数据沿用示例中的静态快照，不会实时更新。</p>
+<iframe class="html-chart" title="全球宏观实验室 · 地图、仪表盘、气泡图与数据表" sandbox="allow-scripts" referrerpolicy="no-referrer" loading="lazy" height="320" data-ui="<!doctype html>
+<html lang=&#x22;zh-CN&#x22;>
+<meta charset=&#x22;utf-8&#x22;>
+<meta http-equiv=&#x22;Content-Security-Policy&#x22; content=&#x22;default-src &#x27;none&#x27;; style-src &#x27;unsafe-inline&#x27;; script-src &#x27;unsafe-inline&#x27;; img-src data:; font-src data:; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;&#x22;>
+<style>
+  * { box-sizing: border-box }
+  html { overflow: hidden }
+  body { display: flow-root; margin: 0; color: var(--fg1, CanvasText); font: 14px/1.55 var(--font-reading, system-ui, sans-serif); font-variant-numeric: tabular-nums }
+  button, input, select { font: inherit; color: inherit }
+  button { cursor: pointer }
+</style>
+<script>
+(() => {
+  const { id, theme } = __CHART_INIT__;
+  const root = document.documentElement;
+  const { port1, port2 } = new MessageChannel();
+  function apply({ dark, colors }) {
+    root.classList.toggle(&#x22;darkmode&#x22;, dark);
+    root.style.colorScheme = dark ? &#x22;dark&#x22; : &#x22;light&#x22;;
+    for (const [key, value] of Object.entries(colors)) root.style.setProperty(key, value);
+  }
+  apply(theme);
+  port1.onmessage = event => apply(event.data);
+  parent.postMessage({ type: &#x22;html-chart:connect&#x22;, id }, &#x22;*&#x22;, [port2]);
+  function report() {
+    const height = Math.ceil(root.getBoundingClientRect().height);
+    root.style.overflowY = height > 10000 ? &#x22;auto&#x22; : &#x22;hidden&#x22;;
+    port1.postMessage(Math.max(1, height));
+  }
+  new ResizeObserver(report).observe(root);
+  document.addEventListener(&#x22;DOMContentLoaded&#x22;, report);
+  addEventListener(&#x22;load&#x22;, report);
+  document.fonts?.ready.then(report);
+})();
+</script>
+<body>
+<style>
+  .lab .lab-note { color: var(--fg3); font-size: 12px; line-height: 1.5 }
+  .lab .lab-title { color: var(--fg); font-size: 1.06em; font-weight: 700 }
+  .lab .lab-card { border: 1px solid var(--bg2); border-radius: 6px; padding: 12px 14px; display: grid; gap: 10px; min-width: 0 }
+  .lab .lab-grid { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 12px; align-items: start }
+  @media (max-width: 640px) { .lab .lab-grid { grid-template-columns: minmax(0, 1fr) } }
+  .lab .lab-wrap { position: relative; min-width: 0 }
+  .lab .lab-tip { position: absolute; z-index: 5; pointer-events: none; background: var(--fg); color: var(--bg); border-radius: 4px; padding: 6px 9px; font-size: 12px; line-height: 1.45; white-space: nowrap; box-shadow: 0 4px 14px rgb(0 0 0 / .2) }
+  .lab .lab-legend { display: inline-flex; align-items: center; gap: 7px; font-size: 11px; color: var(--fg3); font-variant-numeric: tabular-nums }
+  .lab .lab-bar { display: inline-block; width: 96px; height: 8px; border-radius: 4px; border: 1px solid var(--bg2) }
+  .lab .lab-pill { font-size: 11px; padding: 2px 8px; border-radius: 999px; background: color-mix(in srgb, var(--accent) 18%, transparent); color: var(--fg1) }
+
+  .lab svg.map { display: block; width: 100%; height: auto; overflow: hidden }
+  .lab svg.map .land { fill: color-mix(in srgb, var(--fg2) 12%, var(--bg)); stroke: none; pointer-events: none }
+  .lab svg.map .country { stroke: var(--bg); stroke-width: .7; cursor: pointer; transition: fill .35s ease, opacity .2s ease; outline: none }
+  .lab svg.map .country:hover { opacity: .82 }
+  .lab svg.map .country:focus-visible { stroke: var(--accent); stroke-width: 2 }
+  .lab svg.map .country[aria-pressed=&#x22;true&#x22;] { stroke: var(--fg); stroke-width: 2 }
+
+  .lab canvas.gauge { display: block; width: 100%; height: auto }
+  .lab .lab-stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px }
+  .lab .lab-stats .stat strong { font-size: 1.28em }
+  .lab .lab-stats .stat small { font-size: 11px }
+
+  .lab svg.scatter { display: block; width: 100%; height: auto; overflow: visible }
+  .lab svg.scatter .sc-grid { stroke: color-mix(in srgb, var(--fg2) 14%, transparent); stroke-width: 1 }
+  .lab svg.scatter .sc-median { stroke: var(--bg3); stroke-width: 1; stroke-dasharray: 3 4 }
+  .lab svg.scatter .sc-tick { fill: var(--fg3); font-size: 10px; font-variant-numeric: tabular-nums }
+  .lab svg.scatter .sc-q { fill: var(--fg3); font-size: 10px; opacity: .8 }
+  .lab svg.scatter .bubble circle { fill-opacity: .78; stroke: var(--bg); stroke-width: 1; transition: fill-opacity .2s ease, stroke .2s ease }
+  .lab svg.scatter .bubble:hover circle { fill-opacity: 1 }
+  .lab svg.scatter .bubble[aria-pressed=&#x22;true&#x22;] circle { stroke: var(--fg); stroke-width: 2; fill-opacity: 1 }
+  .lab svg.scatter .bubble .sc-label { fill: var(--fg); font-size: 11px; font-weight: 650; opacity: 0; pointer-events: none; transition: opacity .15s ease }
+  .lab svg.scatter .bubble:hover .sc-label, .lab svg.scatter .bubble[aria-pressed=&#x22;true&#x22;] .sc-label { opacity: 1 }
+  .lab svg.scatter .bubble:focus-visible circle { stroke: var(--accent); stroke-width: 2 }
+
+  .lab .lab-controls { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 14px }
+  .lab .lab-search, .lab .lab-check { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; color: var(--fg2) }
+  .lab .lab-search input { width: 9.5em }
+  .lab .lab-table-scroll { overflow-x: auto; scrollbar-width: thin }
+  .lab .lab-plot-scroll { overflow-x: auto; scrollbar-width: thin }
+  @media (max-width: 640px) { .lab .lab-plot-scroll > .lab-wrap { min-width: 640px } }
+  .lab table.lab-table { width: 100%; min-width: 620px; border-collapse: collapse; font-size: 13px }
+  .lab table.lab-table th, .lab table.lab-table td { padding: 5px 8px; border-bottom: 1px solid color-mix(in srgb, var(--fg2) 18%, transparent); text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums }
+  .lab table.lab-table th:first-child, .lab table.lab-table td:first-child { text-align: left; padding-inline-start: 2px }
+  .lab table.lab-table thead th { color: var(--fg3); font-weight: 600 }
+  .lab .th-btn { display: inline-flex; align-items: center; gap: 4px; padding: 2px 0; min-height: 0; border: 0; background: transparent; color: inherit; font: inherit; cursor: pointer; border-radius: 2px }
+  .lab .th-btn:hover { color: var(--fg) }
+  .lab .th-btn .arrow { font-size: 9px; color: var(--accent); min-width: 8px }
+  .lab table.lab-table tbody tr { cursor: pointer; transition: background .15s ease }
+  .lab table.lab-table tbody tr:hover { background: color-mix(in srgb, var(--fg2) 7%, transparent) }
+  .lab table.lab-table tbody tr.sel { background: color-mix(in srgb, var(--accent) 14%, transparent); box-shadow: inset 2px 0 0 var(--accent) }
+  .lab table.lab-table tbody tr:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px }
+  .lab table.lab-table td .en { color: var(--fg3); font-size: 11px; margin-inline-start: 5px }
+  .lab .pos { color: var(--aqua) }
+  .lab .neg { color: var(--orange) }
+  .lab .muted { color: var(--fg3) }
+</style>
+
+<div class=&#x22;stack lab&#x22;>
+  <div class=&#x22;spread&#x22;>
+    <div>
+      <div class=&#x22;lab-title&#x22;>全球宏观实验室</div>
+      <div class=&#x22;lab-note&#x22;>TradingEconomics · 23 个经济体 · 抓取于 2026-12-20 · 底图 Natural Earth 110m（简化内联）</div>
+    </div>
+    <div id=&#x22;metricTabs&#x22; aria-label=&#x22;地图指标&#x22;>
+      <button value=&#x22;in&#x22;>通胀率</button>
+      <button value=&#x22;ir&#x22;>政策利率</button>
+      <button value=&#x22;un&#x22;>失业率</button>
+      <button value=&#x22;gd&#x22;>GDP 环比</button>
+      <button value=&#x22;real&#x22;>实际利率</button>
+    </div>
+  </div>
+
+  <div class=&#x22;lab-grid&#x22;>
+    <div class=&#x22;lab-card&#x22;>
+      <div class=&#x22;spread&#x22;>
+        <strong>全球分布地图</strong>
+        <span id=&#x22;mapLegend&#x22; class=&#x22;lab-legend&#x22;></span>
+      </div>
+      <div id=&#x22;mapWrap&#x22; class=&#x22;lab-wrap&#x22;><div class=&#x22;lab-tip&#x22; id=&#x22;mapTip&#x22; hidden></div></div>
+      <div class=&#x22;lab-note&#x22; id=&#x22;mapNote&#x22;></div>
+    </div>
+    <div id=&#x22;sideCard&#x22; class=&#x22;lab-card&#x22;></div>
+  </div>
+
+  <div class=&#x22;lab-card&#x22;>
+    <div class=&#x22;spread&#x22;>
+      <strong>通胀 vs 失业：象限气泡图</strong>
+      <span class=&#x22;lab-note&#x22;>对数坐标 · 气泡 = 政府债务/GDP · 颜色 = 实际利率（青正 / 橙负）</span>
+    </div>
+    <div class=&#x22;lab-plot-scroll&#x22;><div id=&#x22;scatterWrap&#x22; class=&#x22;lab-wrap&#x22;><div class=&#x22;lab-tip&#x22; id=&#x22;scatterTip&#x22; hidden></div></div></div>
+  </div>
+
+  <div class=&#x22;lab-card&#x22;>
+    <div class=&#x22;spread&#x22;>
+      <strong>经济体数据表</strong>
+      <div class=&#x22;lab-controls&#x22;>
+        <label class=&#x22;lab-search&#x22;>筛选 <input id=&#x22;filter&#x22; type=&#x22;search&#x22; placeholder=&#x22;国家 / 英文名&#x22; autocomplete=&#x22;off&#x22;></label>
+        <label class=&#x22;lab-check&#x22;><input id=&#x22;negOnly&#x22; type=&#x22;checkbox&#x22;> 仅负实际利率</label>
+      </div>
+    </div>
+    <div class=&#x22;lab-table-scroll&#x22;>
+      <table class=&#x22;lab-table&#x22;>
+        <thead id=&#x22;thead&#x22;></thead>
+        <tbody id=&#x22;tbody&#x22;></tbody>
+      </table>
+    </div>
+    <div id=&#x22;tableNote&#x22; class=&#x22;lab-note&#x22;></div>
+  </div>
+
+  <div class=&#x22;callout&#x22;>地图、气泡图和表格共用同一个选中项。试着在表格里筛选一个经济体，再点击对应的行，观察地图和仪表盘的变化。</div>
+</div>
+
+<script>
+  const RAW = [
+    {&#x22;id&#x22;:&#x22;United States&#x22;,&#x22;zh&#x22;:&#x22;美国&#x22;,&#x22;in&#x22;:[3.7,3.7],&#x22;ir&#x22;:[4.25,4.0],&#x22;un&#x22;:[4.0,4.1],&#x22;gd&#x22;:[4.3,2.2],&#x22;debt&#x22;:123.0},
+    {&#x22;id&#x22;:&#x22;China&#x22;,&#x22;zh&#x22;:&#x22;中国&#x22;,&#x22;in&#x22;:[0.6,0.7],&#x22;ir&#x22;:[3.0,3.0],&#x22;un&#x22;:[5.1,5.1],&#x22;gd&#x22;:[1.2,0.9],&#x22;debt&#x22;:99.2},
+    {&#x22;id&#x22;:&#x22;Japan&#x22;,&#x22;zh&#x22;:&#x22;日本&#x22;,&#x22;in&#x22;:[2.5,2.3],&#x22;ir&#x22;:[1.5,1.25],&#x22;un&#x22;:[2.4,2.4],&#x22;gd&#x22;:[-0.2,0.6],&#x22;debt&#x22;:249.0},
+    {&#x22;id&#x22;:&#x22;Germany&#x22;,&#x22;zh&#x22;:&#x22;德国&#x22;,&#x22;in&#x22;:[2.6,2.8],&#x22;ir&#x22;:null,&#x22;un&#x22;:[6.4,6.4],&#x22;gd&#x22;:[0.1,0.3],&#x22;debt&#x22;:62.8},
+    {&#x22;id&#x22;:&#x22;United Kingdom&#x22;,&#x22;zh&#x22;:&#x22;英国&#x22;,&#x22;in&#x22;:[3.6,3.6],&#x22;ir&#x22;:[4.0,4.0],&#x22;un&#x22;:[4.7,4.6],&#x22;gd&#x22;:[0.7,0.5],&#x22;debt&#x22;:94.3},
+    {&#x22;id&#x22;:&#x22;France&#x22;,&#x22;zh&#x22;:&#x22;法国&#x22;,&#x22;in&#x22;:[2.8,3.4],&#x22;ir&#x22;:null,&#x22;un&#x22;:[8.2,8.3],&#x22;gd&#x22;:[-0.2,0.0],&#x22;debt&#x22;:116.0},
+    {&#x22;id&#x22;:&#x22;India&#x22;,&#x22;zh&#x22;:&#x22;印度&#x22;,&#x22;in&#x22;:[6.17,6.09],&#x22;ir&#x22;:[6.0,5.5],&#x22;un&#x22;:[4.7,4.9],&#x22;gd&#x22;:[2.0,1.9],&#x22;debt&#x22;:81.85},
+    {&#x22;id&#x22;:&#x22;Brazil&#x22;,&#x22;zh&#x22;:&#x22;巴西&#x22;,&#x22;in&#x22;:[4.82,4.63],&#x22;ir&#x22;:[13.75,13.75],&#x22;un&#x22;:[5.1,5.2],&#x22;gd&#x22;:[-0.4,0.5],&#x22;debt&#x22;:78.64},
+    {&#x22;id&#x22;:&#x22;Canada&#x22;,&#x22;zh&#x22;:&#x22;加拿大&#x22;,&#x22;in&#x22;:[2.4,3.1],&#x22;ir&#x22;:[2.75,2.5],&#x22;un&#x22;:[6.4,6.7],&#x22;gd&#x22;:[0.5,1.0],&#x22;debt&#x22;:114.0},
+    {&#x22;id&#x22;:&#x22;Turkey&#x22;,&#x22;zh&#x22;:&#x22;土耳其&#x22;,&#x22;in&#x22;:[30.08,29.77],&#x22;ir&#x22;:[36.0,36.0],&#x22;un&#x22;:[8.3,8.4],&#x22;gd&#x22;:[0.6,1.1],&#x22;debt&#x22;:23.7},
+    {&#x22;id&#x22;:&#x22;South Korea&#x22;,&#x22;zh&#x22;:&#x22;韩国&#x22;,&#x22;in&#x22;:[2.7,2.8],&#x22;ir&#x22;:[3.25,3.25],&#x22;un&#x22;:[2.6,2.5],&#x22;gd&#x22;:[1.1,0.6],&#x22;debt&#x22;:49.0},
+    {&#x22;id&#x22;:&#x22;Switzerland&#x22;,&#x22;zh&#x22;:&#x22;瑞士&#x22;,&#x22;in&#x22;:[1.4,1.5],&#x22;ir&#x22;:[0.0,0.0],&#x22;un&#x22;:[3.1,3.0],&#x22;gd&#x22;:[0.2,1.3],&#x22;debt&#x22;:14.8},
+    {&#x22;id&#x22;:&#x22;Argentina&#x22;,&#x22;zh&#x22;:&#x22;阿根廷&#x22;,&#x22;in&#x22;:[31.9,33.1],&#x22;ir&#x22;:[29.0,29.0],&#x22;un&#x22;:[8.3,7.9],&#x22;gd&#x22;:[-1.6,-0.6],&#x22;debt&#x22;:78.4},
+    {&#x22;id&#x22;:&#x22;South Africa&#x22;,&#x22;zh&#x22;:&#x22;南非&#x22;,&#x22;in&#x22;:[5.4,5.2],&#x22;ir&#x22;:[7.25,7.25],&#x22;un&#x22;:[33.7,33.6],&#x22;gd&#x22;:[0.4,-0.2],&#x22;debt&#x22;:78.9},
+    {&#x22;id&#x22;:&#x22;Russia&#x22;,&#x22;zh&#x22;:&#x22;俄罗斯&#x22;,&#x22;in&#x22;:[7.3,6.9],&#x22;ir&#x22;:[14.0,14.0],&#x22;un&#x22;:[2.2,2.2],&#x22;gd&#x22;:null,&#x22;debt&#x22;:18.3},
+    {&#x22;id&#x22;:&#x22;Australia&#x22;,&#x22;zh&#x22;:&#x22;澳大利亚&#x22;,&#x22;in&#x22;:[4.9,4.3],&#x22;ir&#x22;:[4.85,4.85],&#x22;un&#x22;:[4.8,4.9],&#x22;gd&#x22;:[0.3,0.5],&#x22;debt&#x22;:18.8},
+    {&#x22;id&#x22;:&#x22;Euro Area&#x22;,&#x22;zh&#x22;:&#x22;欧元区&#x22;,&#x22;in&#x22;:[3.7,4.0],&#x22;ir&#x22;:[2.9,2.65],&#x22;un&#x22;:[6.6,6.5],&#x22;gd&#x22;:[0.4,0.7],&#x22;debt&#x22;:87.7},
+    {&#x22;id&#x22;:&#x22;Indonesia&#x22;,&#x22;zh&#x22;:&#x22;印度尼西亚&#x22;,&#x22;in&#x22;:[3.01,3.23],&#x22;ir&#x22;:[6.25,6.0],&#x22;un&#x22;:[4.75,4.68],&#x22;gd&#x22;:[1.59,3.73],&#x22;debt&#x22;:41.0},
+    {&#x22;id&#x22;:&#x22;Mexico&#x22;,&#x22;zh&#x22;:&#x22;墨西哥&#x22;,&#x22;in&#x22;:[3.88,3.75],&#x22;ir&#x22;:[6.25,6.25],&#x22;un&#x22;:[3.0,2.8],&#x22;gd&#x22;:[0.9,1.6],&#x22;debt&#x22;:45.4},
+    {&#x22;id&#x22;:&#x22;Saudi Arabia&#x22;,&#x22;zh&#x22;:&#x22;沙特阿拉伯&#x22;,&#x22;in&#x22;:[1.7,1.7],&#x22;ir&#x22;:[4.75,4.5],&#x22;un&#x22;:[3.0,3.1],&#x22;gd&#x22;:[2.3,-4.7],&#x22;debt&#x22;:31.7},
+    {&#x22;id&#x22;:&#x22;Singapore&#x22;,&#x22;zh&#x22;:&#x22;新加坡&#x22;,&#x22;in&#x22;:[1.9,2.2],&#x22;ir&#x22;:[1.67,1.83],&#x22;un&#x22;:[2.0,1.9],&#x22;gd&#x22;:[1.5,1.8],&#x22;debt&#x22;:171.0},
+    {&#x22;id&#x22;:&#x22;Italy&#x22;,&#x22;zh&#x22;:&#x22;意大利&#x22;,&#x22;in&#x22;:[5.4,5.5],&#x22;ir&#x22;:null,&#x22;un&#x22;:[6.5,6.4],&#x22;gd&#x22;:[0.1,0.2],&#x22;debt&#x22;:137.0},
+    {&#x22;id&#x22;:&#x22;Spain&#x22;,&#x22;zh&#x22;:&#x22;西班牙&#x22;,&#x22;in&#x22;:[4.0,4.9],&#x22;ir&#x22;:null,&#x22;un&#x22;:[10.18,9.87],&#x22;gd&#x22;:[0.6,0.7],&#x22;debt&#x22;:101.0}
+  ];
+
+  const GEO = {&#x22;Canada&#x22;:{&#x22;d&#x22;:&#x22;M17.6,137.4L6.3,130.5L5.3,124.6L2.1,122.8L1.7,119.5L-1.3,116.5L-0.0,109.5L-4.2,106.7L-13.4,91.7L-18.3,95.9L-22.2,90.6L-27.0,89.1L-26.9,33.9L-15.9,39.6L-10.8,34.5L-7.2,35.4L0.5,30.5L2.2,33.4L4.6,28.4L10.4,35.5L13.7,30.7L14.0,36.1L17.9,32.9L20.9,33.3L30.4,38.8L36.2,39.5L39.5,42.9L36.0,46.2L40.5,47.6L49.2,45.7L51.8,49.6L54.4,46.3L51.9,43.5L53.5,41.2L58.5,40.2L62.9,45.4L65.7,44.9L70.0,47.8L77.4,47.0L77.1,42.9L79.3,41.7L83.1,44.0L83.0,50.1L84.6,45.0L86.6,45.1L87.7,38.4L82.2,31.2L82.4,23.0L85.3,17.4L88.5,18.7L94.3,30.5L92.2,34.0L96.7,35.4L96.7,42.4L100.0,37.1L102.9,41.5L102.2,46.4L104.6,50.7L108.9,40.3L109.0,32.7L116.2,34.3L119.4,37.8L117.8,44.7L119.2,51.3L114.4,55.6L111.0,56.6L108.4,54.7L104.6,65.3L101.8,69.2L98.3,69.5L96.3,71.9L96.2,75.4L93.3,76.1L87.7,86.2L86.6,95.7L90.2,96.5L92.4,104.3L95.9,103.4L110.3,112.2L117.0,112.9L117.4,120.7L122.8,129.0L126.0,123.6L123.0,114.9L126.9,112.9L131.1,106.8L129.2,99.9L126.2,96.4L129.1,91.4L127.2,78.8L128.9,77.6L135.7,79.6L137.7,78.2L143.7,85.0L148.1,85.4L148.8,95.7L152.9,99.2L156.4,96.6L160.4,89.0L168.2,104.9L167.2,107.7L178.2,115.1L179.1,118.6L182.0,120.7L182.2,125.3L178.7,128.2L171.5,132.7L155.9,132.8L144.4,145.4L155.5,136.9L159.2,136.6L161.4,138.4L159.1,140.9L160.6,147.5L163.8,149.2L167.9,148.7L170.3,144.7L172.1,148.6L169.1,150.9L156.6,156.6L156.5,153.7L160.8,150.8L154.1,151.4L152.5,149.4L152.5,144.5L149.0,143.2L143.4,151.8L135.2,151.8L130.4,156.5L125.7,156.5L125.2,159.1L116.6,163.0L114.9,162.1L117.3,156.7L116.3,150.6L102.0,140.0L94.0,140.6L87.5,138.7L86.3,136.0L85.4,137.4L17.6,137.4ZM112.8,78.1L114.6,75.7L118.0,75.7L115.1,79.7L112.8,78.1ZM123.1,10.3L120.4,5.8L121.7,2.1L127.3,3.1L131.6,7.8L131.8,10.1L123.1,10.3ZM121.8,80.1L123.8,78.6L123.4,82.4L121.8,80.1ZM89.2,-9.0L87.9,-5.4L81.3,-8.5L82.6,-12.8L86.2,-15.4L89.2,-9.0ZM88.7,-35.3L82.9,-35.7L82.3,-38.9L87.2,-38.7L88.7,-35.3ZM81.5,-50.1L84.4,-45.8L83.8,-41.5L80.1,-39.1L78.1,-41.8L76.9,-51.5L81.5,-50.1ZM102.6,-3.5L92.1,-7.6L91.0,-17.8L88.5,-22.2L83.4,-23.5L80.6,-26.8L81.5,-31.2L86.6,-30.5L89.3,-27.1L94.1,-27.1L96.2,-23.6L95.7,-19.7L100.1,-15.1L106.9,-13.8L115.8,-16.8L119.8,-16.1L122.4,-12.4L123.0,-8.5L117.8,-4.0L114.7,-5.1L102.6,-3.5ZM45.9,-42.6L49.4,-40.8L48.6,-37.3L44.0,-34.0L40.4,-37.7L42.4,-41.4L45.9,-42.6ZM46.7,-50.6L49.9,-48.1L46.9,-45.7L42.8,-45.7L45.4,-51.2L46.7,-50.6ZM182.4,128.6L179.5,134.4L181.1,133.1L182.7,133.9L181.9,135.2L187.6,136.5L186.8,139.2L188.6,138.6L189.6,142.8L188.6,146.0L185.9,145.5L185.7,142.0L182.9,145.2L181.4,145.1L183.2,143.4L180.8,142.5L173.4,142.6L173.5,139.2L178.1,130.9L181.7,127.3L182.4,128.6ZM113.1,63.4L118.6,67.2L118.8,69.8L122.3,71.2L120.2,73.0L116.3,71.7L115.0,69.1L109.0,74.9L108.2,71.7L104.9,72.3L107.0,69.5L108.2,59.7L109.9,60.2L110.4,62.8L111.6,61.9L113.1,63.4ZM125.6,14.0L127.9,10.7L136.7,18.6L137.0,22.0L141.6,20.3L144.2,25.1L150.1,28.1L154.5,37.6L150.0,40.8L159.7,46.6L163.2,52.4L167.1,52.8L162.0,64.0L155.1,55.8L152.0,56.5L151.7,60.0L158.6,67.6L160.2,73.1L159.3,77.0L150.1,71.1L156.5,80.9L144.6,75.7L141.6,73.1L142.5,71.5L135.2,65.9L135.3,67.5L128.2,68.4L126.1,66.5L127.7,62.2L137.4,61.4L137.4,56.2L140.6,50.2L139.0,45.1L130.3,39.6L131.8,37.9L129.2,33.5L125.1,30.7L123.8,32.8L119.4,33.7L110.5,32.1L101.3,28.9L99.3,26.3L101.8,22.9L98.3,22.8L97.6,14.9L102.0,4.1L108.3,1.7L106.5,7.3L108.4,12.5L110.7,5.8L116.9,2.2L121.1,11.0L120.7,16.3L125.6,14.0ZM87.0,-1.2L96.8,1.3L87.6,16.6L84.8,16.3L83.3,9.1L84.6,1.2L87.0,-1.2ZM17.5,-20.2L26.7,-35.2L33.8,-36.7L33.5,-28.1L31.6,-24.4L20.8,-18.0L17.5,-20.2ZM-6.6,117.6L-4.3,117.2L-5.0,121.9L-2.9,125.2L-7.5,120.2L-7.8,117.0L-6.6,117.6ZM60.1,-57.0L71.5,-50.6L74.4,-39.7L66.3,-44.9L60.9,-45.4L63.2,-49.0L60.3,-52.1L60.1,-57.0ZM15.9,139.3L10.7,138.1L4.8,133.7L4.0,130.7L10.4,132.5L15.9,139.3ZM20.7,-4.0L30.5,-1.7L35.5,4.6L26.4,12.6L23.4,21.6L16.9,25.3L15.6,21.9L10.0,17.8L14.9,2.8L12.5,-2.6L20.7,-4.0ZM54.4,-17.4L59.1,-18.7L58.1,-9.2L49.8,-7.8L43.6,-3.8L39.9,-3.5L39.5,-6.6L44.6,-10.7L33.6,-9.6L30.1,-11.3L35.8,-23.9L42.7,-20.4L47.0,-14.5L51.3,-13.7L47.8,-23.4L50.1,-27.3L52.6,-26.0L54.4,-17.4ZM57.6,8.0L60.3,11.4L62.6,24.6L71.1,31.7L70.9,34.8L66.9,35.4L68.4,38.0L67.6,40.5L58.9,37.6L40.9,42.0L39.6,38.8L36.2,36.9L34.1,37.7L31.0,32.2L43.1,29.2L38.4,27.5L29.7,27.9L28.4,25.2L34.0,22.2L26.0,20.3L29.7,11.1L36.3,6.0L38.8,7.6L37.6,11.5L43.0,9.0L46.5,13.2L49.2,9.0L53.5,19.5L54.7,16.3L53.0,7.9L55.1,6.6L57.6,8.0ZM72.5,11.1L69.8,5.6L72.7,1.4L75.6,3.2L80.0,2.1L80.6,4.6L78.3,8.7L82.0,12.3L81.6,19.5L77.6,22.4L75.2,21.8L67.4,12.7L67.5,10.1L72.5,11.1ZM57.4,3.5L60.7,3.2L62.5,5.1L60.4,10.6L56.5,4.7L57.4,3.5ZM77.2,-26.5L79.1,-21.6L78.1,-9.2L74.0,-8.2L71.4,-9.7L71.4,-15.4L67.4,-14.6L67.3,-22.4L69.9,-22.1L73.6,-25.7L77.0,-25.1L77.2,-26.5ZM83.3,-75.3L85.0,-80.0L87.5,-81.1L86.5,-84.7L92.2,-85.5L95.3,-77.2L103.4,-71.2L105.4,-61.9L108.3,-57.5L100.4,-44.2L96.1,-43.4L91.0,-44.9L88.4,-50.0L90.4,-58.1L85.9,-58.0L83.2,-62.5L81.6,-68.8L83.3,-75.3ZM94.2,-96.2L105.5,-103.1L109.1,-110.0L112.1,-109.0L114.8,-103.8L116.6,-114.1L124.3,-119.5L131.8,-120.4L133.1,-118.2L140.2,-121.6L157.3,-117.4L162.6,-114.9L167.1,-109.6L167.0,-104.6L152.8,-89.5L158.2,-89.6L148.4,-75.6L144.2,-63.8L139.1,-61.5L137.6,-58.8L130.2,-57.3L133.5,-55.7L131.8,-53.4L133.9,-47.2L123.2,-31.8L123.5,-29.3L127.7,-29.7L127.8,-27.1L121.2,-20.8L114.8,-23.6L107.6,-22.0L99.3,-23.8L99.0,-29.0L103.5,-31.4L102.3,-39.6L103.8,-40.5L110.4,-35.5L107.0,-43.0L103.1,-45.3L105.0,-50.0L109.4,-53.1L110.1,-57.6L106.6,-62.9L105.6,-70.2L114.2,-68.0L118.0,-73.3L112.5,-75.0L104.0,-74.1L99.6,-79.2L94.7,-90.4L94.2,-96.2ZM134.3,49.2L130.0,51.3L130.4,44.6L132.6,43.7L134.6,45.5L134.3,49.2ZM82.7,35.5L84.2,38.1L82.7,40.5L79.4,38.5L77.4,39.2L74.0,36.1L77.9,30.8L82.7,35.5ZM160.5,134.1L167.2,137.0L160.5,134.1ZM161.8,144.6L162.6,146.4L166.7,146.8L164.6,148.4L161.5,146.9L161.8,144.6Z&#x22;,&#x22;cx&#x22;:94.8,&#x22;cy&#x22;:32.1},&#x22;United States&#x22;:{&#x22;d&#x22;:&#x22;M17.6,137.4L85.4,137.4L86.3,136.0L87.5,138.7L94.0,140.6L102.0,140.0L116.3,150.6L117.3,156.7L114.9,161.7L116.0,163.0L125.2,159.1L125.7,156.5L130.4,156.5L135.2,151.8L143.4,151.8L149.0,143.2L152.5,144.5L152.5,149.4L154.5,152.5L146.8,156.3L145.1,160.9L147.2,163.2L138.0,165.5L142.3,165.5L137.4,166.1L135.1,171.8L133.5,170.1L134.7,173.5L132.5,177.2L131.5,171.2L131.6,174.5L130.0,174.0L131.6,175.0L133.1,182.3L119.3,194.4L122.4,207.2L121.6,211.7L118.4,209.9L113.5,198.7L110.1,199.5L106.9,197.3L99.1,198.0L99.5,200.8L90.2,199.1L86.6,199.9L80.6,204.6L79.6,210.0L76.0,208.6L71.2,200.2L67.5,199.2L65.9,201.4L63.9,200.5L57.6,193.5L46.5,194.7L37.5,190.7L31.6,191.2L28.1,186.8L23.0,185.1L13.7,167.5L15.0,150.0L13.0,140.5L16.9,141.0L18.2,144.4L17.6,137.4Z&#x22;,&#x22;cx&#x22;:97.9,&#x22;cy&#x22;:172.5},&#x22;Indonesia&#x22;:{&#x22;d&#x22;:&#x22;M664.4,282.0L664.5,298.1L662.3,296.0L656.1,296.3L658.7,293.6L656.9,288.9L646.4,284.3L644.7,285.7L642.3,282.6L646.5,281.1L642.9,281.1L638.7,277.9L643.3,276.5L647.2,277.5L648.3,282.4L650.8,283.9L655.7,279.8L664.4,282.0ZM625.1,297.5L623.8,300.6L621.7,301.2L625.1,297.5ZM647.7,292.6L648.5,289.0L647.7,292.6ZM607.7,265.5L606.3,267.7L610.4,273.4L607.5,273.7L603.5,285.5L588.9,282.8L585.8,274.6L587.6,270.7L589.6,273.7L597.7,272.6L599.7,272.1L602.8,265.1L607.7,265.5ZM635.9,282.5L639.5,285.1L632.3,284.0L635.9,282.5ZM629.8,284.9L627.6,283.4L630.1,283.3L629.8,284.9ZM632.4,270.3L634.2,272.9L632.8,277.8L631.0,273.2L632.4,270.3ZM620.1,273.5L625.8,272.2L621.9,275.1L613.4,275.1L613.0,276.9L615.2,279.1L621.1,277.1L616.6,280.3L620.7,288.7L618.4,288.6L619.6,286.6L616.6,286.9L615.3,282.1L613.7,282.8L614.0,289.2L612.4,289.6L611.7,284.2L609.9,282.5L612.5,275.3L615.1,272.4L620.1,273.5ZM613.6,300.9L610.4,299.2L612.7,298.7L614.8,300.2L613.6,300.9ZM616.2,296.6L620.0,295.5L619.7,296.9L612.7,297.3L616.2,296.6ZM608.6,296.2L610.8,297.1L604.9,297.9L608.6,296.2ZM584.7,291.4L594.8,292.7L602.4,296.2L599.6,297.2L577.0,292.5L578.7,290.1L584.7,291.4ZM574.6,278.3L578.8,283.1L578.1,290.0L575.4,290.1L570.2,286.0L552.3,262.2L557.7,262.8L565.4,270.5L570.0,272.2L573.3,275.4L572.3,277.4L574.6,278.3Z&#x22;,&#x22;cx&#x22;:616.1,&#x22;cy&#x22;:284.0},&#x22;Argentina&#x22;:{&#x22;d&#x22;:&#x22;M150.4,427.9L152.6,432.9L159.2,436.5L158.1,438.6L150.4,437.2L150.4,427.9ZM177.4,353.4L175.3,365.6L178.4,368.2L179.5,373.1L177.1,377.1L173.5,378.7L165.9,379.1L166.4,385.0L164.9,386.1L159.1,386.2L159.4,389.5L162.4,389.4L163.1,391.2L158.9,394.3L158.0,399.6L153.7,401.4L153.0,404.0L157.8,407.3L149.2,420.4L151.6,426.8L142.4,425.4L141.4,420.2L138.9,419.1L138.7,415.0L141.4,411.0L144.1,398.7L141.8,390.1L143.6,379.4L145.1,378.2L144.3,372.3L147.5,364.9L145.8,356.7L147.9,348.5L151.3,344.1L151.0,337.7L153.6,336.3L156.2,330.5L160.9,333.1L161.8,330.9L164.6,331.0L169.5,336.0L177.1,339.4L175.0,344.8L182.2,345.5L186.0,340.5L187.2,344.2L177.4,353.4Z&#x22;,&#x22;cx&#x22;:158.9,&#x22;cy&#x22;:381.2},&#x22;Russia&#x22;:{&#x22;d&#x22;:&#x22;M756.9,23.8L760.0,20.6L760.0,25.8L757.3,26.2L756.9,23.8ZM439.1,146.9L433.2,153.2L437.8,162.6L435.9,164.8L430.2,160.3L416.7,157.2L410.7,153.0L408.6,151.0L412.4,147.5L411.1,146.1L414.7,144.6L412.4,144.4L412.5,142.8L416.1,141.5L416.9,135.2L405.4,131.5L404.6,129.0L402.6,128.8L401.5,124.5L396.6,125.5L395.5,121.5L398.9,120.4L394.1,114.3L394.4,111.1L387.8,108.4L385.6,102.6L385.9,96.8L390.1,90.5L387.5,88.2L396.0,75.9L392.3,72.2L393.3,68.6L391.1,64.3L392.8,59.3L389.9,52.3L392.2,47.5L388.4,43.2L388.8,38.4L397.5,32.5L401.5,36.8L408.2,38.4L417.5,46.0L419.5,53.3L416.8,56.5L412.8,58.1L401.9,53.5L400.1,54.3L404.1,58.7L404.4,67.4L409.5,70.6L408.3,65.4L409.9,63.2L415.8,66.8L417.8,65.4L416.2,61.1L421.9,55.2L426.5,57.7L427.9,53.5L425.8,49.7L427.0,45.9L425.2,41.8L432.1,43.9L433.5,47.6L430.4,48.4L430.4,51.9L432.3,54.0L436.1,52.7L436.7,48.7L450.4,39.8L452.3,40.2L449.8,44.2L452.9,44.9L454.6,42.7L459.2,42.5L462.9,39.7L465.7,43.7L468.4,39.3L465.9,35.3L467.2,32.9L474.4,35.1L486.7,45.0L488.3,41.5L485.8,36.4L482.8,35.7L482.2,24.3L490.2,8.3L496.7,10.5L497.2,15.0L494.9,21.4L497.2,29.0L496.6,38.7L499.3,42.9L493.5,56.2L496.3,57.1L502.7,47.1L501.3,43.4L502.4,38.9L499.7,38.4L499.2,34.5L501.1,27.3L497.9,21.1L502.3,15.8L501.7,10.0L503.0,9.8L504.3,14.4L503.3,22.0L505.9,23.4L504.8,17.8L508.9,14.7L514.0,14.2L518.5,18.8L516.3,12.1L516.1,3.1L531.6,0.6L529.6,-4.1L532.4,-10.3L535.2,-10.5L540.0,-15.4L546.5,-16.7L547.3,-19.5L553.7,-20.4L555.7,-18.1L561.2,-23.6L565.7,-23.4L568.8,-32.6L574.5,-37.3L578.7,-33.6L575.4,-30.9L581.0,-29.2L581.6,-23.9L583.9,-26.5L591.0,-26.4L598.5,-17.4L597.9,-12.3L586.9,-1.6L593.6,1.9L595.8,0.2L597.0,5.8L598.1,3.6L602.0,2.2L609.9,3.6L610.5,7.6L620.8,8.9L620.9,2.3L630.0,3.8L634.0,8.3L635.1,13.6L633.6,16.9L636.7,23.1L640.6,26.1L642.9,18.1L646.9,21.6L651.1,19.5L655.8,21.9L657.6,19.7L661.6,20.8L659.8,13.5L663.1,9.9L685.2,15.2L687.3,19.9L693.7,25.7L703.6,24.3L708.5,25.5L710.6,28.6L710.3,33.8L713.3,35.8L716.6,34.4L730.2,34.8L734.4,40.9L737.5,38.8L735.5,34.3L736.6,31.2L749.5,32.7L760.0,39.1L760.0,64.1L756.8,66.7L753.7,66.3L758.5,75.3L758.1,78.9L753.5,77.8L744.5,82.3L736.3,91.2L732.8,87.8L726.4,91.7L725.3,89.9L722.9,92.0L719.6,91.3L715.9,99.0L716.0,100.9L718.8,101.9L718.5,108.5L716.2,108.6L715.1,112.3L716.2,114.1L711.9,116.3L711.0,121.0L707.4,122.0L706.6,126.1L703.1,129.8L699.8,111.9L701.0,105.8L703.1,100.9L707.0,99.9L720.0,85.0L721.9,77.6L719.0,78.1L717.5,82.4L711.3,88.0L709.3,81.7L702.9,83.5L696.8,91.8L698.8,94.8L689.6,96.5L689.7,93.1L685.9,92.3L682.9,94.7L675.4,93.9L667.3,95.3L650.0,114.7L653.8,115.2L657.4,118.7L659.0,116.7L661.7,116.9L665.2,121.5L665.3,124.9L662.1,139.5L657.6,147.2L646.1,159.3L643.0,157.7L639.3,161.2L639.9,151.9L645.0,151.3L649.7,139.4L639.8,141.9L635.9,135.8L631.7,134.6L627.5,122.7L621.7,120.0L615.4,120.8L613.3,122.8L614.7,126.0L611.2,133.1L607.7,135.5L599.1,132.7L590.0,137.0L584.6,136.4L580.8,132.6L572.9,133.3L569.4,131.7L568.9,128.8L561.1,125.7L558.5,129.8L559.5,132.0L557.2,134.7L544.8,130.6L532.9,136.6L531.6,134.3L528.4,134.8L523.1,129.5L519.6,130.5L516.2,128.3L514.9,130.3L506.3,117.0L507.2,115.7L498.7,119.8L498.9,117.6L495.8,116.1L493.2,117.2L492.4,112.8L488.0,111.8L478.5,116.2L469.3,117.7L468.2,119.1L470.0,121.9L465.7,126.0L469.7,128.7L469.1,130.6L464.9,131.6L461.8,129.6L457.9,129.6L455.3,131.3L447.0,127.0L443.2,127.1L438.1,131.3L437.8,134.1L435.3,131.9L432.6,139.7L436.5,142.1L439.1,146.9ZM548.6,-81.8L553.9,-85.4L558.7,-77.5L564.3,-63.5L563.7,-51.6L558.4,-50.0L551.5,-53.7L547.5,-58.7L545.6,-68.6L542.3,-71.5L548.6,-81.8ZM570.8,-56.8L577.0,-49.5L576.3,-44.5L562.5,-39.9L567.0,-56.2L569.0,-57.6L570.8,-56.8ZM659.1,-20.4L665.5,-19.9L674.4,-14.6L672.5,-7.5L663.4,-7.7L659.4,-5.5L654.5,-11.7L655.8,-18.5L659.1,-20.4ZM682.1,-12.5L688.2,-10.0L685.4,-6.3L681.5,-7.1L676.9,-10.8L677.5,-14.0L682.1,-12.5ZM661.6,5.5L663.9,2.1L667.0,1.3L670.8,6.8L661.6,5.5ZM428.7,-75.2L437.2,-78.1L437.7,-74.0L441.4,-80.2L445.0,-76.8L435.4,-66.7L432.7,-70.1L434.1,-74.7L428.7,-75.2ZM374.4,116.4L366.9,115.9L370.9,112.7L374.5,114.1L374.4,116.4ZM449.9,2.2L455.8,-5.7L455.1,-10.0L460.6,-15.1L468.7,-21.5L476.8,-23.5L481.0,-27.4L485.8,-28.8L487.5,-24.6L485.9,-21.4L469.7,-11.7L462.1,-2.8L454.6,13.8L455.1,20.4L459.8,26.6L458.3,27.3L450.3,26.3L449.7,23.0L445.2,20.9L444.9,16.7L447.4,15.0L447.3,10.5L452.1,3.3L449.9,2.2ZM669.1,119.0L673.3,137.5L669.7,136.3L668.2,141.6L670.5,147.8L668.7,145.7L667.1,148.4L666.1,120.6L668.4,116.2L669.1,119.0ZM-110.1,50.7L-110.4,54.5L-108.7,56.1L-109.3,51.6L-102.6,52.5L-97.8,58.2L-100.2,60.9L-104.3,61.5L-105.3,68.3L-112.7,64.5L-113.3,61.9L-118.6,61.7L-119.4,57.4L-122.3,58.9L-121.2,61.7L-122.6,64.1L-122.6,39.1L-110.1,50.7ZM-119.4,25.3L-122.6,25.8L-122.3,20.3L-116.6,22.5L-119.4,25.3ZM400.7,148.4L408.3,150.2L401.8,154.0L401.0,151.7L398.3,150.7L400.7,148.4Z&#x22;,&#x22;cx&#x22;:512.8,&#x22;cy&#x22;:56.6},&#x22;South Africa&#x22;:{&#x22;d&#x22;:&#x22;M358.8,348.8L360.0,347.4L364.0,350.1L367.5,348.5L367.5,338.3L369.9,344.0L371.7,343.7L375.9,339.7L381.6,340.3L385.2,335.1L390.9,331.2L395.2,331.6L397.0,337.3L396.8,341.3L394.8,341.0L393.9,343.7L395.4,345.2L399.2,343.7L397.7,349.3L387.9,360.8L381.9,364.2L374.1,364.0L367.9,366.7L363.8,364.8L363.4,357.5L358.8,348.8Z&#x22;,&#x22;cx&#x22;:379.2,&#x22;cy&#x22;:347.2},&#x22;Mexico&#x22;:{&#x22;d&#x22;:&#x22;M31.6,191.2L37.5,190.7L46.5,194.7L57.6,193.5L63.9,200.5L65.9,201.4L69.5,199.1L76.0,208.6L80.6,209.9L78.8,219.1L83.6,228.6L87.2,230.4L94.6,228.5L97.4,223.0L105.3,221.5L103.4,230.1L95.6,231.2L94.5,232.7L96.9,235.7L93.8,235.7L92.6,239.6L88.6,236.0L82.0,236.8L65.0,230.0L60.1,225.7L60.6,221.8L58.8,218.3L43.6,201.4L41.3,195.1L37.3,193.3L37.6,198.0L50.4,217.2L49.0,218.1L43.7,213.0L43.4,209.6L36.6,204.8L38.8,202.5L35.5,199.7L31.6,191.2Z&#x22;,&#x22;cx&#x22;:65.5,&#x22;cy&#x22;:214.3},&#x22;Brazil&#x22;:{&#x22;d&#x22;:&#x22;M187.9,363.7L186.8,358.6L177.4,353.4L187.2,344.2L187.2,342.0L184.8,341.0L185.6,336.3L182.9,336.2L181.9,331.9L176.7,331.2L177.7,321.0L175.9,316.1L171.2,316.0L170.4,309.7L158.4,304.2L158.5,299.7L151.3,302.8L145.8,302.8L145.9,299.0L141.7,300.4L139.2,298.9L137.3,294.1L140.0,288.6L147.4,286.2L148.5,278.4L147.1,274.3L149.0,273.2L147.5,271.4L153.1,270.6L154.3,272.9L158.0,273.7L163.4,270.2L161.1,269.5L159.8,265.7L164.0,266.4L169.8,262.9L171.7,263.3L171.7,268.9L174.0,272.4L181.4,271.2L181.5,269.5L188.9,270.4L192.9,265.3L196.2,271.4L195.2,275.8L199.5,276.2L199.6,278.7L201.5,277.1L208.6,279.4L209.4,282.2L220.7,282.7L227.5,287.5L231.4,288.3L233.6,293.7L232.6,297.8L223.9,307.9L222.4,320.2L218.3,330.8L215.8,333.5L209.3,334.5L201.9,338.7L199.8,341.3L198.9,349.1L187.9,363.7Z&#x22;,&#x22;cx&#x22;:180.8,&#x22;cy&#x22;:300.3},&#x22;France&#x22;:{&#x22;d&#x22;:&#x22;M333.9,135.7L338.6,137.4L337.0,142.5L333.5,145.8L336.9,156.3L334.7,158.2L326.3,158.4L326.0,160.4L323.2,160.8L315.0,158.5L315.8,148.3L311.4,142.7L307.7,141.3L307.5,138.6L314.7,138.8L314.0,134.5L316.3,136.1L322.0,133.2L322.7,130.0L324.9,129.2L329.2,134.0L333.9,135.7ZM340.2,159.9L341.7,158.6L341.3,164.0L340.2,159.9Z&#x22;,&#x22;cx&#x22;:326.5,&#x22;cy&#x22;:146.1},&#x22;South Korea&#x22;:{&#x22;d&#x22;:&#x22;M628.0,175.6L633.4,172.9L636.1,178.5L635.2,183.7L628.8,185.7L627.9,178.7L629.7,178.2L628.0,175.6Z&#x22;,&#x22;cx&#x22;:630.9,&#x22;cy&#x22;:178.6},&#x22;India&#x22;:{&#x22;d&#x22;:&#x22;M557.3,203.4L556.8,206.6L551.9,208.0L545.9,220.2L544.6,216.0L543.5,217.7L542.2,216.3L545.2,212.4L539.2,211.6L538.9,209.7L535.8,208.4L535.0,210.2L536.7,211.7L534.7,213.6L536.2,214.4L536.6,221.1L531.9,221.7L530.8,225.2L520.2,234.5L515.6,236.1L514.5,250.1L508.8,256.0L499.0,235.9L496.8,222.0L491.5,223.3L485.9,215.8L487.5,214.0L492.9,214.0L489.1,207.0L491.8,204.1L494.7,204.3L503.2,192.0L499.5,186.0L500.7,184.7L507.2,185.0L509.5,182.4L512.2,186.0L511.7,194.1L517.6,198.0L515.1,201.9L522.9,205.8L534.6,208.5L534.7,204.4L536.2,203.8L536.5,206.6L538.7,207.6L544.3,207.3L543.5,204.7L554.4,200.0L554.7,202.9L557.3,203.4Z&#x22;,&#x22;cx&#x22;:524.8,&#x22;cy&#x22;:210.4},&#x22;Germany&#x22;:{&#x22;d&#x22;:&#x22;M353.3,118.7L355.5,129.4L348.7,132.6L352.0,137.9L350.4,143.1L337.0,142.5L338.6,137.4L333.9,135.7L333.4,126.5L335.5,125.0L336.1,119.0L338.6,119.7L340.3,117.6L339.6,113.7L343.0,113.6L345.5,117.7L349.4,115.7L353.3,118.7Z&#x22;,&#x22;cx&#x22;:343.6,&#x22;cy&#x22;:125.8},&#x22;Turkey&#x22;:{&#x22;d&#x22;:&#x22;M428.5,177.3L408.8,178.4L407.3,181.5L407.4,178.9L403.8,178.5L402.1,180.3L393.8,178.9L391.5,180.5L386.5,178.9L383.2,174.1L384.4,171.7L382.9,170.2L385.6,167.1L389.4,167.0L390.4,164.5L395.1,165.0L400.9,161.9L404.9,161.8L412.7,165.4L423.2,163.3L428.5,169.4L426.8,170.3L428.5,177.3ZM382.7,162.5L387.3,161.9L389.8,164.3L383.3,168.0L382.7,162.5Z&#x22;,&#x22;cx&#x22;:399.7,&#x22;cy&#x22;:170.8},&#x22;Switzerland&#x22;:{&#x22;d&#x22;:&#x22;M342.2,142.9L342.0,144.4L344.3,145.2L343.0,147.2L336.5,149.1L333.5,147.4L335.2,142.8L342.2,142.9Z&#x22;,&#x22;cx&#x22;:339.9,&#x22;cy&#x22;:145.2},&#x22;Spain&#x22;:{&#x22;d&#x22;:&#x22;M300.4,177.6L300.3,169.7L303.0,164.0L298.4,161.0L296.6,162.4L295.7,158.6L299.2,156.1L314.0,157.2L319.5,160.1L326.0,160.4L323.8,164.5L320.7,165.2L318.0,170.7L319.0,172.5L313.4,178.9L308.0,178.9L305.5,181.1L300.4,177.6Z&#x22;,&#x22;cx&#x22;:309.0,&#x22;cy&#x22;:167.6},&#x22;Australia&#x22;:{&#x22;d&#x22;:&#x22;M680.8,385.4L682.3,385.6L681.3,393.3L676.8,394.5L673.6,385.1L677.5,386.5L680.8,385.4ZM628.0,359.1L623.3,361.3L621.9,364.0L612.6,364.3L608.1,367.5L600.7,364.9L602.3,357.4L596.6,342.0L597.7,343.2L596.8,340.7L598.8,342.5L596.7,337.3L598.6,330.3L598.7,332.3L604.8,327.5L615.0,324.9L620.3,316.4L622.4,318.1L621.5,316.9L626.8,310.9L630.2,309.8L636.5,312.8L638.9,306.6L643.7,305.6L641.9,303.5L643.2,303.1L650.4,305.9L653.3,304.9L654.5,306.2L650.9,312.8L662.5,319.8L665.1,316.4L668.1,301.9L671.6,311.7L673.1,310.7L675.1,312.8L677.6,323.0L683.6,326.7L685.7,331.9L688.2,332.0L694.1,341.9L695.2,347.5L694.0,355.4L687.3,369.4L686.4,374.7L677.4,379.7L673.9,377.8L674.3,376.2L670.8,379.0L663.5,376.5L660.9,370.8L657.3,369.2L657.5,365.5L654.2,368.1L656.6,361.1L652.1,367.0L647.9,360.3L640.7,357.1L628.0,359.1Z&#x22;,&#x22;cx&#x22;:648.6,&#x22;cy&#x22;:344.7},&#x22;China&#x22;:{&#x22;d&#x22;:&#x22;M587.1,230.2L585.1,229.4L585.0,227.2L590.3,225.4L587.1,230.2ZM515.5,160.8L517.0,158.0L514.8,152.1L520.9,149.9L522.6,143.6L527.5,144.8L529.0,139.5L533.8,136.3L534.5,138.9L540.0,142.3L541.7,145.2L541.7,150.8L552.4,154.4L554.9,159.6L565.9,159.8L576.0,163.3L586.5,160.3L592.9,156.1L591.7,153.7L593.0,151.5L596.9,152.5L606.6,145.9L612.1,145.9L608.2,140.9L602.5,142.1L601.8,140.6L604.8,134.1L607.7,135.5L611.2,133.1L614.7,126.0L613.3,122.8L618.4,120.1L627.5,122.7L631.7,134.6L635.9,135.8L639.8,141.9L649.7,139.4L645.0,151.3L639.9,151.9L639.0,160.7L637.4,158.7L632.6,162.0L633.0,163.7L629.7,162.6L623.4,168.7L615.5,172.0L618.2,167.1L616.9,165.4L606.9,172.5L612.2,177.4L614.9,175.2L618.7,176.5L619.1,178.1L615.6,178.9L610.8,184.2L613.5,185.8L617.6,193.6L616.0,196.6L618.0,198.9L617.0,203.5L609.6,213.5L602.8,218.2L590.3,221.9L589.5,224.7L588.1,224.8L588.1,221.9L581.1,220.8L580.4,218.2L576.9,216.7L567.9,219.5L568.3,222.5L562.0,220.0L562.7,217.8L560.6,214.8L558.0,215.3L558.3,212.1L560.6,209.8L560.6,205.4L558.8,203.1L554.7,202.9L554.4,200.0L550.5,200.5L545.5,204.4L539.4,203.3L536.4,206.0L536.2,203.8L529.1,203.5L511.7,194.1L512.2,186.0L509.5,182.4L505.5,181.2L499.3,170.3L502.0,167.3L506.3,167.1L507.2,165.0L515.5,160.8Z&#x22;,&#x22;cx&#x22;:579.4,&#x22;cy&#x22;:176.3},&#x22;Italy&#x22;:{&#x22;d&#x22;:&#x22;M344.3,145.2L348.5,144.4L352.6,146.5L352.9,149.8L348.9,150.5L349.6,155.0L355.8,162.1L363.8,167.3L363.6,169.1L360.1,167.0L359.0,169.1L360.5,172.0L358.2,174.8L356.5,168.3L346.1,160.8L343.7,155.5L340.5,154.0L336.9,156.3L335.9,154.4L335.5,148.4L340.7,148.2L344.3,145.2ZM354.9,174.3L356.8,174.1L355.7,179.0L349.2,176.0L349.5,174.4L354.9,174.3ZM340.1,165.6L341.3,164.6L342.8,166.9L342.4,171.1L340.3,171.9L338.7,165.4L340.1,165.6Z&#x22;,&#x22;cx&#x22;:348.7,&#x22;cy&#x22;:162.5},&#x22;United Kingdom&#x22;:{&#x22;d&#x22;:&#x22;M303.5,118.3L300.1,117.5L300.1,112.9L302.2,112.8L304.8,115.4L303.5,118.3ZM311.1,120.2L309.8,115.1L306.2,113.2L306.3,110.1L305.0,112.2L303.6,105.7L306.4,97.2L311.3,97.2L308.7,102.2L313.9,101.6L311.1,109.3L313.6,109.6L319.9,122.1L322.8,122.9L321.3,126.6L322.3,128.7L320.1,130.7L311.5,131.0L305.9,133.8L304.5,133.1L310.3,128.1L306.5,127.5L305.8,125.9L308.4,124.7L307.5,119.8L311.1,120.2Z&#x22;,&#x22;cx&#x22;:309.4,&#x22;cy&#x22;:117.6},&#x22;Japan&#x22;:{&#x22;d&#x22;:&#x22;M666.6,171.1L664.3,174.2L662.6,183.5L655.1,185.1L651.6,188.5L649.9,185.1L639.8,187.2L642.3,189.4L640.7,194.3L639.1,195.5L637.9,194.4L638.5,191.8L636.0,189.0L643.8,182.6L651.3,182.3L653.9,176.9L655.5,178.4L660.5,174.1L662.7,164.6L665.3,164.0L666.6,171.1ZM673.2,155.4L675.0,154.0L675.5,157.8L671.9,158.7L669.7,162.0L665.9,159.7L664.6,163.3L661.8,163.4L661.5,160.1L662.7,157.5L665.3,157.3L666.8,149.9L673.2,155.4ZM643.2,188.5L647.0,185.8L649.1,187.5L644.8,190.7L643.2,188.5Z&#x22;,&#x22;cx&#x22;:656.4,&#x22;cy&#x22;:174.8},&#x22;Saudi Arabia&#x22;:{&#x22;d&#x22;:&#x22;M404.4,200.3L407.1,200.7L410.7,198.5L411.9,197.0L409.4,194.2L414.8,192.3L421.4,195.1L428.3,200.8L435.1,201.3L441.7,207.7L446.2,217.7L454.1,218.4L455.2,220.3L453.5,225.6L439.1,229.2L433.9,233.5L425.1,231.8L423.6,235.0L414.7,222.2L413.1,215.8L403.6,203.9L404.4,200.3Z&#x22;,&#x22;cx&#x22;:425.1,&#x22;cy&#x22;:211.0}};
+
+  const byId = Object.fromEntries(RAW.map(r => [r.id, r]));
+  const fmt = n => { const s = String(Math.round(n * 100) / 100); return s.replace(&#x22;-&#x22;, &#x22;−&#x22;); };
+  const pct = n => fmt(n) + &#x22;%&#x22;;
+  const signed = n => (n >= 0 ? &#x22;+&#x22; : &#x22;−&#x22;) + fmt(Math.abs(n));
+  const realRate = r => r.ir ? r.ir[0] - r.in[0] : null;
+
+  const METRICS = {
+    in: { label: &#x22;通胀率&#x22;, kind: &#x22;seq&#x22;, get: r => r.in[0] },
+    ir: { label: &#x22;政策利率&#x22;, kind: &#x22;seq&#x22;, get: r => r.ir ? r.ir[0] : null },
+    un: { label: &#x22;失业率&#x22;, kind: &#x22;seq&#x22;, get: r => r.un[0] },
+    gd: { label: &#x22;GDP 环比&#x22;, kind: &#x22;div&#x22;, get: r => r.gd ? r.gd[0] : null },
+    real: { label: &#x22;实际利率&#x22;, kind: &#x22;div&#x22;, get: r => r.ir ? r.ir[0] - r.in[0] : null }
+  };
+
+  let metric = &#x22;in&#x22;;
+  let selected = &#x22;United States&#x22;;
+
+  function tipShow(tip, wrap, html, clientX, clientY) {
+    tip.innerHTML = html;
+    tip.hidden = false;
+    const rect = wrap.getBoundingClientRect();
+    const x = Math.max(4, Math.min(rect.width - tip.offsetWidth - 4, clientX - rect.left + 12));
+    const y = Math.max(4, clientY - rect.top + 14);
+    tip.style.left = x + &#x22;px&#x22;;
+    tip.style.top = y + &#x22;px&#x22;;
+  }
+  function tipHide(tip) { tip.hidden = true; }
+  function tipAtElement(tip, wrap, html, el) {
+    const r = el.getBoundingClientRect();
+    tipShow(tip, wrap, html, r.left + r.width / 2, r.top + r.height / 2);
+  }
+
+  function metricValueText(id) {
+    const r = byId[id];
+    const def = METRICS[metric];
+    const v = def.get(r);
+    if (v == null) return &#x22;无数据&#x22;;
+    return def.kind === &#x22;div&#x22; ? signed(v) + (metric === &#x22;real&#x22; ? &#x22; pct&#x22; : &#x22;%&#x22;) : pct(v);
+  }
+  function mapTipHtml(id) {
+    const r = byId[id];
+    return &#x60;<strong>${r.zh}</strong> · ${METRICS[metric].label} ${metricValueText(id)}<br>通胀 ${pct(r.in[0])} · 失业 ${pct(r.un[0])}${r.ir ? &#x22; · 利率 &#x22; + pct(r.ir[0]) : &#x22;&#x22;}${r.gd ? &#x22; · GDP &#x22; + pct(r.gd[0]) : &#x22;&#x22;}&#x60;;
+  }
+  function scatterTipHtml(id) {
+    const r = byId[id];
+    const rate = realRate(r);
+    return &#x60;<strong>${r.zh}</strong>（${r.id}）<br>通胀 ${pct(r.in[0])} · 失业 ${pct(r.un[0])}<br>政策利率 ${r.ir ? pct(r.ir[0]) : &#x22;—&#x22;} · 实际 ${rate == null ? &#x22;—&#x22; : signed(rate) + &#x22; pct&#x22;}<br>政府债务/GDP ${fmt(r.debt)}%&#x60;;
+  }
+
+  function metricColor(v, def, bounds) {
+    if (v == null) return &#x22;url(#nodata)&#x22;;
+    if (def.kind === &#x22;div&#x22;) {
+      const m = Math.max(Math.abs(bounds.min), Math.abs(bounds.max), 0.1);
+      const t = Math.pow(Math.abs(v) / m, 0.65);
+      const hue = v >= 0 ? &#x22;var(--aqua)&#x22; : &#x22;var(--orange)&#x22;;
+      return &#x60;color-mix(in srgb, ${hue} ${Math.round(14 + t * 86)}%, var(--bg_s))&#x60;;
+    }
+    const max = Math.max(bounds.max, 0.1);
+    const t = Math.sqrt(Math.max(0, v) / max);
+    return &#x60;color-mix(in srgb, var(--accent) ${Math.round(12 + t * 88)}%, var(--bg_s))&#x60;;
+  }
+
+  function buildMap() {
+    const NS = &#x22;http://www.w3.org/2000/svg&#x22;;
+    const wrap = document.getElementById(&#x22;mapWrap&#x22;);
+    const tip = document.getElementById(&#x22;mapTip&#x22;);
+    const svg = document.createElementNS(NS, &#x22;svg&#x22;);
+    svg.setAttribute(&#x22;viewBox&#x22;, &#x22;-30 -15 800 470&#x22;);
+    svg.setAttribute(&#x22;class&#x22;, &#x22;map&#x22;);
+    svg.setAttribute(&#x22;role&#x22;, &#x22;group&#x22;);
+    svg.setAttribute(&#x22;aria-label&#x22;, &#x22;全球宏观分布地图&#x22;);
+    svg.innerHTML = &#x60;<path class=&#x22;land&#x22; d=&#x22;M401.8,278.0L414.8,287.1L415.6,302.5L403.4,304.1L391.3,291.7L393.3,278.4L401.8,278.0ZM297.5,205.0L297.4,209.9L289.4,209.8L287.0,222.1L276.9,223.0L297.5,205.0ZM532.9,136.6L514.8,152.1L515.5,160.8L500.7,157.6L487.0,166.3L477.8,156.2L470.7,156.9L462.1,149.8L455.8,151.8L455.9,164.2L447.4,162.7L442.0,153.2L448.7,150.9L448.7,145.3L439.1,146.9L432.6,139.7L435.3,131.9L437.8,134.1L443.2,127.1L469.1,130.6L465.7,126.0L469.3,117.7L488.0,111.8L498.7,119.8L507.2,115.7L514.9,130.3L523.1,129.5L532.9,136.6ZM455.9,164.2L455.8,151.8L462.1,149.8L470.7,156.9L477.8,156.2L482.3,164.7L487.0,166.3L492.7,161.1L497.8,165.7L488.7,166.1L484.1,171.2L485.0,177.4L462.4,159.5L455.9,164.2ZM664.4,282.0L680.7,290.6L688.1,301.7L673.6,294.4L664.5,298.1L664.4,282.0ZM692.9,284.6L688.1,282.4L692.9,284.6ZM689.6,290.0L682.3,289.7L691.7,285.8L689.6,290.0ZM150.4,427.9L150.4,437.2L154.5,437.3L151.6,440.4L135.7,428.8L144.4,433.9L150.4,427.9ZM148.1,319.4L154.5,333.6L145.8,356.7L144.1,398.7L138.7,415.0L142.4,425.4L150.6,426.6L143.6,432.9L135.0,426.4L133.3,412.6L137.0,406.3L133.3,405.2L140.4,390.6L136.5,393.4L148.1,319.4ZM390.6,286.7L394.1,296.2L389.2,296.6L388.3,304.8L391.5,308.4L373.0,303.0L372.0,293.6L361.5,295.5L358.7,290.1L348.6,289.9L358.0,284.3L366.4,263.3L391.6,264.3L395.1,270.2L390.6,286.7ZM420.7,279.8L419.2,268.8L444.0,245.9L437.8,262.5L420.7,279.8ZM414.8,287.1L401.8,278.0L405.2,262.1L412.2,266.8L421.3,266.0L420.7,279.8L414.8,287.1ZM378.9,255.4L372.5,244.5L380.0,220.3L409.1,220.3L412.9,230.8L402.0,254.3L399.0,245.4L395.6,251.5L380.2,250.3L378.9,255.4ZM377.2,226.7L374.8,248.1L356.2,257.4L351.9,240.0L357.7,224.6L355.1,218.0L377.2,226.7ZM142.9,226.3L142.9,230.6L136.2,229.9L142.9,226.3ZM142.9,230.6L143.2,225.9L151.2,229.2L142.9,230.6ZM168.7,424.8L177.1,423.6L168.7,424.8ZM395.0,35.0L388.8,38.4L386.7,30.7L379.4,41.2L370.8,36.3L367.4,42.9L362.8,41.8L349.6,69.3L345.7,96.2L344.1,93.2L339.3,98.7L332.6,97.4L330.9,80.7L344.5,67.0L365.7,33.2L387.8,23.1L395.4,28.6L392.3,30.5L395.0,35.0ZM204.1,-109.6L212.3,-121.5L220.9,-120.5L224.0,-128.4L252.3,-127.7L267.6,-111.5L263.1,-104.2L240.5,-101.6L241.7,-98.4L250.4,-100.4L257.8,-94.3L262.6,-99.7L261.9,-83.9L280.1,-96.5L287.4,-93.2L288.8,-86.1L277.4,-71.6L269.6,-69.1L275.2,-68.4L270.4,-50.0L273.4,-29.3L265.6,-25.5L270.1,-20.0L271.2,-2.7L265.8,-2.0L267.8,4.7L260.9,6.0L264.0,15.3L257.9,14.1L265.4,27.0L261.0,28.4L256.1,21.2L254.1,30.2L263.9,30.9L221.1,61.3L212.4,90.2L208.9,90.5L198.0,83.6L187.2,57.5L194.0,32.4L187.7,36.9L184.6,34.6L185.4,25.9L192.7,27.7L181.8,19.5L184.6,12.1L175.1,-14.2L168.5,-20.0L150.8,-19.6L143.7,-29.6L155.0,-33.6L139.0,-41.3L139.4,-46.0L157.6,-58.3L158.6,-63.2L151.9,-68.2L166.1,-86.6L165.1,-94.1L178.5,-101.5L186.0,-101.6L188.7,-96.1L195.2,-106.0L209.6,-92.2L204.1,-109.6ZM389.8,349.9L386.7,354.6L389.8,349.9ZM177.4,353.4L186.8,358.6L186.8,365.5L175.5,364.1L177.4,353.4ZM148.2,302.6L158.5,299.7L158.4,304.2L175.9,316.1L176.9,325.6L167.2,324.7L165.0,331.6L152.4,333.3L148.2,302.6ZM147.4,286.2L137.3,294.1L150.4,306.7L146.2,321.4L132.4,311.9L119.1,287.3L121.8,284.0L125.9,286.8L134.6,275.8L147.4,286.2ZM154.8,272.6L147.5,271.4L147.4,286.2L147.0,282.3L125.4,272.2L129.6,266.2L128.8,254.7L143.7,245.1L139.0,253.1L142.3,258.4L153.6,260.7L154.8,272.6ZM129.1,254.3L127.8,257.9L124.7,253.5L120.4,257.9L115.4,252.3L129.1,254.3ZM116.3,252.1L115.3,255.4L108.0,248.8L116.3,252.1ZM113.6,248.7L103.8,243.7L114.9,238.4L113.6,248.7ZM114.9,238.4L104.6,243.5L99.6,239.9L103.2,236.2L114.9,238.4ZM92.6,239.6L95.6,231.2L100.2,231.3L99.6,239.9L92.6,239.6ZM169.8,262.9L159.8,265.7L163.4,270.2L156.1,273.9L153.6,260.7L142.3,258.4L140.0,249.9L143.8,246.6L144.0,253.1L147.2,245.6L151.5,249.6L167.0,249.2L172.2,255.0L169.8,262.9ZM180.1,271.0L172.5,271.3L168.2,261.0L172.2,255.0L178.6,261.0L176.4,265.7L180.1,271.0ZM185.0,270.0L177.5,267.5L178.6,261.0L186.4,261.5L185.0,270.0ZM133.9,276.0L125.9,286.8L121.5,286.5L122.4,273.7L133.9,276.0ZM117.0,217.2L136.9,224.8L128.1,225.9L118.2,218.6L110.4,220.6L117.0,217.2ZM395.2,331.6L387.4,329.6L380.6,319.8L392.9,314.1L399.2,317.2L395.2,331.6ZM390.9,331.2L381.6,340.3L369.9,344.0L370.0,321.2L380.6,319.8L390.9,331.2ZM367.5,338.3L367.5,348.5L358.8,348.8L347.5,318.7L380.2,319.4L370.0,321.2L367.5,338.3ZM277.7,242.0L275.5,239.1L283.0,234.4L290.5,244.9L277.8,245.0L284.8,242.2L277.7,242.0ZM290.5,244.9L290.1,237.4L305.1,237.2L302.9,212.4L329.2,227.8L327.6,237.0L308.9,242.3L305.5,250.1L290.5,244.9ZM276.9,223.0L287.0,222.1L289.4,209.8L297.4,209.9L297.4,205.8L306.6,212.4L302.9,212.4L305.1,237.2L288.9,239.4L278.3,235.5L276.9,223.0ZM325.3,260.3L320.6,249.8L325.7,245.4L325.3,260.3ZM355.1,218.0L357.7,224.6L353.5,244.8L332.1,241.3L327.6,246.8L321.2,243.9L319.6,238.6L327.6,237.0L329.2,227.8L348.1,216.4L355.1,218.0ZM325.3,260.3L329.4,241.6L350.8,242.0L354.4,245.8L339.5,263.9L333.2,265.2L325.3,260.3ZM354.2,243.8L357.8,271.4L342.4,270.0L340.2,262.2L347.5,258.5L354.2,243.8ZM320.9,248.5L321.3,261.1L320.9,248.5ZM318.8,248.5L321.3,261.1L311.7,263.4L311.5,248.6L318.8,248.5ZM299.0,250.5L311.8,251.9L311.7,263.4L299.8,264.9L299.0,250.5ZM285.1,244.5L296.3,245.2L298.4,256.7L291.5,250.9L286.2,253.7L281.6,248.4L285.1,244.5ZM277.8,245.0L285.0,246.5L277.8,245.0ZM298.0,256.7L299.8,264.9L290.7,259.0L293.6,254.9L298.0,256.7ZM286.2,253.7L291.5,250.9L293.6,254.9L290.7,259.0L286.2,253.7ZM305.5,250.1L308.2,242.9L316.1,238.5L324.0,244.4L320.9,248.5L311.5,248.6L311.8,251.9L305.5,250.1ZM385.8,262.8L366.4,263.3L358.0,270.1L354.2,262.2L356.2,257.4L374.8,248.1L385.8,262.8ZM363.9,267.0L358.0,284.3L347.9,288.0L346.8,282.4L354.1,278.9L350.8,270.1L357.8,271.4L363.9,267.0ZM346.4,270.1L353.7,272.7L354.1,278.9L345.9,285.4L340.3,278.4L346.4,270.1ZM394.1,296.2L400.2,299.5L400.1,310.2L385.0,320.3L375.6,319.3L372.5,307.5L377.6,307.6L377.3,302.6L391.5,308.4L388.5,298.2L394.1,296.2ZM399.0,298.4L406.2,311.8L404.6,317.4L398.8,309.6L399.0,298.4ZM403.4,304.1L417.6,301.1L418.7,312.1L404.0,325.1L405.6,336.6L397.3,343.7L395.2,331.6L399.2,317.2L392.7,312.3L400.1,310.2L404.6,317.4L403.4,304.1ZM348.9,290.6L358.7,290.1L361.5,295.5L372.0,293.6L373.0,303.0L377.6,303.4L377.6,307.6L372.5,307.5L375.6,319.3L347.5,318.7L352.4,303.5L348.9,290.6ZM406.3,190.7L404.3,199.9L406.3,190.7ZM440.2,306.4L442.2,314.6L434.2,338.8L430.0,340.6L425.0,333.0L426.5,319.0L440.2,306.4ZM342.0,197.6L337.2,186.6L342.0,176.8L345.7,177.6L343.6,185.9L346.9,189.4L342.0,197.6ZM297.4,205.8L297.4,201.7L315.5,192.0L315.7,181.8L339.4,178.0L341.6,209.3L348.1,216.4L326.5,228.0L297.4,205.8ZM405.9,191.6L413.8,188.7L414.8,192.3L407.1,200.7L405.9,191.6ZM445.2,214.3L456.6,210.4L453.6,219.0L445.2,214.3ZM414.8,192.3L419.9,179.8L428.5,177.3L437.8,198.7L428.3,200.8L414.8,192.3ZM454.1,218.4L457.0,212.5L465.3,219.5L460.2,228.3L448.9,234.2L446.2,228.2L453.5,225.6L454.1,218.4ZM570.2,245.5L571.2,240.4L582.0,240.5L579.2,248.6L572.4,249.4L570.2,245.5ZM576.7,240.3L571.2,240.4L570.2,245.5L564.1,242.5L562.0,252.9L566.7,261.7L559.3,255.1L562.9,246.3L559.6,226.3L565.2,225.3L566.5,232.0L573.6,230.1L576.7,240.3ZM582.0,240.5L576.7,240.3L573.6,230.1L566.5,232.0L564.2,224.5L567.9,219.5L574.7,223.6L582.0,240.5ZM564.2,224.5L557.4,229.6L562.9,246.3L560.3,251.2L556.9,233.5L549.6,235.8L545.0,221.7L557.3,203.4L560.6,205.4L558.0,215.3L566.7,220.7L564.2,224.5ZM574.5,249.8L582.2,245.1L582.4,237.9L569.2,219.1L576.9,216.7L583.6,221.5L577.8,228.0L586.8,242.4L576.5,254.5L574.5,249.8ZM639.0,160.7L631.4,169.2L633.0,173.6L625.8,175.8L623.4,168.7L639.0,160.7ZM533.8,136.3L544.8,130.6L557.2,134.7L561.1,125.7L584.6,136.4L604.8,134.1L602.5,142.1L612.3,144.6L576.0,163.3L554.9,159.6L552.4,154.4L541.7,150.8L533.8,136.3ZM545.9,220.2L545.2,223.8L542.8,218.3L537.0,220.2L535.8,208.4L545.2,212.4L542.2,216.3L545.9,220.2ZM543.5,204.7L536.5,206.6L543.5,204.7ZM534.7,204.4L532.6,208.5L515.1,201.9L518.6,197.3L534.7,204.4ZM509.5,182.4L499.5,186.0L503.2,192.0L489.1,207.0L492.9,214.0L469.5,212.1L473.9,207.5L467.9,199.0L481.4,198.8L494.8,179.4L503.0,177.5L509.5,182.4ZM481.8,176.8L492.3,173.3L494.8,178.7L503.0,177.5L493.4,180.7L488.7,193.0L481.4,198.8L467.9,199.0L468.8,182.0L481.8,176.8ZM485.0,177.4L484.7,169.8L492.0,165.4L489.0,170.0L502.2,173.6L494.8,178.7L492.3,173.3L485.0,177.4ZM492.7,161.1L500.7,157.6L515.5,160.8L494.7,170.8L489.0,170.0L497.8,165.7L492.7,161.1ZM447.4,162.7L458.7,164.2L462.4,159.5L481.8,176.8L471.3,183.1L459.3,174.7L450.9,177.3L447.9,168.4L452.9,165.4L447.4,162.7ZM437.8,198.7L430.1,187.0L428.5,169.4L431.8,172.5L436.5,169.8L443.4,178.3L457.5,174.4L468.6,179.4L467.9,199.0L473.9,207.5L469.5,212.1L459.4,210.3L437.8,198.7ZM406.3,190.7L408.8,178.4L422.5,177.2L419.2,185.7L406.3,190.7ZM432.7,172.4L425.6,164.9L430.4,165.9L432.7,172.4ZM345.7,96.2L349.6,69.3L359.8,45.5L369.3,38.1L376.4,46.0L377.3,58.1L362.5,76.6L360.7,83.9L364.8,90.2L353.3,111.7L345.7,96.2ZM387.8,108.4L394.4,111.1L398.9,120.4L396.6,125.5L376.4,127.5L376.3,118.1L387.8,108.4ZM396.6,125.5L401.5,124.5L405.4,131.5L416.9,135.2L416.1,141.5L404.5,149.3L396.4,145.8L389.0,150.8L392.3,146.8L389.0,140.7L372.9,139.6L376.4,127.5L396.6,125.5ZM376.3,118.1L374.5,137.3L355.5,129.4L355.0,117.5L361.9,114.1L376.3,118.1ZM360.3,140.7L354.6,146.8L342.0,144.4L350.4,143.1L352.0,137.9L360.3,140.7ZM372.9,139.6L370.2,147.2L364.0,149.2L358.4,145.3L360.3,140.7L372.9,139.6ZM384.0,140.3L392.3,146.8L387.9,150.1L384.0,140.3ZM387.9,150.1L391.3,150.8L388.7,156.3L375.0,155.9L368.3,147.9L375.4,140.8L384.0,140.3L387.9,150.1ZM383.7,110.9L376.3,118.1L370.3,109.0L383.7,110.9ZM385.6,102.6L387.8,108.4L383.7,110.9L370.3,109.0L373.9,101.3L375.9,104.7L380.4,100.3L385.6,102.6ZM387.3,93.2L385.6,102.6L378.3,101.1L375.9,94.6L387.3,93.2ZM374.3,154.5L388.7,156.3L387.3,161.9L375.0,164.1L374.3,154.5ZM375.0,164.1L383.9,163.4L374.2,167.6L377.6,175.8L373.8,179.7L368.1,169.7L375.0,164.1ZM370.2,165.8L367.7,169.4L367.1,159.7L370.2,165.8ZM359.3,146.5L366.2,151.0L357.3,152.5L363.9,160.4L352.2,151.4L359.3,146.5ZM333.8,130.6L332.6,135.5L324.9,129.2L333.8,130.6ZM335.6,119.9L333.8,130.6L326.8,128.5L335.6,119.9ZM296.6,162.4L303.0,164.0L299.5,178.4L295.4,172.5L296.6,162.4ZM303.5,118.3L302.1,124.8L294.2,126.6L300.1,112.9L303.5,118.3ZM725.1,328.5L728.4,331.4L720.8,326.0L725.1,328.5ZM752.4,383.0L746.9,386.9L747.0,374.6L741.9,365.9L750.1,375.1L756.4,375.5L752.4,383.0ZM734.7,394.5L742.3,384.4L745.2,385.8L737.0,402.6L727.3,403.7L734.7,394.5ZM519.2,257.1L515.7,261.0L515.2,251.4L519.2,257.1ZM617.3,213.9L614.7,220.4L613.2,216.2L617.3,213.9ZM343.0,113.6L339.6,113.7L338.5,106.8L344.6,101.4L343.0,113.6ZM349.0,108.7L348.3,114.4L345.4,110.1L349.0,108.7ZM283.1,55.3L285.3,63.3L273.0,72.5L262.9,69.9L265.3,67.5L260.0,64.7L264.3,63.5L259.1,60.4L260.7,56.5L268.3,59.7L283.1,55.3ZM432.5,162.4L442.3,167.6L438.6,173.8L430.5,168.8L432.5,162.4ZM416.7,157.2L433.0,164.7L420.6,163.5L416.7,157.2ZM628.5,254.9L626.1,261.9L621.8,256.4L617.6,258.0L626.2,251.6L628.5,254.9ZM609.2,252.7L606.0,255.0L611.7,247.6L609.2,252.7ZM618.6,230.2L617.1,240.1L622.9,244.6L612.7,237.4L614.7,229.5L618.6,230.2ZM564.1,259.8L571.1,262.1L574.2,272.5L567.3,268.9L564.1,259.8ZM607.7,265.5L602.8,265.1L599.7,272.1L588.0,272.4L601.5,265.0L604.9,258.6L610.9,262.4L607.7,265.5ZM352.6,146.5L359.3,146.5L356.3,150.3L352.6,146.5ZM388.8,38.4L392.3,72.2L396.0,75.9L387.5,88.2L374.8,91.4L370.3,77.3L381.0,63.4L376.4,46.0L369.3,38.1L379.4,41.2L386.7,30.7L388.8,38.4ZM374.0,137.1L360.3,140.7L364.2,135.6L374.0,137.1ZM355.5,129.4L364.9,135.6L352.0,137.9L348.7,132.6L355.5,129.4ZM408.0,239.9L412.9,230.8L424.3,244.2L408.0,239.9ZM176.1,326.2L176.7,331.2L185.6,336.3L182.2,345.5L175.0,344.8L177.1,339.4L165.0,331.6L167.2,324.7L176.1,326.2ZM446.2,228.2L446.6,236.9L425.3,244.4L425.1,231.8L433.9,233.5L446.2,228.2ZM313.4,183.4L315.5,192.0L297.4,201.7L282.5,221.6L277.0,221.8L304.2,181.6L313.4,183.4ZM409.1,220.3L380.0,220.3L380.4,194.0L402.7,195.0L401.9,205.1L397.9,199.2L409.1,220.3ZM380.0,220.3L377.2,226.7L344.0,214.0L342.0,197.6L346.9,189.4L365.5,197.7L369.8,190.7L379.8,193.0L380.0,220.3ZM435.9,255.9L428.9,263.4L415.7,267.2L399.5,256.5L411.6,238.5L420.7,242.3L425.8,253.0L435.9,255.9ZM438.7,247.5L435.9,255.9L423.0,249.6L438.7,247.5ZM401.8,278.0L391.2,278.9L395.3,266.4L403.2,266.9L401.8,278.0ZM364.2,159.8L357.8,151.0L366.2,152.3L364.2,159.8ZM373.6,160.9L375.0,164.1L369.2,165.0L373.6,160.9ZM364.9,148.7L374.4,153.3L373.6,160.9L365.8,156.9L364.9,148.7ZM367.9,160.0L363.9,160.4L365.8,156.9L367.9,160.0ZM394.3,267.0L377.3,254.4L381.9,250.0L395.6,251.5L400.1,245.5L399.5,256.5L405.2,262.1L394.3,267.0Z&#x22;/><defs><pattern id=&#x22;nodata&#x22; width=&#x22;5&#x22; height=&#x22;5&#x22; patternUnits=&#x22;userSpaceOnUse&#x22; patternTransform=&#x22;rotate(45)&#x22;><rect width=&#x22;5&#x22; height=&#x22;5&#x22; fill=&#x22;var(--bg_s)&#x22;/><line x1=&#x22;0&#x22; y1=&#x22;0&#x22; x2=&#x22;0&#x22; y2=&#x22;5&#x22; stroke=&#x22;var(--bg3)&#x22; stroke-width=&#x22;1.4&#x22;/></pattern></defs>&#x60;;
+    for (const [id, geo] of Object.entries(GEO)) {
+      const path = document.createElementNS(NS, &#x22;path&#x22;);
+      path.setAttribute(&#x22;d&#x22;, geo.d);
+      path.setAttribute(&#x22;class&#x22;, &#x22;country&#x22;);
+      path.dataset.id = id;
+      path.setAttribute(&#x22;tabindex&#x22;, &#x22;0&#x22;);
+      path.setAttribute(&#x22;role&#x22;, &#x22;button&#x22;);
+      path.addEventListener(&#x22;click&#x22;, () => select(id));
+      path.addEventListener(&#x22;keydown&#x22;, event => {
+        if (event.key === &#x22;Enter&#x22; || event.key === &#x22; &#x22;) { event.preventDefault(); select(id); }
+      });
+      path.addEventListener(&#x22;pointerenter&#x22;, event => tipShow(tip, wrap, mapTipHtml(id), event.clientX, event.clientY));
+      path.addEventListener(&#x22;pointermove&#x22;, event => tipShow(tip, wrap, mapTipHtml(id), event.clientX, event.clientY));
+      path.addEventListener(&#x22;pointerleave&#x22;, () => tipHide(tip));
+      path.addEventListener(&#x22;focus&#x22;, () => tipAtElement(tip, wrap, mapTipHtml(id), path));
+      path.addEventListener(&#x22;blur&#x22;, () => tipHide(tip));
+      svg.append(path);
+    }
+    const sg = document.createElementNS(NS, &#x22;circle&#x22;);
+    sg.setAttribute(&#x22;cx&#x22;, &#x22;573.2&#x22;);
+    sg.setAttribute(&#x22;cy&#x22;, &#x22;272.3&#x22;);
+    sg.setAttribute(&#x22;r&#x22;, &#x22;3.4&#x22;);
+    sg.setAttribute(&#x22;class&#x22;, &#x22;country&#x22;);
+    sg.dataset.id = &#x22;Singapore&#x22;;
+    sg.setAttribute(&#x22;tabindex&#x22;, &#x22;0&#x22;);
+    sg.setAttribute(&#x22;role&#x22;, &#x22;button&#x22;);
+    sg.addEventListener(&#x22;click&#x22;, () => select(&#x22;Singapore&#x22;));
+    sg.addEventListener(&#x22;keydown&#x22;, event => {
+      if (event.key === &#x22;Enter&#x22; || event.key === &#x22; &#x22;) { event.preventDefault(); select(&#x22;Singapore&#x22;); }
+    });
+    sg.addEventListener(&#x22;pointerenter&#x22;, event => tipShow(tip, wrap, mapTipHtml(&#x22;Singapore&#x22;), event.clientX, event.clientY));
+    sg.addEventListener(&#x22;pointermove&#x22;, event => tipShow(tip, wrap, mapTipHtml(&#x22;Singapore&#x22;), event.clientX, event.clientY));
+    sg.addEventListener(&#x22;pointerleave&#x22;, () => tipHide(tip));
+    sg.addEventListener(&#x22;focus&#x22;, () => tipAtElement(tip, wrap, mapTipHtml(&#x22;Singapore&#x22;), sg));
+    sg.addEventListener(&#x22;blur&#x22;, () => tipHide(tip));
+    svg.append(sg);
+    wrap.prepend(svg);
+  }
+
+  function renderMap() {
+    const def = METRICS[metric];
+    const vals = RAW.map(def.get).filter(v => v != null);
+    const bounds = { min: Math.min(...vals), max: Math.max(...vals) };
+    for (const el of document.querySelectorAll(&#x22;#mapWrap .country&#x22;)) {
+      const id = el.dataset.id;
+      const v = def.get(byId[id]);
+      el.style.fill = metricColor(v, def, bounds);
+      el.setAttribute(&#x22;aria-label&#x22;, &#x60;${byId[id].zh}：${def.label} ${v == null ? &#x22;无数据&#x22; : fmt(v)}&#x60;);
+      el.setAttribute(&#x22;aria-pressed&#x22;, String(id === selected));
+    }
+    const legend = document.getElementById(&#x22;mapLegend&#x22;);
+    if (def.kind === &#x22;div&#x22;) {
+      const m = Math.max(Math.abs(bounds.min), Math.abs(bounds.max));
+      legend.innerHTML = &#x60;<span>${signed(-m)}</span><span class=&#x22;lab-bar&#x22; style=&#x22;background:linear-gradient(to right, var(--orange), var(--bg_s) 50%, var(--aqua))&#x22;></span><span>${signed(m)}</span>&#x60;;
+    } else {
+      legend.innerHTML = &#x60;<span>${fmt(bounds.min)}%</span><span class=&#x22;lab-bar&#x22; style=&#x22;background:linear-gradient(to right, color-mix(in srgb, var(--accent) 12%, var(--bg_s)), var(--accent))&#x22;></span><span>${fmt(bounds.max)}%</span>&#x60;;
+    }
+    const missing = RAW.filter(r => def.get(r) == null).map(r => r.zh);
+    document.getElementById(&#x22;mapNote&#x22;).textContent =
+      &#x60;颜色：${def.label}（${def.kind === &#x22;div&#x22; ? &#x22;负值橙 / 正值青&#x22; : &#x22;sqrt 色阶&#x22;}）· 新加坡以圆点标注 · 欧元区非主权边界不绘制&#x60; +
+      (missing.length ? &#x60; · 斜纹：${missing.join(&#x22;、&#x22;)} 无数据&#x60; : &#x22;&#x22;);
+  }
+
+  function buildScatter() {
+    const wrap = document.getElementById(&#x22;scatterWrap&#x22;);
+    const tip = document.getElementById(&#x22;scatterTip&#x22;);
+    const W = 760, H = 390, L = 48, R = 18, T = 16, B = 40;
+    const x0 = Math.log10(0.5), x1 = Math.log10(45);
+    const y0 = Math.log10(1.7), y1 = Math.log10(45);
+    const px = v => L + (Math.log10(v) - x0) / (x1 - x0) * (W - L - R);
+    const py = v => H - B - (Math.log10(v) - y0) / (y1 - y0) * (H - T - B);
+    const median = arr => {
+      const s = [...arr].sort((a, b) => a - b);
+      const mid = Math.floor(s.length / 2);
+      return s.length % 2 ? s[mid] : (s[mid - 1] + s[mid]) / 2;
+    };
+    const medIn = median(RAW.map(r => r.in[0]));
+    const medUn = median(RAW.map(r => r.un[0]));
+    const xticks = [1, 2, 5, 10, 20, 30];
+    const yticks = [2, 3, 5, 10, 20, 30];
+    let grid = &#x22;&#x22;;
+    for (const v of xticks) grid += &#x60;<line class=&#x22;sc-grid&#x22; x1=&#x22;${px(v)}&#x22; y1=&#x22;${T}&#x22; x2=&#x22;${px(v)}&#x22; y2=&#x22;${H - B}&#x22;/><text class=&#x22;sc-tick&#x22; x=&#x22;${px(v)}&#x22; y=&#x22;${H - B + 17}&#x22; text-anchor=&#x22;middle&#x22;>${v}%</text>&#x60;;
+    for (const v of yticks) grid += &#x60;<line class=&#x22;sc-grid&#x22; x1=&#x22;${L}&#x22; y1=&#x22;${py(v)}&#x22; x2=&#x22;${W - R}&#x22; y2=&#x22;${py(v)}&#x22;/><text class=&#x22;sc-tick&#x22; x=&#x22;${L - 8}&#x22; y=&#x22;${py(v) + 3}&#x22; text-anchor=&#x22;end&#x22;>${v}%</text>&#x60;;
+    grid += &#x60;<line class=&#x22;sc-median&#x22; x1=&#x22;${px(medIn)}&#x22; y1=&#x22;${T}&#x22; x2=&#x22;${px(medIn)}&#x22; y2=&#x22;${H - B}&#x22;/>&#x60;;
+    grid += &#x60;<line class=&#x22;sc-median&#x22; x1=&#x22;${L}&#x22; y1=&#x22;${py(medUn)}&#x22; x2=&#x22;${W - R}&#x22; y2=&#x22;${py(medUn)}&#x22;/>&#x60;;
+    grid += &#x60;<text class=&#x22;sc-q&#x22; x=&#x22;${L + 8}&#x22; y=&#x22;${T + 14}&#x22;>低通胀 · 高失业</text>&#x60;;
+    grid += &#x60;<text class=&#x22;sc-q&#x22; x=&#x22;${W - R - 8}&#x22; y=&#x22;${T + 14}&#x22; text-anchor=&#x22;end&#x22;>高通胀 · 高失业</text>&#x60;;
+    grid += &#x60;<text class=&#x22;sc-q&#x22; x=&#x22;${L + 8}&#x22; y=&#x22;${H - B - 8}&#x22;>低通胀 · 低失业</text>&#x60;;
+    grid += &#x60;<text class=&#x22;sc-q&#x22; x=&#x22;${W - R - 8}&#x22; y=&#x22;${H - B - 8}&#x22; text-anchor=&#x22;end&#x22;>高通胀 · 低失业</text>&#x60;;
+    grid += &#x60;<text class=&#x22;sc-tick&#x22; x=&#x22;${W - R}&#x22; y=&#x22;${H - 6}&#x22; text-anchor=&#x22;end&#x22;>通胀率（对数刻度，虚线为中位数 ${fmt(medIn)}%）</text>&#x60;;
+    grid += &#x60;<text class=&#x22;sc-tick&#x22; transform=&#x22;translate(13 ${(T + H - B) / 2}) rotate(-90)&#x22; text-anchor=&#x22;middle&#x22;>失业率（对数，中位数 ${fmt(medUn)}%）</text>&#x60;;
+
+    let bubbles = &#x22;&#x22;;
+    for (const r of RAW) {
+      const cx = px(r.in[0]);
+      const cy = py(r.un[0]);
+      const rad = 4 + 7 * Math.sqrt(r.debt / 249);
+      const rate = realRate(r);
+      const fill = rate == null ? &#x22;var(--gray)&#x22; : rate >= 0 ? &#x22;var(--aqua)&#x22; : &#x22;var(--orange)&#x22;;
+      const anchor = cx > W - 130 ? &#x22;end&#x22; : &#x22;start&#x22;;
+      const lx = cx + (anchor === &#x22;end&#x22; ? -(rad + 4) : rad + 4);
+      bubbles += &#x60;<g class=&#x22;bubble&#x22; data-id=&#x22;${r.id}&#x22; tabindex=&#x22;0&#x22; role=&#x22;button&#x22; aria-pressed=&#x22;false&#x22; aria-label=&#x22;${r.zh}：通胀 ${pct(r.in[0])}，失业 ${pct(r.un[0])}，实际利率 ${rate == null ? &#x22;无数据&#x22; : signed(rate) + &#x22; pct&#x22;}&#x22;>
+        <circle cx=&#x22;${cx.toFixed(1)}&#x22; cy=&#x22;${cy.toFixed(1)}&#x22; r=&#x22;${rad.toFixed(1)}&#x22; style=&#x22;fill:${fill}&#x22;/>
+        <text class=&#x22;sc-label&#x22; x=&#x22;${lx.toFixed(1)}&#x22; y=&#x22;${(cy + 3.5).toFixed(1)}&#x22; text-anchor=&#x22;${anchor}&#x22;>${r.zh}</text>
+      </g>&#x60;;
+    }
+    wrap.insertAdjacentHTML(&#x22;afterbegin&#x22;, &#x60;<svg class=&#x22;scatter&#x22; viewBox=&#x22;0 0 ${W} ${H}&#x22; role=&#x22;group&#x22; aria-label=&#x22;通胀与失业象限气泡图&#x22;>${grid}<g>${bubbles}</g></svg>&#x60;);
+    for (const g of wrap.querySelectorAll(&#x22;.bubble&#x22;)) {
+      const id = g.dataset.id;
+      g.addEventListener(&#x22;click&#x22;, () => select(id));
+      g.addEventListener(&#x22;keydown&#x22;, event => {
+        if (event.key === &#x22;Enter&#x22; || event.key === &#x22; &#x22;) { event.preventDefault(); select(id); }
+      });
+      g.addEventListener(&#x22;pointerenter&#x22;, event => tipShow(tip, wrap, scatterTipHtml(id), event.clientX, event.clientY));
+      g.addEventListener(&#x22;pointermove&#x22;, event => tipShow(tip, wrap, scatterTipHtml(id), event.clientX, event.clientY));
+      g.addEventListener(&#x22;pointerleave&#x22;, () => tipHide(tip));
+      g.addEventListener(&#x22;focus&#x22;, () => tipAtElement(tip, wrap, scatterTipHtml(id), g));
+      g.addEventListener(&#x22;blur&#x22;, () => tipHide(tip));
+    }
+  }
+
+  const COLUMNS = [
+    { key: &#x22;zh&#x22;, label: &#x22;经济体&#x22;, val: r => r.zh, kind: &#x22;text&#x22; },
+    { key: &#x22;in&#x22;, label: &#x22;通胀率&#x22;, val: r => r.in[0] },
+    { key: &#x22;ir&#x22;, label: &#x22;政策利率&#x22;, val: r => r.ir ? r.ir[0] : null },
+    { key: &#x22;un&#x22;, label: &#x22;失业率&#x22;, val: r => r.un[0] },
+    { key: &#x22;gd&#x22;, label: &#x22;GDP 环比&#x22;, val: r => r.gd ? r.gd[0] : null, signed: true, suffix: &#x22;%&#x22; },
+    { key: &#x22;real&#x22;, label: &#x22;实际利率&#x22;, val: r => realRate(r), signed: true },
+    { key: &#x22;debt&#x22;, label: &#x22;债务/GDP&#x22;, val: r => r.debt, suffix: &#x22;%&#x22; }
+  ];
+  const sort = { key: &#x22;real&#x22;, dir: -1 };
+  let query = &#x22;&#x22;;
+  let negOnly = false;
+
+  function buildTable() {
+    const thead = document.getElementById(&#x22;thead&#x22;);
+    thead.innerHTML = &#x60;<tr>${COLUMNS.map(c => &#x60;<th data-key=&#x22;${c.key}&#x22;><button type=&#x22;button&#x22; class=&#x22;th-btn&#x22; data-key=&#x22;${c.key}&#x22;>${c.label}<span class=&#x22;arrow&#x22;></span></button></th>&#x60;).join(&#x22;&#x22;)}</tr>&#x60;;
+    thead.addEventListener(&#x22;click&#x22;, event => {
+      const btn = event.target.closest(&#x22;.th-btn&#x22;);
+      if (!btn) return;
+      const key = btn.dataset.key;
+      if (sort.key === key) sort.dir = -sort.dir;
+      else { sort.key = key; sort.dir = key === &#x22;zh&#x22; ? 1 : -1; }
+      updateSortHead();
+      renderTableBody();
+    });
+    document.getElementById(&#x22;filter&#x22;).addEventListener(&#x22;input&#x22;, event => {
+      query = event.target.value;
+      renderTableBody();
+    });
+    document.getElementById(&#x22;negOnly&#x22;).addEventListener(&#x22;change&#x22;, event => {
+      negOnly = event.target.checked;
+      renderTableBody();
+    });
+    const tbody = document.getElementById(&#x22;tbody&#x22;);
+    tbody.addEventListener(&#x22;click&#x22;, event => {
+      const tr = event.target.closest(&#x22;tr[data-id]&#x22;);
+      if (tr) select(tr.dataset.id);
+    });
+    tbody.addEventListener(&#x22;keydown&#x22;, event => {
+      if (event.key !== &#x22;Enter&#x22; &#x26;&#x26; event.key !== &#x22; &#x22;) return;
+      const tr = event.target.closest(&#x22;tr[data-id]&#x22;);
+      if (!tr) return;
+      event.preventDefault();
+      select(tr.dataset.id);
+    });
+    updateSortHead();
+    renderTableBody();
+  }
+
+  function updateSortHead() {
+    for (const th of document.querySelectorAll(&#x22;#thead th&#x22;)) {
+      const key = th.dataset.key;
+      th.querySelector(&#x22;.arrow&#x22;).textContent = key === sort.key ? (sort.dir > 0 ? &#x22;▲&#x22; : &#x22;▼&#x22;) : &#x22;&#x22;;
+      th.setAttribute(&#x22;aria-sort&#x22;, key === sort.key ? (sort.dir > 0 ? &#x22;ascending&#x22; : &#x22;descending&#x22;) : &#x22;none&#x22;);
+    }
+  }
+
+  function renderTableBody() {
+    const col = COLUMNS.find(c => c.key === sort.key);
+    const q = query.trim().toLowerCase();
+    const rows = RAW.filter(r => {
+      if (negOnly) {
+        const rate = realRate(r);
+        if (rate == null || rate >= 0) return false;
+      }
+      if (q &#x26;&#x26; !(r.zh.toLowerCase().includes(q) || r.id.toLowerCase().includes(q))) return false;
+      return true;
+    }).sort((a, b) => {
+      const av = col.val(a);
+      const bv = col.val(b);
+      if (av == null &#x26;&#x26; bv == null) return 0;
+      if (av == null) return 1;
+      if (bv == null) return -1;
+      if (col.kind === &#x22;text&#x22;) return a.zh.localeCompare(b.zh, &#x22;zh-CN&#x22;) * sort.dir;
+      return (av - bv) * sort.dir;
+    });
+    const cell = (c, r) => {
+      if (c.key === &#x22;zh&#x22;) return &#x60;<td>${r.zh}<span class=&#x22;en&#x22;>${r.id}</span></td>&#x60;;
+      const v = c.val(r);
+      if (v == null) return &#x60;<td class=&#x22;muted&#x22;>—</td>&#x60;;
+      if (c.signed) return &#x60;<td class=&#x22;${v >= 0 ? &#x22;pos&#x22; : &#x22;neg&#x22;}&#x22;>${signed(v)}${c.suffix ? &#x22;%&#x22; : &#x22;&#x22;}</td>&#x60;;
+      return &#x60;<td>${fmt(v)}${c.suffix ?? &#x22;%&#x22;}</td>&#x60;;
+    };
+    document.getElementById(&#x22;tbody&#x22;).innerHTML = rows.map(r =>
+      &#x60;<tr data-id=&#x22;${r.id}&#x22; tabindex=&#x22;0&#x22; class=&#x22;${r.id === selected ? &#x22;sel&#x22; : &#x22;&#x22;}&#x22;>${COLUMNS.map(c => cell(c, r)).join(&#x22;&#x22;)}</tr>&#x60;
+    ).join(&#x22;&#x22;);
+    document.getElementById(&#x22;tableNote&#x22;).textContent = &#x60;共 ${rows.length} / ${RAW.length} 个经济体 · 点击表头排序，点击行或按 Enter 选中&#x60;;
+  }
+
+  let gaugeValue = null;
+  function drawGauge(value) {
+    gaugeValue = value;
+    const canvas = document.getElementById(&#x22;gauge&#x22;);
+    if (!canvas) return;
+    const ctx = canvas.getContext(&#x22;2d&#x22;);
+    const cs = getComputedStyle(document.documentElement);
+    const read = name => cs.getPropertyValue(name).trim() || &#x22;#888&#x22;;
+    const W = canvas.width, H = canvas.height;
+    const cx = W / 2, cy = H - 26, R = 190;
+    const min = -3, max = 10;
+    const ang = f => Math.PI + Math.max(0, Math.min(1, f)) * Math.PI;
+    const zeroF = (0 - min) / (max - min);
+    ctx.clearRect(0, 0, W, H);
+    ctx.lineCap = &#x22;round&#x22;;
+    ctx.lineWidth = 26;
+    ctx.strokeStyle = read(&#x22;--bg2&#x22;);
+    ctx.beginPath(); ctx.arc(cx, cy, R, Math.PI, 2 * Math.PI); ctx.stroke();
+    if (value != null) {
+      const frac = Math.max(0, Math.min(1, (value - min) / (max - min)));
+      ctx.strokeStyle = value >= 0 ? read(&#x22;--aqua&#x22;) : read(&#x22;--orange&#x22;);
+      ctx.beginPath();
+      if (value >= 0) ctx.arc(cx, cy, R, ang(zeroF), ang(frac));
+      else ctx.arc(cx, cy, R, ang(frac), ang(zeroF));
+      ctx.stroke();
+      const a = ang(frac);
+      const dx = cx + Math.cos(a) * R, dy = cy + Math.sin(a) * R;
+      ctx.fillStyle = value >= 0 ? read(&#x22;--aqua&#x22;) : read(&#x22;--orange&#x22;);
+      ctx.beginPath(); ctx.arc(dx, dy, 13, 0, 2 * Math.PI); ctx.fill();
+      ctx.lineWidth = 3; ctx.strokeStyle = read(&#x22;--bg&#x22;);
+      ctx.stroke();
+    }
+    ctx.fillStyle = read(&#x22;--fg3&#x22;);
+    ctx.font = &#x22;500 21px system-ui, sans-serif&#x22;;
+    ctx.textAlign = &#x22;center&#x22;; ctx.textBaseline = &#x22;middle&#x22;;
+    const lab = (f, text) => {
+      const a = ang(f);
+      ctx.fillText(text, cx + Math.cos(a) * (R + 26), cy + Math.sin(a) * (R + 26));
+    };
+    lab(0, &#x22;−3&#x22;); lab(zeroF, &#x22;0&#x22;); lab((5 - min) / (max - min), &#x22;+5&#x22;); lab(1, &#x22;+10&#x22;);
+    ctx.fillStyle = read(&#x22;--fg&#x22;);
+    ctx.font = &#x22;700 56px system-ui, sans-serif&#x22;;
+    ctx.fillText(value == null ? &#x22;—&#x22; : signed(value), cx, cy - 78);
+    ctx.fillStyle = read(&#x22;--fg3&#x22;);
+    ctx.font = &#x22;600 21px system-ui, sans-serif&#x22;;
+    ctx.fillText(&#x22;实际政策利率（pct）&#x22;, cx, cy - 30);
+    ctx.fillStyle = read(&#x22;--fg3&#x22;);
+    ctx.font = &#x22;500 18px system-ui, sans-serif&#x22;;
+    ctx.textAlign = &#x22;center&#x22;;
+  }
+
+  function renderDetail() {
+    const r = byId[selected];
+    const rate = realRate(r);
+    const card = (label, value, sub, cls = &#x22;&#x22;) =>
+      &#x60;<div class=&#x22;stat&#x22;><small>${label}</small><strong class=&#x22;${cls}&#x22;>${value}</strong><small>${sub}</small></div>&#x60;;
+    document.getElementById(&#x22;sideCard&#x22;).innerHTML = &#x60;
+      <div class=&#x22;spread&#x22;>
+        <div><span class=&#x22;lab-title&#x22;>${r.zh}</span> <span class=&#x22;lab-note&#x22;>${r.id}</span></div>
+        <span class=&#x22;lab-pill&#x22;>已选</span>
+      </div>
+      <canvas id=&#x22;gauge&#x22; class=&#x22;gauge&#x22; width=&#x22;560&#x22; height=&#x22;250&#x22; role=&#x22;img&#x22; aria-label=&#x22;${r.zh}实际政策利率 ${rate == null ? &#x22;无数据&#x22; : signed(rate) + &#x22; pct&#x22;}&#x22;></canvas>
+      <div class=&#x22;lab-stats&#x22;>
+        ${card(&#x22;通胀率&#x22;, pct(r.in[0]), &#x22;前值 &#x22; + pct(r.in[1]))}
+        ${card(&#x22;政策利率&#x22;, r.ir ? pct(r.ir[0]) : &#x22;—&#x22;, r.ir ? &#x22;前值 &#x22; + pct(r.ir[1]) : &#x22;未列入该指标&#x22;)}
+        ${card(&#x22;失业率&#x22;, pct(r.un[0]), &#x22;前值 &#x22; + pct(r.un[1]))}
+        ${card(&#x22;GDP 环比&#x22;, r.gd ? pct(r.gd[0]) : &#x22;—&#x22;, r.gd ? &#x22;前值 &#x22; + pct(r.gd[1]) : &#x22;暂无数据&#x22;)}
+      </div>
+      <div class=&#x22;lab-note&#x22;>政府债务 / GDP：${fmt(r.debt)}%（2025-12） · 地图 / 气泡 / 表格均可点击切换</div>&#x60;;
+    drawGauge(rate);
+  }
+
+  function syncSelection() {
+    for (const el of document.querySelectorAll(&#x22;#mapWrap .country&#x22;)) {
+      el.setAttribute(&#x22;aria-pressed&#x22;, String(el.dataset.id === selected));
+    }
+    for (const el of document.querySelectorAll(&#x22;#scatterWrap .bubble&#x22;)) {
+      el.setAttribute(&#x22;aria-pressed&#x22;, String(el.dataset.id === selected));
+    }
+    for (const tr of document.querySelectorAll(&#x22;#tbody tr&#x22;)) {
+      tr.classList.toggle(&#x22;sel&#x22;, tr.dataset.id === selected);
+    }
+  }
+
+  function select(id) {
+    if (!byId[id]) return;
+    selected = id;
+    tipHide(document.getElementById(&#x22;mapTip&#x22;));
+    tipHide(document.getElementById(&#x22;scatterTip&#x22;));
+    syncSelection();
+    renderDetail();
+  }
+
+  new MutationObserver(() => drawGauge(gaugeValue)).observe(document.documentElement, { attributes: true, attributeFilter: [&#x22;class&#x22;] });
+
+  buildMap();
+  buildScatter();
+  buildTable();
+  renderMap();
+  renderDetail();
+  syncSelection();
+  ui.tabs(&#x22;#metricTabs&#x22;, key => {
+    metric = key;
+    renderMap();
+  });
+</script>"></iframe>34:I[27201,["$2"],"IconMark"]
+2b:["$","article",null,{"className":"content","dangerouslySetInnerHTML":{"__html":"$30"},"suppressHydrationWarning":true}]
+2c:["$","$L31",null,{}]
+2d:["$","$L32","viewer-macro-lab",{}]
+2e:["$","$L33","mermaid-macro-lab",{}]
+2f:["$","div",null,{"className":"paginator","children":[["$","$L7",null,{"className":"link","href":"/posts/hello-world/","title":"Hello World: Template Showcase","children":["← ","Hello World: Template Showcase"]}],["$","$L7",null,{"className":"link","href":"/posts/intelligent-ui/","title":"正文里的交互示例","children":["正文里的交互示例"," →"]}]]}]
+22:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+1f:null
+25:[["$","title","0",{"children":"全球宏观实验室"}],["$","meta","1",{"name":"description","content":"在地图、气泡图和数据表之间联动查看 23 个经济体的指标。"}],["$","link","2",{"rel":"icon","href":"/Nextify/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L34","3",{}]]

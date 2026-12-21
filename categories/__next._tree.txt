@@ -1,0 +1,6 @@
+:HL["/Nextify/_next/static/chunks/3-7fdemi3tjnh.css","style"]
+:HL["/Nextify/_next/static/media/lmmono_normal-s.p.0cv_xjxghfs8d.woff","font",{"crossOrigin":"","type":"font/woff"}]
+:HL["/Nextify/_next/static/media/lmroman_normal-s.p.2h_6tb_3an7r7.woff","font",{"crossOrigin":"","type":"font/woff"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"categories","h":64,"c":"$Q2"}]]
+0:{"b":"qOloNdpq0ahDbrhQYUSRD","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://asgpipo.github.io/Nextify/sitemap.xml

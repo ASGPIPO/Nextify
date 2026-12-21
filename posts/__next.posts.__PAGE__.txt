@@ -1,0 +1,26 @@
+2:"$Sreact.fragment"
+3:"/Nextify/_next/static/chunks/3xx6sej_654yj.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+a:I[22016,["$3"],""]
+b:I[97367,["$3"],"OutletBoundary"]
+c:"$Sreact.suspense"
+f:"ViewportBoundary"
+10:I[97367,["$3"],"$f"]
+11:"MetadataBoundary"
+12:I[97367,["$3"],"$11"]
+13:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","main",null,{"id":"main","className":"archive","children":[["$","div",null,{"id":"searchbox","children":["$","form",null,{"method":"get","target":"_blank","action":"https://duckduckgo.com/","children":[["$","input",null,{"type":"hidden","name":"sites","value":"https://asgpipo.github.io/Nextify/"}],["$","input",null,{"type":"hidden","name":"kf","value":"-1"}],["$","input",null,{"type":"hidden","name":"kh","value":"1"}],["$","input",null,{"type":"hidden","name":"kae","value":"d"}],["$","input",null,{"type":"hidden","name":"k1","value":"-1"}],["$","input",null,{"type":"text","name":"q","placeholder":"Search…","aria-label":"Search on DuckDuckGo"}],["$","button",null,{"type":"submit","aria-label":"Search","children":["$","svg",null,{"aria-hidden":"true","height":"1rem","viewBox":"0 0 16 16","width":"1rem","fill":"currentColor","children":["$","path",null,{"d":"M10.68 11.74a6 6 0 0 1-7.922-8.982 6 6 0 0 1 8.982 7.922l3.04 3.04a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215ZM11.5 7a4.499 4.499 0 1 0-8.997 0A4.499 4.499 0 0 0 11.5 7Z"}]}]}]]}]}],[["$","div","2026-12",{"className":"post-group","children":[["$","h3",null,{"children":"December 2026"}],["$","ul",null,{"children":[["$","li","coastline-fm",{"className":"post-list-entry","children":[["$","$La",null,{"className":"link","href":"/posts/coastline-fm/","children":"海岸线电台"}],["$","time",null,{"dateTime":"2026-12-21T00:00:00.000Z","children":"21 December 2026"}]]}],["$","li","intelligent-ui",{"className":"post-list-entry","children":[["$","$La",null,{"className":"link","href":"/posts/intelligent-ui/","children":"正文里的交互示例"}],["$","time",null,{"dateTime":"2026-12-21T00:00:00.000Z","children":"21 December 2026"}]]}],["$","li","macro-lab",{"className":"post-list-entry","children":[["$","$La",null,{"className":"link","href":"/posts/macro-lab/","children":"全球宏观实验室"}],["$","time",null,{"dateTime":"2026-12-21T00:00:00.000Z","children":"21 December 2026"}]]}]]}]]}],["$","div","2026-07",{"className":"post-group","children":[["$","h3",null,{"children":"July 2026"}],["$","ul",null,{"children":[["$","li","hello-world",{"className":"post-list-entry","children":[["$","$La",null,{"className":"link","href":"/posts/hello-world/","children":"Hello World: Template Showcase"}],["$","time",null,{"dateTime":"2026-07-22T00:00:00.000Z","children":"22 July 2026"}]]}],["$","li","test-features",{"className":"post-list-entry","children":[["$","$La",null,{"className":"link","href":"/posts/test-features/","children":"Markdown Advanced Features Test"}],["$","time",null,{"dateTime":"2026-07-22T00:00:00.000Z","children":"22 July 2026"}]]}]]}]]}]],null]}],null,["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":"$@e","v":null,"s":"$8"}}]]
+1:[["children",{"s":"posts","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L10",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Blog"}],["$","meta","1",{"name":"description","content":"All posts"}],["$","link","2",{"rel":"icon","href":"/Nextify/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L13","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@14","v":null,"s":"$8"}},"a":"$@15","u":"$@16","b":"qOloNdpq0ahDbrhQYUSRD"}
+d:null
+16:true
+8:300
+8:C
+15:0
+6:"$undefined"
+14:"$undefined"
+e:"$undefined"
