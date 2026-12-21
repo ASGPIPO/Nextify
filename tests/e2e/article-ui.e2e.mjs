@@ -142,9 +142,11 @@ try {
   assert.ok(await cost.locator(".ui-chart-spark path").getAttribute("d"));
 
   const search = block("二分查找过程");
-  await search.getByText("下一步").tap();
-  await search.getByText("下一步").tap();
-  assert.equal(await search.locator(".mid").innerText(), "31");
+  for (const value of ["38", "31"]) {
+    await search.getByText("下一步").tap();
+    await search.locator(".mid").filter({ hasText: value }).waitFor();
+    assert.equal(await search.locator(".mid").innerText(), value);
+  }
   assert.ok(await search.getByText("下一步").isDisabled());
   const calculator = block("图片流量试算");
   await calculator.locator("input[type=number]").fill("10000");
