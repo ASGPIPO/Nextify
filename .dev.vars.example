@@ -17,3 +17,8 @@ TEAM_DOMAIN="your-team-domain"
 # NODE_ENV=development, while the OpenNext worker runtime (including
 # `wrangler dev`) forces NODE_ENV=production and ignores this flag.
 LOCAL_ADMIN=1
+
+# --- Web admin editor (/admin), optional; same values as the production secrets ---
+# Only needed to load/save posts. WARNING: saving commits to the REAL repo's main.
+# GITHUB_PAT="github_pat_..."
+# GITHUB_REPO="owner/name"

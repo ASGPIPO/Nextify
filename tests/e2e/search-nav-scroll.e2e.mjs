@@ -1,5 +1,6 @@
 /** Keyboard selection must scroll both kinds of "more" button into view. */
 import { loadPlaywrightOrSkip } from "./_env.mjs";
+import { openSearch as openSearchModal } from "./_search.mjs";
 
 const { chromium, chromiumPath } = await loadPlaywrightOrSkip();
 const browser = await chromium.launch({ executablePath: chromiumPath, headless: true });
@@ -15,7 +16,7 @@ async function openSearch(query) {
       return original.apply(this, args);
     };
   });
-  await page.keyboard.press("Control+k");
+  await openSearchModal(page);
   const input = page.locator(".search-input");
   await input.fill(query);
   await page.waitForFunction(

@@ -7,6 +7,7 @@ function post(slug: string, overrides: Partial<Frontmatter> = {}): RawPost {
   return {
     slug,
     slugSegments: [slug],
+    path: `content/posts/${slug}.md`,
     frontmatter: {
       title: slug,
       date: "2026-01-01",
@@ -19,6 +20,8 @@ function post(slug: string, overrides: Partial<Frontmatter> = {}): RawPost {
     },
     words: 1,
     hasMath: false,
+    hasCharts: false,
+    hasUi: false,
     toc: [],
     html: "<p>Example</p>",
   };

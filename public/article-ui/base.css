@@ -1,0 +1,237 @@
+:where(:root) {
+  --accent: var(--blue, #076678);
+  --gap: 12px;
+  background: var(--bg);
+  --radius: 4px;
+  color-scheme: light;
+}
+:where(:root.darkmode) {
+  --accent: var(--blue, #83a598);
+  color-scheme: dark;
+}
+:where(body) {
+  color: var(--fg1, CanvasText);
+  font: 14px/1.55 var(--font-reading, system-ui, sans-serif);
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+*, *::before, *::after { box-sizing: border-box }
+[hidden] { display: none !important }
+:where(h1, h2, h3, h4, p, pre, blockquote, figure, dl, dd, ul, ol, fieldset, input) { margin: 0 }
+:where(h1, h2, h3, h4) { color: var(--fg, CanvasText); line-height: 1.35; text-wrap: balance }
+:where(h1) { font-size: 1.4em }
+:where(h2) { font-size: 1.2em }
+:where(h3, h4) { font-size: 1.05em }
+:where(small, .note, figcaption) { font-size: .9em }
+:where(small, .muted, .note, figcaption, dt) { color: var(--fg3, #665c54) }
+:where(ol, ul) { padding-inline-start: 1.5em }
+:where(a) { color: var(--accent); text-underline-offset: .2em }
+:where(hr) { width: 100%; margin: 0; border: none; border-top: 1px solid var(--bg2, #bdae93) }
+:where(pre, .scroll) { overflow: auto; max-width: 100%; scrollbar-width: thin }
+:where(pre, code, kbd) {
+  font: .95em/1.6 ui-monospace, monospace;
+  background: var(--bg_s, #ebddb9);
+  border-radius: var(--radius);
+  padding: .1em .3em;
+}
+:where(kbd) { border: 1px solid var(--bg2, #bdae93); border-bottom-width: 2px }
+:where(pre) { padding: .8em }
+:where(pre code) { background: none; padding: 0; font: inherit }
+:where(ins, del) { background: color-mix(in srgb, var(--change) 16%, transparent); padding: .1em .15em }
+:where(ins) { --change: var(--aqua, #427b58); text-decoration: none }
+:where(del) { --change: var(--red, #9d0006) }
+:where(img, svg, video, canvas, progress, meter, textarea, input, select) { max-width: 100% }
+.grid, .stack, .compare { display: grid }
+:where(.grid, .stack, .compare, .row, .spread) { gap: var(--gap) }
+:where(.grid) { grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--min, 12rem)), 1fr)) }
+.compare { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start }
+@media (max-width: 460px) {
+  .compare { grid-template-columns: minmax(0, 1fr) }
+}
+.row, .spread, .tabs { display: flex; flex-wrap: wrap; align-items: center }
+:where(.spread) { justify-content: space-between }
+:where(.tabs) { gap: 6px }
+:where(.grid, .stack, .compare, .row, .spread, .tabs) > * { min-width: 0 }
+:where(.stat small, .stat strong) { display: block }
+:where(.stat strong) { font-size: 1.55em; line-height: 1.3; color: var(--fg, CanvasText) }
+:where(.callout, blockquote) { padding-inline-start: var(--gap); border-inline-start: 3px solid var(--accent) }
+:where(.timeline, .steps) { list-style: none; padding: 0; counter-reset: step }
+:where(.timeline, .steps) > li {
+  position: relative;
+  padding-inline-start: 2.2em;
+  counter-increment: step;
+}
+:where(.timeline, .steps) > li:not(:last-child) { padding-bottom: var(--gap) }
+:where(.timeline, .steps) > li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  inset-block: 1.55em 0;
+  inset-inline-start: .75em;
+  border-inline-start: 1px solid var(--bg2, #bdae93);
+}
+:where(.timeline, .steps) > li::before {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-start: 0;
+  content: counter(step);
+  display: grid;
+  place-items: center;
+  width: 1.55em;
+  height: 1.55em;
+  line-height: 1;
+  border: 1px solid var(--bg3, #a89984);
+  border-radius: 50%;
+}
+:where(.steps) > li[aria-current=step]::before {
+  color: var(--bg, #f2e7c4);
+  background: var(--accent);
+  border-color: transparent;
+}
+:where(.timeline) > li::before {
+  content: "";
+  inset-block-start: .45em;
+  inset-inline-start: .45em;
+  width: .65em;
+  height: .65em;
+  border: 0;
+  background: var(--accent);
+}
+:where(.timeline) > li:not(:last-child)::after { top: 1.1em; bottom: -.45em }
+:where(table) { width: 100%; border-collapse: collapse }
+:where(th, td) { padding: .5em .65em; border-bottom: 1px solid var(--bg2, #bdae93); text-align: start }
+:where(th) { color: var(--fg3, #665c54); font-weight: 600 }
+:where(th:first-child, td:first-child) { padding-inline-start: 0 }
+:where(th:last-child, td:last-child) { padding-inline-end: 0 }
+:where(fieldset) { padding: 0; border: 0; min-width: 0 }
+:where(legend, summary) { font-weight: 600 }
+:where(summary) { cursor: pointer; padding-block: .35em }
+:where(summary)::marker { color: var(--accent) }
+:where(button, input, select, textarea) { font: inherit; color: inherit; accent-color: var(--accent) }
+:where(button, select, textarea, input:not([type=range],[type=radio],[type=checkbox],[type=file],[type=color])) {
+  padding: .4em .75em;
+  border-radius: var(--radius);
+  border: 1px solid var(--bg3, #a89984);
+  background: transparent;
+  min-height: 2.4em;
+}
+:where(select option) { background: var(--bg, Canvas); color: var(--fg1, CanvasText) }
+:where(button, select, input:is([type=checkbox],[type=radio],[type=range])) { cursor: pointer }
+:where(input:is([type=checkbox],[type=radio])) { vertical-align: -.1em }
+:where(input[type=range]) { width: 100%; min-height: 1.75em }
+:where(.row, .spread) > input[type=range] { flex: 1 1 8em }
+@media (forced-colors: none) {
+  :where(input[type=range], meter, progress[value]) {
+    appearance: none;
+    overflow: hidden;
+    --track: color-mix(in srgb, var(--fg1) 23%, var(--bg));
+  }
+  :where(meter, progress[value]) {
+    height: 4px;
+    border: none;
+    border-radius: 2px;
+    background: var(--track);
+  }
+  meter::-webkit-meter-inner-element { display: block; height: 100% }
+  meter::-webkit-meter-bar {
+    position: static;
+    height: 100%;
+    border: none;
+    background: transparent;
+  }
+  meter::-webkit-meter-optimum-value { background: var(--aqua) }
+  meter::-webkit-meter-suboptimum-value { background: var(--yellow) }
+  meter::-webkit-meter-even-less-good-value { background: var(--red) }
+  meter::-moz-meter-bar { background: var(--aqua) }
+  meter:-moz-meter-sub-optimum::-moz-meter-bar { background: var(--yellow) }
+  meter:-moz-meter-sub-sub-optimum::-moz-meter-bar { background: var(--red) }
+  progress[value]::-webkit-progress-bar { background: transparent }
+  progress[value]::-webkit-progress-value { background: var(--accent) }
+  progress[value]::-moz-progress-bar { background: var(--accent) }
+  :where(input[type=range]) {
+    background: transparent;
+    --knob: var(--accent);
+  }
+  :where(input[type=range]:is(:hover, :active):enabled) {
+    --knob: color-mix(in srgb, var(--accent) 75%, var(--fg));
+  }
+  :where(input[type=range])::-webkit-slider-runnable-track {
+    height: 4px;
+    border-radius: 2px;
+    background: var(--track);
+  }
+  :where(input[type=range])::-webkit-slider-thumb {
+    appearance: none;
+    margin-top: -6px;
+    width: 16px;
+    height: 16px;
+    border: 2px solid var(--bg);
+    border-radius: 50%;
+    background: var(--knob);
+    box-shadow: -100vw 0 0 calc(100vw - 17px) var(--accent);
+    clip-path: polygon(-100vw 6px, 0 6px, 0 0, 100% 0, 100% 100%, 0 100%, 0 10px, -100vw 10px);
+  }
+  :where(input[type=range]:dir(rtl))::-webkit-slider-thumb { transform: scaleX(-1) }
+  :where(input[type=range])::-moz-range-track {
+    height: 4px;
+    border-radius: 2px;
+    background: var(--track);
+  }
+  :where(input[type=range])::-moz-range-progress {
+    height: 4px;
+    border-radius: 2px;
+    background: var(--accent);
+  }
+  :where(input[type=range])::-moz-range-thumb {
+    width: 12px;
+    height: 12px;
+    border: 2px solid var(--bg);
+    border-radius: 50%;
+    background: var(--knob);
+  }
+}
+:where(input[type=number]) { width: 7em }
+:where(progress, meter) { width: 100%; accent-color: var(--accent) }
+:where(output) { color: var(--accent); font-weight: 600 }
+:where(button:hover:enabled, summary:hover) { background-color: var(--bg_s, #ebddb9) }
+button:where(.primary, [aria-pressed=true], [aria-selected=true]) {
+  background: var(--fg1, #3c3836);
+  color: var(--bg, #f2e7c4);
+  border-color: transparent;
+}
+:where(button, input, select, textarea):disabled { cursor: not-allowed; opacity: .55 }
+:where(:focus-visible) { outline: 2px solid var(--accent); outline-offset: -2px }
+button:where(.primary, [aria-pressed=true], [aria-selected=true]):focus-visible {
+  outline-color: currentColor;
+  outline-offset: -4px;
+}
+@media (pointer: coarse) {
+  :where(button, summary, select, input[type=range]) { min-height: 40px }
+}
+
+.tabs[aria-orientation=vertical] { flex-direction: column; align-items: stretch }
+@media (prefers-reduced-motion: no-preference) {
+  :where(button) { transition: background-color .14s, color .14s }
+  :where([role=tabpanel], .ui-chart) { animation: reveal .14s ease-out }
+  @keyframes reveal { from { opacity: .65 } }
+}
+
+.ui-steps > input[type=range] { flex-basis: 3em }
+.ui-quiz { display: grid; gap: 6px }
+.ui-quiz legend { margin-bottom: var(--gap) }
+.ui-quiz button { text-align: start }
+.ui-quiz button[aria-disabled] { cursor: default }
+.ui-quiz button[data-result] {
+  border-color: var(--result);
+  background: color-mix(in srgb, var(--result) 10%, transparent);
+}
+.ui-quiz [data-result=correct] { --result: var(--aqua) }
+.ui-quiz [data-result=wrong] { --result: var(--red) }
+.ui-quiz + :empty { display: none }
+.ui-quiz ~ button { justify-self: start }
+.ui-table :is(th, td) { white-space: nowrap; font-variant-numeric: tabular-nums }
+.ui-table th { padding-block: 0 }
+.ui-table button { padding-inline: 0; border: none }
+.ui-table button::after { content: "↕"; margin-inline-start: .4em; color: var(--fg3) }
+.ui-table [aria-sort] button { color: var(--accent) }
+.ui-table [aria-sort=ascending] button::after { content: "↑" }
+.ui-table [aria-sort=descending] button::after { content: "↓" }

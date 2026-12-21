@@ -12,6 +12,7 @@
  *   node tests/e2e/search-expand.e2e.mjs   (dev server on :3000)
  */
 import { loadPlaywrightOrSkip } from "./_env.mjs";
+import { openSearch } from "./_search.mjs";
 
 const BASE = "http://localhost:3000";
 const { chromium, chromiumPath } = await loadPlaywrightOrSkip();
@@ -33,8 +34,7 @@ const input = page.locator(".search-input");
 
 /** Open modal + type query + wait for aggregated results. */
 async function search(query) {
-  await page.keyboard.press("Control+k");
-  await page.waitForSelector(".search-dialog", { state: "visible" });
+  await openSearch(page);
   const input = page.locator(".search-input");
   await input.click();
   await input.fill(query);
@@ -49,14 +49,16 @@ async function search(query) {
 const sectionCount = () => page.locator(SECTION_ROWS).count();
 const toggleText = () => page.locator(TOGGLE).textContent();
 
-/* ============ 1. Default state: 3 sections + "+7 more sections" toggle ============ */
+/* ============ 1. Default state: 3 sections + "+N more sections" toggle ============ */
 await page.goto(BASE + "/", { waitUntil: "load" });
 await search("Future");
 const shown0 = await sectionCount();
 const toggle0 = (await toggleText())?.trim() ?? "";
+const hidden = Number(/\+(\d+) more sections/.exec(toggle0)?.[1] ?? 0);
+const total = shown0 + hidden;
 record(
   "default: article lists 3 hit sections, +N toggle present",
-  shown0 === 3 && toggle0 === "+7 more sections",
+  shown0 === 3 && hidden > 0,
   `sections=${shown0}, toggle="${toggle0}"`,
 );
 record(
@@ -68,15 +70,15 @@ record(
 /* ============ 2. Click expands ALL hit sections ============ */
 await page.click(TOGGLE);
 await page.waitForFunction(
-  (sel) => document.querySelectorAll(sel).length === 10,
-  SECTION_ROWS,
+  ({ sel, expected }) => document.querySelectorAll(sel).length === expected,
+  { sel: SECTION_ROWS, expected: total },
   { timeout: 5000 },
 );
 const toggle1 = (await toggleText())?.trim() ?? "";
 record(
-  "click expands to all 10 hit sections, toggle flips to collapse",
-  (await sectionCount()) === 10 && toggle1 === "Show fewer sections",
-  `sections=10, toggle="${toggle1}", aria-expanded=${await page.locator(TOGGLE).getAttribute("aria-expanded")}`,
+  `click expands to all ${total} hit sections, toggle flips to collapse`,
+  (await sectionCount()) === total && toggle1 === "Show fewer sections",
+  `sections=${total}, toggle="${toggle1}", aria-expanded=${await page.locator(TOGGLE).getAttribute("aria-expanded")}`,
 );
 
 /* ============ 3. Expanded sections join the ↑↓ order (hidden ones reachable) ============ */
@@ -119,22 +121,32 @@ record(
 /* ============ 4. Fresh search session starts collapsed ============ */
 await page.goto(BASE + "/", { waitUntil: "load" });
 await search("Future");
-record("new search session starts collapsed", (await sectionCount()) === 3);
+record("new search session starts collapsed", (await sectionCount()) === shown0);
 
 /* ============ 5. Keyboard Enter on the toggle button collapses ============ */
 await page.click(TOGGLE); // expand
-await page.waitForFunction((sel) => document.querySelectorAll(sel).length === 10, SECTION_ROWS);
+await page.waitForFunction(
+  ({ sel, expected }) => document.querySelectorAll(sel).length === expected,
+  { sel: SECTION_ROWS, expected: total },
+);
 await page.locator(TOGGLE).focus();
 await page.keyboard.press("Enter"); // button: Enter fires click natively
-await page.waitForFunction((sel) => document.querySelectorAll(sel).length === 3, SECTION_ROWS, { timeout: 5000 });
+await page.waitForFunction(
+  ({ sel, expected }) => document.querySelectorAll(sel).length === expected,
+  { sel: SECTION_ROWS, expected: shown0 },
+  { timeout: 5000 },
+);
 record(
-  "keyboard Enter on the toggle collapses back to 3 (+7 again)",
-  (await toggleText())?.trim() === "+7 more sections",
+  `keyboard Enter on the toggle collapses back to ${shown0} (+${hidden} again)`,
+  (await toggleText())?.trim() === toggle0,
 );
 
 /* ============ 6. Typing a new query resets expansion ============ */
 await page.click(TOGGLE); // expand again
-await page.waitForFunction((sel) => document.querySelectorAll(sel).length === 10, SECTION_ROWS);
+await page.waitForFunction(
+  ({ sel, expected }) => document.querySelectorAll(sel).length === expected,
+  { sel: SECTION_ROWS, expected: total },
+);
 await input.click();
 await input.fill("future"); // new query string → expansion must reset
 await page.waitForFunction(
@@ -146,8 +158,8 @@ await page.waitForFunction(
 );
 await page.waitForTimeout(200); // let the reset list settle
 record(
-  "new query resets expansion (3 sections, +7 toggle)",
-  (await sectionCount()) === 3 && (await toggleText())?.trim() === "+7 more sections",
+  `new query resets expansion (${shown0} sections, +${hidden} toggle)`,
+  (await sectionCount()) === shown0 && (await toggleText())?.trim() === toggle0,
   `sections=${await sectionCount()}, toggle="${(await toggleText())?.trim()}"`,
 );
 

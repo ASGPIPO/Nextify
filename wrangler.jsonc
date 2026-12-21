@@ -5,11 +5,10 @@
   // scripts/build-content.ts 预渲染为静态数据模块(workerd 禁动态 wasm 实例化,
   // Workers 运行时亦无 Node fs);Worker 运行时是纯数据查表服务——导入预构建数据,
   // 处理鉴权门,返回 HTML。nodejs_compat 供 OpenNext adapter 运行时本身使用。
-  // compatibility_date 取值依据:@opennextjs/cloudflare 1.20.19 源码内置回退默认值
-  // (dist/cli/utils/create-wrangler-config.js 的 defaultCompatDate = "2026-08-01"),
-  // 早于 wrangler 4.168.0 捆绑的 workerd(1.20261123.1)。本配置沿用 1.20.1 时代的
-  // 2026-04-15 以锁定 workerd 运行时行为;该日期已超过 adapter 的 6 个月新鲜度
-  // 告警阈值(dist/cli/build/build.js),构建时会出 WARN,属预期,升级前不变更。
+  // compatibility_date 取值依据:本配置显式写死 2026-04-15 以锁定 workerd 运行时行为
+  // (当前 wrangler 4.176.0 捆绑 workerd 1.20261216.1),不随 adapter 的默认值走
+  // (@opennextjs/cloudflare 1.21.2 生成配置时会联网取最新日期)。该日期已超过 adapter
+  // 的 6 个月新鲜度告警阈值(dist/cli/build/build.js),构建时会出 WARN,属预期,升级前不变更。
   "main": ".open-next/worker.js",
   "name": "nextify",
   "compatibility_date": "2026-04-15",
@@ -30,6 +29,9 @@
     //   wrangler secret put ADMIN_EMAILS
     //   wrangler secret put CF_ACCESS_AUD
     //   wrangler secret put TEAM_DOMAIN
+    // 网页端写作(/admin)保存文章用,见 README「网页端写作」:
+    //   wrangler secret put GITHUB_PAT
+    //   wrangler secret put GITHUB_REPO
     // Local dev: copy .dev.vars.example → .dev.vars
   }
 }

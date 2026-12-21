@@ -6,16 +6,41 @@
   display: block;
   width: 100%;
 }
+.post-body {
+  /* 36.5rem at the existing 105% root size and 1.2 body zoom is about 736px. */
+  --reading-width: 36.5rem;
+  max-width: var(--reading-width);
+  margin-inline: auto;
+}
 
 .post-heading {
   text-align: center;
 }
+.publish-metadata,
+.post-tags,
+.post-modified,
+#back-to-top,
+.post .paginator {
+  font-size: var(--f);
+}
+.post .paginator {
+  gap: 1rem;
+}
+.post .paginator a {
+  overflow-wrap: anywhere;
+}
 /* .post-title styling */
+.post-title {
+  font-size: 1.8rem;
+}
 .publish-metadata {
   color: var(--fg);
-  font-size: large;
+  text-wrap: balance;
   padding-top: 0.5rem;
   margin-bottom: var(--margin);
+}
+.publish-metadata :is(time, span) {
+  display: inline-block;
 }
 .publish-metadata svg {
   margin-right: 0.1em;
@@ -29,7 +54,6 @@
 .post-modified {
   margin: 1rem 0 0;
   color: var(--fg4);
-  font-size: 0.8rem;
   line-height: 1.5;
   text-align: left;
 }
@@ -53,56 +77,98 @@
 /* Mermaid diagram container + svg-pan-zoom controls (post-only: MermaidRenderer
    lives only in PostLayout, so these never render elsewhere) */
 .mermaid {
-  display: block; /* Removed flex since svg-pan-zoom manages SVG size and positioning */
+  display: block;
   margin: 1.5rem 0;
   width: 100%;
-  height: 500px;
-  max-height: 70vh;
+  height: auto;
+  aspect-ratio: var(--diagram-ratio, 16 / 9);
+  min-height: min(11rem, 55dvh);
+  max-height: min(25rem, 55dvh);
   background-color: var(--bg_s);
   border-radius: var(--radius);
-  border: 1px solid var(--bg2);
-  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
   overflow: hidden;
-  position: relative; /* Ensure controls are positioned correctly */
-}
-.darkmode .mermaid {
-  box-shadow: 0 1px 3px rgba(0,0,0,0.5);
 }
 
-/* Customize svg-pan-zoom controls */
-.svg-pan-zoom-control-background {
-  fill: var(--bg1) !important;
+.mermaid-viewer {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 2.6rem;
+  grid-template-rows: minmax(0, 1fr);
+  height: 100%;
+  padding: 0.4rem 0 0.4rem 0.4rem;
+  background: var(--bg_s);
 }
-.darkmode .svg-pan-zoom-control-background {
-  fill: var(--bg2) !important;
+.mermaid-dialog {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  border: 0;
+  padding: 0;
 }
-.svg-pan-zoom-control-element {
-  fill: var(--fg1) !important;
+html:has(.mermaid-dialog[open], .mermaid-viewer:fullscreen) {
+  overflow: hidden;
 }
-.svg-pan-zoom-control:hover .svg-pan-zoom-control-background {
-  fill: var(--bg3) !important;
+svg[id^="mermaid-svg-"] {
+  zoom: calc(1 / 1.2);
 }
-
-/* Because the SVG controls are scaled via transform (0.015 for +/- and 0.4 for reset),
-   we must calculate the local rx value to achieve exactly 6px visual border radius.
-   zoom in/out scale: 0.015 -> 6 / 0.015 = 400
-   reset scale: 0.4 -> 6 / 0.4 = 15 */
-#svg-pan-zoom-zoom-in .svg-pan-zoom-control-background,
-#svg-pan-zoom-zoom-out .svg-pan-zoom-control-background {
-  rx: 400px;
-  ry: 400px;
+.mermaid-viewer > svg {
+  display: block;
+  cursor: grab;
 }
-#svg-pan-zoom-reset-pan-zoom .svg-pan-zoom-control-background {
-  rx: 15px;
-  ry: 15px;
+.mermaid-viewer > svg:active {
+  cursor: grabbing;
+}
+.mermaid-controls {
+  place-self: center;
+  display: flex;
+  flex-direction: column;
+  max-height: 100%;
+  gap: 0.1rem;
+}
+.mermaid-controls button {
+  display: grid;
+  place-items: center;
+  width: 1.8rem;
+  height: 1.8rem;
+  border: 0;
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--fg3);
+  cursor: pointer;
+  transition: background-color 120ms, color 120ms;
+}
+.mermaid-controls svg {
+  width: 0.95rem;
+  height: 0.95rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.mermaid-controls button:is(:hover, :focus-visible) {
+  background: var(--bg1);
+  color: var(--fg);
+}
+.mermaid-controls button:focus-visible {
+  outline: 2px solid var(--blue);
+}
+@media (pointer: coarse) {
+  .mermaid-controls button {
+    width: 2.2rem;
+    height: 2.2rem;
+  }
 }
 
 /* Back to top button */
 #back-to-top {
   display: block;
   width: fit-content;
-  margin: 3rem auto;
-  padding: 1rem;
+  font-family: inherit;
+  margin: 1.5rem auto;
+  padding: 0.5rem 1rem;
   background-color: var(--bg_s);
   border: none;
   border-radius: var(--radius);

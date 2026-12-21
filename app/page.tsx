@@ -14,8 +14,10 @@ export default async function Home() {
       <ul>
         {recentPosts.map((p) => (
           <li key={p.slug}>
-            <Link href={postPath(p.slug)}>{p.title}</Link>
-            <time dateTime={new Date(p.date).toISOString()} style={{ color: "var(--fg4)" }}>— {formatDate(p.date)}</time>
+            <span className="post-list-entry">
+              <Link href={postPath(p.slug)}>{p.title}</Link>
+              <time dateTime={new Date(p.date).toISOString()}>— {formatDate(p.date)}</time>
+            </span>
           </li>
         ))}
       </ul>

@@ -18,6 +18,7 @@
  *   t≈2500ms correction window ends → placeholder removed
  */
 import { loadPlaywrightOrSkip } from "./_env.mjs";
+import { openSearch } from "./_search.mjs";
 
 const BASE = "http://localhost:3000";
 const { chromium, chromiumPath: EXECUTABLE } = await loadPlaywrightOrSkip();
@@ -50,8 +51,7 @@ await page.goto(BASE + NGINX_POST, { waitUntil: "load" });
 
 /** Open the search modal, type a query, wait for the debounced results. */
 async function search(query) {
-  await page.keyboard.press("Control+k");
-  await page.waitForSelector(".search-dialog", { state: "visible" });
+  await openSearch(page);
   const input = page.locator(".search-input");
   await input.click();
   await input.fill(query);

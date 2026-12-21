@@ -2,7 +2,7 @@
 import { useCallback, useEffect, useState, useRef } from "react";
 import { useRouter } from "next/navigation";
 import { buildSearchResultLayout } from "./result-layout";
-import { SEARCH_GOTO_EVENT, searchDestination, type SearchGotoDetail } from "./search-navigation";
+import { SEARCH_GOTO_EVENT, isDismissEscape, searchDestination, type SearchGotoDetail } from "./search-navigation";
 import { SearchResults } from "./SearchResults";
 import { usePostSearch } from "./usePostSearch";
 
@@ -32,7 +32,7 @@ export function SearchModal() {
         e.preventDefault();
         setOpen(prev => !prev);
       }
-      if (e.key === "Escape") setOpen(false);
+      if (isDismissEscape(e)) setOpen(false);
     };
     window.addEventListener("keydown", handler);
     return () => window.removeEventListener("keydown", handler);
@@ -119,8 +119,16 @@ export function SearchModal() {
   return (
     <>
       {open && (
-        <div className="search-backdrop" role="dialog" aria-modal="true" aria-label="Search posts" onClick={() => setOpen(false)}>
-          <div className="search-dialog" onClick={e => e.stopPropagation()}>
+        <div
+          className="search-backdrop"
+          role="dialog"
+          aria-modal="true"
+          aria-label="Search posts"
+          onPointerDown={e => {
+            if (e.target === e.currentTarget) setOpen(false);
+          }}
+        >
+          <div className="search-dialog">
             <div className="search-input-row">
               <svg className="search-icon" viewBox="0 0 24 24" strokeLinecap="round" strokeLinejoin="round">
                 <circle cx="11" cy="11" r="8" />

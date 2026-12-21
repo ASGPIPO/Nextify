@@ -1,6 +1,7 @@
 /** A new query hides the previous rows while the Worker prepares fresh results. */
 import assert from "node:assert/strict";
 import { loadPlaywrightOrSkip } from "./_env.mjs";
+import { openSearch } from "./_search.mjs";
 
 const base = process.argv[2] ?? "http://localhost:3000";
 const { chromium, chromiumPath } = await loadPlaywrightOrSkip();
@@ -34,11 +35,7 @@ try {
   });
 
   await page.goto(base);
-  // The hotkey listener is attached on hydration, and a press before that is
-  // silently lost. The theme icon renders only after mount, so it marks the
-  // point where the first Ctrl+K is guaranteed to be heard.
-  await page.locator(".dark-mode-toggle svg").waitFor();
-  await page.keyboard.press("Control+k");
+  await openSearch(page);
   const input = page.getByRole("textbox", { name: "Search posts" });
   const results = page.locator(".search-results");
   const more = results.getByRole("button", { name: /^Show more/ });

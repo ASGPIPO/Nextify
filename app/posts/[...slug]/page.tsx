@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { PostLayout } from "@/components/article/PostLayout";
-import { getRequestContent, publishedContent } from "@/lib/server/content";
+import { ARTICLE_UI, getRequestContent, publishedContent } from "@/lib/server/content";
 
 type PostPageProps = { params: Promise<{ slug: string[] }> };
 
@@ -23,5 +23,5 @@ export async function generateMetadata({ params }: PostPageProps): Promise<Metad
 export default async function PostPage({ params }: PostPageProps) {
   const { post, pathSlug } = await readPost(params);
   if (!post) notFound();
-  return <PostLayout post={post} pathSlug={pathSlug} />;
+  return <PostLayout post={post} pathSlug={pathSlug} uiAssets={post.hasUi ? ARTICLE_UI : ""} />;
 }

@@ -1,0 +1,190 @@
+.ui-chart {
+  --plot-height: 172px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--gap);
+  margin: 0;
+  font-size: 13px;
+}
+.ui-chart figcaption { color: var(--fg1); font-size: 1.08em; font-weight: 650 }
+.ui-chart-legend, .ui-chart-readout {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 16px;
+  color: var(--fg2);
+  font-weight: 400;
+}
+.ui-chart-key::before {
+  content: "";
+  display: inline-block;
+  background: var(--ink);
+  width: .7em;
+  height: .7em;
+  margin-right: .4em;
+  border-radius: 1px;
+}
+.ui-chart-scroll { overflow-x: auto; scrollbar-width: thin }
+.ui-chart-axes {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 8px;
+  padding-top: 10px;
+}
+.ui-chart-ticks {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: var(--plot-height);
+  line-height: 0;
+  text-align: right;
+  font-size: 12px;
+  color: var(--fg3);
+}
+.ui-chart-item {
+  display: flex;
+  align-items: center;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  font: inherit;
+  border-radius: 2px;
+  min-width: 0;
+  color: var(--fg2);
+}
+.ui-chart-item:is(:hover, [aria-pressed=true]) {
+  background: color-mix(in srgb, var(--fg2) 9%, transparent);
+  color: var(--fg);
+}
+.ui-chart-item[aria-pressed=true] .ui-chart-label { font-weight: bold }
+.ui-chart-vertical { position: relative; display: flex; isolation: isolate }
+.ui-chart-vertical::before, .ui-chart-vertical svg {
+  position: absolute;
+  width: 100%;
+  height: var(--plot-height);
+  pointer-events: none;
+}
+.ui-chart-vertical::before {
+  content: "";
+  border-bottom: 1px solid var(--bg3);
+  background-image:
+    linear-gradient(to top, transparent var(--zero, 0%), var(--fg3) var(--zero, 0%), var(--fg3) calc(var(--zero, 0%) + 1px), transparent 0),
+    linear-gradient(to bottom, var(--bg2) 1px, transparent 1px);
+  background-size: 100% 100%, 100% calc(100% / var(--steps));
+  z-index: -1;
+}
+.ui-chart-vertical .ui-chart-item { flex: 1; flex-direction: column-reverse; justify-content: start }
+.ui-chart-vertical .ui-chart-label { width: 100%; font-size: 12px; padding-block: 6px }
+.ui-chart-track { display: flex; flex: 1; min-width: 0; gap: 2px }
+.ui-chart-track i { border-radius: 2px }
+.ui-chart-vertical .ui-chart-track {
+  flex: none;
+  align-items: end;
+  justify-content: center;
+  height: var(--plot-height);
+  width: 80%;
+}
+.ui-chart-vertical i { flex: 1; max-width: 30px; border-radius: 2px 2px 0 0 }
+.ui-chart-vertical .stacked { flex-direction: column-reverse; align-items: center; justify-content: flex-start; gap: 0 }
+.ui-chart-vertical .stacked i { flex: none; width: 100%; border-radius: 0 }
+.ui-chart-horizontal { display: grid; grid-template-columns: fit-content(35%) 1fr max-content; align-items: center }
+.ui-chart-horizontal .ui-chart-item {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: subgrid;
+  gap: 10px;
+  text-align: start;
+  padding: 7px 4px;
+}
+.ui-chart-horizontal .ui-chart-track {
+  flex-direction: column;
+  background: linear-gradient(to right, transparent var(--zero, -2px), var(--fg3) var(--zero, -2px), var(--fg3) calc(var(--zero, -2px) + 1px), transparent 0);
+}
+.ui-chart-horizontal .stacked { flex-direction: row; gap: 0; overflow: hidden; border-radius: 2px }
+.ui-chart-horizontal .stacked i { border-radius: 0 }
+.ui-chart-horizontal i { height: 12px }
+.ui-chart-horizontal b { text-align: right }
+.ui-chart-spark { width: 100%; height: 36px; display: block }
+.ui-chart-spark, .ui-chart-vertical svg { overflow: visible; fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round }
+.ui-chart-vertical:has(svg) .ui-chart-track { position: relative }
+.ui-chart-vertical:has(svg) i {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  transform: translateY(50%);
+}
+.ui-chart-matrix { border-collapse: separate; border-spacing: 2px }
+.ui-chart-matrix :is(th, td) { text-align: center; border: 0; padding: 8px 5px; white-space: nowrap }
+.ui-chart-matrix th:first-child { text-align: start; padding-inline-start: 0 }
+.ui-chart-matrix td {
+  border-radius: 2px;
+  background: var(--cell);
+  color: var(--text);
+}
+@supports (color: contrast-color(red)) {
+  .ui-chart-matrix td { color: contrast-color(var(--cell)) }
+}
+.ui-chart-axes > .ui-chart-scroll { margin-top: -6px; padding-top: 6px }
+.ui-chart-histogram .ui-chart-track { width: calc(100% - 2px) }
+.ui-chart-histogram i { max-width: none }
+.ui-chart-parts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+  align-items: center;
+  gap: var(--gap);
+}
+.ui-chart-circle { width: min(100%, 10rem); margin-inline: auto }
+.ui-chart-circle svg { display: block; width: 100%; transform: rotate(-90deg) }
+.ui-chart-circle circle { cursor: pointer; opacity: .66 }
+.ui-chart-circle circle:is(.selected, :hover) { opacity: 1 }
+.ui-chart-list { display: grid; gap: 2px }
+.ui-chart-list .ui-chart-item {
+  justify-content: space-between;
+  gap: 8px;
+  text-align: left;
+  padding: .4em .6em;
+}
+.ui-chart-list b { font-variant-numeric: tabular-nums }
+.ui-chart-axes:has(.ui-chart-scatter) { padding: 14px 2em 6px 0; gap: 12px 16px }
+.ui-chart-scatter {
+  position: relative;
+  height: var(--plot-height);
+  background:
+    linear-gradient(to right, var(--bg2) 1px, transparent 1px) 0 0 / calc(100% / var(--cols)) 100%,
+    linear-gradient(to top, var(--bg2) 1px, transparent 1px) 0 0 / 100% calc(100% / var(--rows));
+  border: solid var(--bg2);
+  border-width: 1px 1px 0 0;
+}
+.ui-chart-x {
+  position: relative;
+  grid-column: 2;
+  height: 1.55em;
+  font-size: 12px;
+  color: var(--fg3);
+}
+.ui-chart-x span { position: absolute; transform: translateX(-50%); white-space: nowrap }
+.ui-chart-point {
+  position: absolute;
+  transform: translate(-50%, 50%);
+  width: 24px;
+  height: 24px;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  border-radius: 50%;
+}
+.ui-chart-point::before {
+  content: "";
+  display: block;
+  margin: auto;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--ink);
+}
+.ui-chart-point:is(:hover, [aria-pressed=true])::before {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}

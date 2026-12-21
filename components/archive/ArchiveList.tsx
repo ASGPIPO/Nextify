@@ -24,7 +24,7 @@ function groupByMonth(posts: PostMeta[]): Map<string, PostMeta[]> {
 /** A single archive entry: post link + date. */
 function ArchiveListItem({ post }: { post: PostMeta }) {
   return (
-    <li>
+    <li className="post-list-entry">
       <Link className="link" href={postPath(post.slug)}>
         {post.title}
       </Link>

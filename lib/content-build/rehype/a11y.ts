@@ -11,15 +11,30 @@ const sizeCache = new Map<string, { width: number; height: number }>();
 // Cap max width to prevent layout breaking
 const MAX_IMG_WIDTH = 4096;
 
+const EXTERNAL_BASE = "https://external.invalid";
+
+function isExternalLink(href: string): boolean {
+  try {
+    const url = new URL(href, EXTERNAL_BASE);
+    return /^https?:$/.test(url.protocol) && url.origin !== EXTERNAL_BASE;
+  } catch {
+    return false;
+  }
+}
+
 export const rehypeA11y: Plugin<[], HastRoot> = () => {
   return (tree) => {
     // 1. Process <a> tags
     visit(tree, "element", (node: Element) => {
       if (node.tagName === "a") {
         const href = (node.properties?.href as string) || "";
+        if ((node.properties.dataFootnoteRef != null || node.properties.dataFootnoteBackref != null)
+          && /^#fn(ref)?-/.test(href)) {
+          node.properties.href = "#user-content-" + href.slice(1);
+        }
         
         // External links
-        if (href.startsWith("http://") || href.startsWith("https://") || href.startsWith("//")) {
+        if (isExternalLink(href) || node.properties?.target === "_blank") {
           node.properties = node.properties || {};
           node.properties.target = "_blank";
           

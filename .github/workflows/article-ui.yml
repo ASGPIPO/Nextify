@@ -1,0 +1,47 @@
+name: Article UI
+
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/article-ui.yml'
+      - 'app/posts/**'
+      - 'components/article/**'
+      - 'examples/intelligent-ui.md'
+      - 'lib/content-build/**'
+      - 'lib/content-types.ts'
+      - 'public/article-ui/**'
+      - 'scripts/build-content.ts'
+      - 'tests/e2e/**'
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  article-ui:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '25'
+          cache: npm
+      - run: npm ci --legacy-peer-deps
+      - run: npx tsx scripts/build-content.ts
+      - name: Run browser tests
+        env:
+          BASE_URL: http://127.0.0.1:3147
+        run: |
+          npm install --prefix "$RUNNER_TEMP/ui-test" --no-save --ignore-scripts playwright@1.63.0
+          export PLAYWRIGHT_MODULE="$RUNNER_TEMP/ui-test/node_modules/playwright/index.mjs"
+          PLAYWRIGHT_CHROMIUM="$(command -v google-chrome)"
+          export PLAYWRIGHT_CHROMIUM
+          test -x "$PLAYWRIGHT_CHROMIUM"
+          node_modules/.bin/next dev -H 127.0.0.1 -p 3147 &
+          server=$!
+          trap 'kill "$server"' EXIT
+          curl -fsS --retry 8 --retry-connrefused --retry-delay 1 "$BASE_URL/" -o /dev/null
+          node tests/e2e/article-ui.e2e.mjs

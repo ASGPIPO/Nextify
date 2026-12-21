@@ -5,15 +5,31 @@
   margin-left: 0.5rem;
   padding-left: var(--margin);
 }
-#main > .post-group > ul > li {
-  align-items: center;
+.post-list-entry {
+  align-items: baseline;
   display: flex;
-  flex-direction: row;
   justify-content: space-between;
   line-height: 1.6;
 }
-#main > .post-group > ul > li > time {
+.post-list-entry > a {
+  overflow-wrap: anywhere;
+}
+.post-list-entry > time {
+  flex-shrink: 0;
+  font-variant-numeric: tabular-nums;
   text-align: right;
+  white-space: nowrap;
+}
+@media screen and (max-width: 600px) {
+  .post-list-entry {
+    flex-direction: column;
+    margin-bottom: 0.6rem;
+  }
+  .post-list-entry > time {
+    margin-left: 0;
+    font-size: 0.85rem;
+    text-align: left;
+  }
 }
 @media screen and (min-width: 768px) {
   #main > .post-group > ul {

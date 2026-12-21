@@ -8,7 +8,7 @@ function timestamp(date: string): number {
 export function createContentCatalogs(rawPosts: readonly RawPost[]) {
   const bySlug = new Map(rawPosts.map((post) => [post.slug, post]));
   const allPosts = rawPosts
-    .map(({ slug, slugSegments, frontmatter }) => ({ slug, slugSegments, ...frontmatter }))
+    .map(({ slug, slugSegments, path, frontmatter }) => ({ slug, slugSegments, path, ...frontmatter }))
     .sort((a, b) => timestamp(b.date) - timestamp(a.date));
 
   function catalog(posts: readonly PostMeta[], includeUnpublished: boolean) {

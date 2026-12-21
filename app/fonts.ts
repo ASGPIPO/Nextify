@@ -50,23 +50,23 @@ const latinModernRomanVariants = localFont({
 
 // Code font: regular face preloaded for the first screen, italic face on
 // demand — same family-pinning trick as the body font.
-const monoLisa = localFont({
+const latinModernMono = localFont({
   src: [
     {
-      path: "../public/fonts/monalisa-normal.woff2",
+      path: "../public/fonts/lmmono-normal.woff",
       weight: "normal",
       style: "normal",
     },
   ],
   variable: "--font-lmmono",
   display: "swap",
-  declarations: [{ prop: "font-family", value: "monoLisa" }],
+  declarations: [{ prop: "font-family", value: "latinModernMono" }],
 });
 
-const monoLisaBold = localFont({
+const latinModernMonoBold = localFont({
   src: [
     {
-      path: "../public/fonts/monalisa-bold.woff2",
+      path: "../public/fonts/lmmono-bold.woff",
       weight: "bold",
       style: "normal",
     },
@@ -74,13 +74,13 @@ const monoLisaBold = localFont({
   display: "swap",
   preload: false,
   adjustFontFallback: false,
-  declarations: [{ prop: "font-family", value: "monoLisa" }],
+  declarations: [{ prop: "font-family", value: "latinModernMono" }],
 });
 
-const monoLisaItalic = localFont({
+const latinModernMonoItalic = localFont({
   src: [
     {
-      path: "../public/fonts/monalisa-italic.woff2",
+      path: "../public/fonts/lmmono-italic.woff",
       weight: "normal",
       style: "italic",
     },
@@ -88,13 +88,23 @@ const monoLisaItalic = localFont({
   display: "swap",
   preload: false,
   adjustFontFallback: false,
-  declarations: [{ prop: "font-family", value: "monoLisa" }],
+  declarations: [{ prop: "font-family", value: "latinModernMono" }],
+});
+
+// Reading/UI sans for article body and the admin workspace. Latin comes from
+// Bricolage; CJK falls through to the platform's sans-serif faces.
+const bricolageGrotesque = localFont({
+  src: "../public/fonts/bricolage-grotesque-latin-wght-normal.woff2",
+  weight: "200 800",
+  variable: "--font-bricolage",
+  display: "swap",
+  preload: false,
 });
 
 // The *Variants fonts are referenced only through the CSS their calls emit;
 // mark the bindings as intentionally used.
 void latinModernRomanVariants;
-void monoLisaItalic;
-void monoLisaBold;
+void latinModernMonoItalic;
+void latinModernMonoBold;
 
-export const siteFontClassName = `${latinModernRoman.variable} ${monoLisa.variable}`;
+export const siteFontClassName = `${latinModernRoman.variable} ${latinModernMono.variable} ${bricolageGrotesque.variable}`;

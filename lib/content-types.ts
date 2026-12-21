@@ -14,6 +14,8 @@ export interface Frontmatter {
 interface PostSlug {
   slug: string;
   slugSegments: string[];
+  /** 仓库里的源文件路径（content/posts 下的相对路径），管理端编辑用 */
+  path: string;
 }
 
 /** Navigation link to the previous/next post. */
@@ -26,6 +28,8 @@ interface RenderedArticle {
   modifiedAt?: string;
   words: number;
   hasMath: boolean;
+  hasCharts: boolean;
+  hasUi: boolean;
   toc: TocItem[];
   html: string;
   prev?: PostNav | null;

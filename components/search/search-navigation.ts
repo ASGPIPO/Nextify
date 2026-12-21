@@ -24,3 +24,7 @@ export function searchDestination(slug: string, anchor: string | undefined, quer
   const detail: SearchGotoDetail = { pathname, q, hash };
   return { href: `${pathname}${qs}${hash}`, detail };
 }
+
+export function isDismissEscape(event: KeyboardEvent): boolean {
+  return event.key === "Escape" && !event.isComposing && event.keyCode !== 229;
+}

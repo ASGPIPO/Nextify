@@ -8,11 +8,8 @@ export function ImageViewer() {
   useEffect(() => {
     const imgs = Array.from(
       document.querySelectorAll<HTMLImageElement>("article.content img")
-    );
-
-    imgs.forEach((img) => {
-      img.style.cursor = "zoom-in";
-    });
+    ).filter(img => !img.closest("a, button"));
+    if (!imgs.length) return;
 
     const lightbox = new PhotoSwipeLightbox({
       pswpModule: () => import("photoswipe"),
@@ -27,32 +24,41 @@ export function ImageViewer() {
     lightbox.init();
 
     const handlers = imgs.map((img, i) => {
-      const onClick = (e: MouseEvent) => {
-        e.preventDefault();
-
+      const previousLabel = img.getAttribute("aria-label");
+      img.tabIndex = 0;
+      img.setAttribute("role", "button");
+      if (!previousLabel) img.setAttribute("aria-label", img.alt || `View image ${i + 1}`);
+      const open = () => {
         const dataSource = imgs.map((el) => ({
           src: el.currentSrc || el.src,
-          width: parseInt(el.getAttribute("width") || "0", 10) || el.naturalWidth,
-          height: parseInt(el.getAttribute("height") || "0", 10) || el.naturalHeight,
+          width: el.naturalWidth || Number(el.getAttribute("width")),
+          height: el.naturalHeight || Number(el.getAttribute("height")),
           alt: el.alt,
         }));
 
         lightbox.loadAndOpen(i, dataSource);
       };
 
-      img.addEventListener("click", onClick);
+      const onKeyDown = (e: KeyboardEvent) => {
+        if (e.key !== "Enter" && e.key !== " ") return;
+        e.preventDefault();
+        open();
+      };
+      img.addEventListener("click", open);
+      img.addEventListener("keydown", onKeyDown);
 
       return () => {
-        img.removeEventListener("click", onClick);
+        img.removeEventListener("click", open);
+        img.removeEventListener("keydown", onKeyDown);
+        img.removeAttribute("tabindex");
+        img.removeAttribute("role");
+        if (!previousLabel) img.removeAttribute("aria-label");
       };
     });
 
     return () => {
       handlers.forEach((cleanup) => cleanup());
       lightbox.destroy();
-      imgs.forEach((img) => {
-        img.style.cursor = "";
-      });
     };
   }, []);
 

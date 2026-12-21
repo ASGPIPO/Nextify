@@ -5,6 +5,7 @@ import "@/components/article/code-copy.css";
 import "@/components/archive/archive.css";
 import "@/components/search/search.css";
 import { Providers } from "@/components/site/ThemeProvider";
+import { Scrollbars } from "@/components/site/Scrollbars";
 import { Header } from "@/components/site/Header";
 import { Footer } from "@/components/site/Footer";
 import { siteConfig } from "@/blog.config";
@@ -32,6 +33,7 @@ export default function RootLayout({
     <html lang="en" data-scroll-behavior="smooth" suppressHydrationWarning className={siteFontClassName}>
       <body>
         <Providers>
+          <Scrollbars />
           <div id="wrapper">
             {/* header h1 defaults to siteConfig.description */}
             <Header title={headerTitle} />

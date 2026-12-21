@@ -14,15 +14,13 @@ import fs from "node:fs/promises";
 import type { Dirent } from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
-import { parseFrontmatter } from "../lib/content-build/frontmatter";
-import { fileToSlug } from "../lib/content-build/slugify";
-import { renderMarkdown, renderMarkdownWithMeta } from "../lib/content-build/mdx";
+import { parseFrontmatter, splitFrontmatter } from "../lib/frontmatter";
+import { fileToSlug } from "../lib/frontmatter/slug";
+import { validatePostSlugs } from "../lib/content-build/slugify";
+import { renderMarkdownWithMeta } from "../lib/content-build/mdx";
 import type { SearchSection } from "../lib/content-build/mdx";
 import type { RawPost } from "../lib/content-types";
 import { isPublic } from "../lib/content-types";
-import type { TocItem } from "../lib/toc";
-import { countWords } from "../lib/format";
-import matter from "gray-matter";
 import sharp from "sharp";
 import MiniSearch from "minisearch";
 import { searchOptions } from "../lib/search/index-options";
@@ -96,7 +94,7 @@ const CONVERTIBLE_EXTS = new Set([".png", ".jpg", ".jpeg"]);
 // Manual escape hatch: bump to force a full MD cache bust even when the tracked
 // pipeline sources below are unchanged (e.g. an npm dependency upgrade changed
 // rendering). Pipeline source edits are picked up automatically via the digest.
-const MD_CACHE_VERSION = "1";
+const MD_CACHE_VERSION = "3";
 
 // Render pipeline sources whose content is folded into the MD cache key: editing
 // any of them changes the rendered HTML, so stale cached HTML must be busted
@@ -104,11 +102,13 @@ const MD_CACHE_VERSION = "1";
 // Mirrors the import graph of lib/content-build/mdx.ts (the pipeline + every custom plugin it
 // wires in); type-only imports are excluded — they cannot change runtime output.
 const MD_PIPELINE_SOURCES = [
+  "lib/format.ts",
   "lib/content-build/mdx.ts",
   "lib/content-build/obsidian-images.ts",
   "lib/content-build/rehype-code-copy.ts",
   "lib/content-build/rehype/a11y.ts",
   "lib/content-build/rehype/chinese-strong.ts",
+  "lib/content-build/rehype/html-chart.ts",
   "lib/content-build/rehype/mermaid.ts",
   "lib/content-build/rehype/shiki.ts",
   "lib/content-build/rehype/wrap-tables.ts",
@@ -226,11 +226,16 @@ async function main() {
     .substring(0, 16);
   // Pipeline source digest: computed once here, reused by every post's cache key.
   const pipelineDigest = await pipelineSourceDigest();
-  const files = await walkMd(POSTS_DIR);
+  const files = (await walkMd(POSTS_DIR)).map((absolutePath) => {
+    const rel = path.relative(POSTS_DIR, absolutePath).split(path.sep).join("/");
+    return { absolutePath, rel, file: `content/posts/${rel}`, slug: fileToSlug(rel) };
+  });
+  validatePostSlugs(files);
 
   // Per-post section text for the search index. Kept out of RawPost so it never reaches
   // the runtime bundle (posts-data.ts).
   const sectionsBySlug = new Map<string, SearchSection[]>();
+  const unresolvedImagesBySlug = new Map<string, string[]>();
 
   const MD_CACHE_DIR = path.join(OUT_DIR, "md");
   await fs.mkdir(MD_CACHE_DIR, { recursive: true });
@@ -242,9 +247,8 @@ async function main() {
 
   const posts: RawPost[] = [];
 
-  await runWithConcurrency(files, CONCURRENCY, async (file) => {
-    const rel = path.relative(POSTS_DIR, file);
-    const raw = await fs.readFile(file, "utf8");
+  await runWithConcurrency(files, CONCURRENCY, async ({ absolutePath, rel, file, slug }) => {
+    const raw = await fs.readFile(absolutePath, "utf8");
     
     const cacheKey = crypto
       .createHash("sha256")
@@ -265,27 +269,19 @@ async function main() {
       const msg = e instanceof Error ? e.message : String(e);
       throw new Error(`Frontmatter validation failed [${rel}]: ${msg}`);
     }
-    const slug = fileToSlug(rel);
 
-    let html: string;
-    let toc: TocItem[];
-    let sections: SearchSection[];
-
+    let rendered: Awaited<ReturnType<typeof renderMarkdownWithMeta>>;
     try {
-      const cached = JSON.parse(await fs.readFile(cachePath, "utf8"));
-      html = cached.html;
-      toc = cached.toc;
-      sections = cached.sections;
+      rendered = JSON.parse(await fs.readFile(cachePath, "utf8"));
     } catch {
-      const rendered = await renderMarkdownWithMeta(content, imageMap);
-      html = rendered.html;
-      toc = rendered.toc;
-      sections = rendered.sections;
+      rendered = await renderMarkdownWithMeta(content, imageMap);
       await fs.writeFile(cachePath, JSON.stringify(rendered), "utf8");
     }
+    const { html, toc, sections, words, hasMath, hasCharts, hasUi, unresolvedImages } = rendered;
 
     // Sections feed the search index only (not serialized into posts-data.ts).
     sectionsBySlug.set(slug, sections);
+    if (unresolvedImages.length) unresolvedImagesBySlug.set(slug, unresolvedImages);
     // Warn on unexpanded obsidian links
     if (html.includes("![" + "[")) {
       console.warn(
@@ -296,11 +292,13 @@ async function main() {
     posts.push({
       slug,
       slugSegments: slug.split("/"),
+      path: file,
       frontmatter,
-      modifiedAt: await getPostModifiedAt(file),
-      // Pre-calculate word count
-      words: countWords(content),
-      hasMath: content.includes("$") || content.includes("\\begin{"),
+      modifiedAt: await getPostModifiedAt(absolutePath),
+      words,
+      hasMath,
+      hasCharts,
+      hasUi,
       toc,
       html,
     });
@@ -338,23 +336,52 @@ async function main() {
       throw e;
     }
   }
-  const parsedIndex = matter(indexMd);
+  const parsedIndex = splitFrontmatter(indexMd);
   const [topMd, bottomMd] = parsedIndex.content.split("_RECENT_POSTS_PLACEHOLDER_");
-  const topHtml = await renderMarkdown(topMd, imageMap);
-  const bottomHtml = bottomMd ? await renderMarkdown(bottomMd, imageMap) : "";
+  const top = await renderMarkdownWithMeta(topMd, imageMap);
+  const bottom = bottomMd ? await renderMarkdownWithMeta(bottomMd, imageMap) : null;
+  const indexRel = path.relative(process.cwd(), INDEX_MD_PATH);
+  const imageRefs = (published: boolean) =>
+    posts
+      .filter((post) => isPublic(post.frontmatter) === published)
+      .flatMap((post) => (unresolvedImagesBySlug.get(post.slug) ?? []).map((src) => `${post.path}: ${src}`));
+  const unpublishedRefs = imageRefs(false);
+  if (unpublishedRefs.length) {
+    console.warn(
+      `[build-content] ⚠ unresolved image references in unpublished posts:\n${unpublishedRefs.map((ref) => `  ${ref}`).join("\n")}`,
+    );
+  }
+  const brokenImages = [
+    ...imageRefs(true),
+    ...[...top.unresolvedImages, ...(bottom?.unresolvedImages ?? [])].map((src) => `${indexRel}: ${src}`),
+  ];
+  if (brokenImages.length) {
+    throw new Error(`Unresolved image references:\n${brokenImages.map((ref) => `  ${ref}`).join("\n")}`);
+  }
+  const indexModifiedAt = await getPostModifiedAt(INDEX_MD_PATH);
 
   await fs.mkdir(OUT_DIR, { recursive: true });
+
+  const uiAssets = await Promise.all(["base.css", "charts.css", "base.js", "charts.js", "widgets.js"].map(async file => {
+    const text = await fs.readFile(path.join("public", "article-ui", file), "utf8");
+    const tag = file.endsWith(".css") ? "style" : "script";
+    return `<${tag}>${text}</${tag}>`;
+  }));
 
   const output = `// AUTO-GENERATED
 // Pre-rendered content data.
 import type { RawPost } from "../lib/content-types";
 
+export const ARTICLE_UI = ${JSON.stringify(uiAssets.join("\n"))};
+
 export const POSTS: RawPost[] = ${JSON.stringify(posts)};
 
-export const INDEX_TOP_HTML: string = ${JSON.stringify(topHtml)};
-export const INDEX_BOTTOM_HTML: string = ${JSON.stringify(bottomHtml)};
+export const INDEX_TOP_HTML: string = ${JSON.stringify(top.html)};
+export const INDEX_BOTTOM_HTML: string = ${JSON.stringify(bottom?.html ?? "")};
 
 export const INDEX_FRONTMATTER = ${JSON.stringify(parsedIndex.data)};
+
+export const INDEX_MODIFIED_AT: string | undefined = ${JSON.stringify(indexModifiedAt)};
 `;
 
   await fs.writeFile(OUT_FILE, output, "utf8");

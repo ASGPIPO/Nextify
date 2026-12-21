@@ -3,7 +3,7 @@ import { Suspense, useEffect } from "react";
 import { useSearchParams } from "next/navigation";
 
 import { extractLandingTerms, findFirstLandingMatch } from "@/lib/search/landing-match";
-import { SEARCH_GOTO_EVENT, type SearchGotoDetail } from "./search-navigation";
+import { SEARCH_GOTO_EVENT, isDismissEscape, type SearchGotoDetail } from "./search-navigation";
 
 /**
  * Search-landing highlighting (批2, transient spec).
@@ -134,15 +134,25 @@ function startLandingLifecycle(mark: HTMLElement, root: HTMLElement) {
     if (activeLanding === lifecycle) activeLanding = null;
   };
 
+  let trailingScheduled = false;
   const correct = () => {
     if (disposed || !correcting) return;
     if (performance.now() - startedAt > CORRECTION_WINDOW_MS) {
       dispose();
       return;
     }
-    const now = performance.now();
-    if (now - lastCorrectionAt < CORRECTION_MIN_INTERVAL_MS) return;
-    lastCorrectionAt = now;
+    const wait = CORRECTION_MIN_INTERVAL_MS - (performance.now() - lastCorrectionAt);
+    if (wait > 0) {
+      if (!trailingScheduled) {
+        trailingScheduled = true;
+        addTimer(() => {
+          trailingScheduled = false;
+          correct();
+        }, wait);
+      }
+      return;
+    }
+    lastCorrectionAt = performance.now();
     target.scrollIntoView({ block: "center", behavior: "instant" });
   };
 
@@ -347,7 +357,7 @@ function SearchLandingInner() {
 
     // Escape tears the lifecycle down early: mark AND placeholder.
     const onKeydown = (event: KeyboardEvent) => {
-      if (event.key !== "Escape") return;
+      if (!isDismissEscape(event)) return;
       disposeActiveLanding();
       const root = document.querySelector<HTMLElement>(ROOT_SELECTOR);
       if (root) clearLandingMarks(root);

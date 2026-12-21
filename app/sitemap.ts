@@ -1,22 +1,33 @@
 import { MetadataRoute } from 'next';
-import { publishedContent } from '@/lib/server/content';
+import { homeContent, publishedContent } from '@/lib/server/content';
 import { POSTS_PATH, postPath } from '@/lib/routes';
 import { siteConfig } from '@/blog.config';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const postUrls = publishedContent.posts.map((post) => ({
-    url: `${siteConfig.url}${postPath(post.slug)}`,
-    lastModified: new Date(post.date),
-  }));
+  const postUrls = publishedContent.posts.flatMap(({ slugSegments }) => {
+    const post = publishedContent.getPost(slugSegments);
+    return post
+      ? [{ url: `${siteConfig.url}${postPath(post.slug)}`, lastModified: new Date(post.modifiedAt ?? post.date) }]
+      : [];
+  });
+  const newest = (times: number[]) => {
+    const time = Math.max(...times);
+    return Number.isFinite(time) && time > 0 ? new Date(time) : undefined;
+  };
+  const postTimes = postUrls.map((post) => post.lastModified.getTime());
+  const homeModified = newest([
+    ...postTimes,
+    homeContent.modifiedAt ? Date.parse(homeContent.modifiedAt) : 0,
+  ]);
 
   return [
     {
       url: siteConfig.url,
-      lastModified: new Date(),
+      lastModified: homeModified,
     },
     {
       url: `${siteConfig.url}${POSTS_PATH}`,
-      lastModified: new Date(),
+      lastModified: newest(postTimes),
     },
     ...postUrls,
   ];

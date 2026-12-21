@@ -14,9 +14,10 @@ button.copy-button {
   background-color: var(--bg1);
   color: var(--fg1);
   position: absolute;
-  top: calc((4px + var(--margin)) / 2);
-  right: calc((4px + var(--margin)) / 2);
+  top: 0.5rem;
+  right: 0.65rem;
   opacity: 0;
+  pointer-events: none;
   border: none;
   padding: 0.5rem;
   border-radius: var(--radius);
@@ -26,9 +27,15 @@ button.copy-button {
 }
 .code-wrapper:hover button.copy-button,
 .code-wrapper:focus-within button.copy-button,
-.code-wrapper.revealed button.copy-button,
 button.copy-button:focus-visible {
   opacity: 1;
+  pointer-events: auto;
+}
+@media (hover: none), (any-pointer: coarse) {
+  button.copy-button {
+    opacity: 1;
+    pointer-events: auto;
+  }
 }
 button.copy-button:hover {
   opacity: 1;

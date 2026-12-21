@@ -1,0 +1,438 @@
+/* ==========================================================================
+   /admin — 网页端写作
+
+   复用站点变量：--border 整框、--bg_s 面板/输入底色、--blue 交互强调、
+   --orange 仅作点缀。断点与站点一致（768）。
+   ========================================================================== */
+
+/* 写作是双栏工作区，阅读列放不下。只在 /admin 放宽 #wrapper。 */
+#wrapper:has(> .admin-layout) {
+  max-width: min(1120px, 100%);
+}
+
+.admin-layout {
+  display: grid;
+  grid-template-columns: clamp(12rem, 22vw, 15rem) minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+  min-height: 70vh;
+  font-family: var(--font-reading);
+}
+@media (max-width: 768px) {
+  .admin-layout {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}
+
+/* ---------- 左侧文章列表 ---------- */
+.admin-sidebar {
+  position: sticky;
+  top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-height: calc(100vh - 2rem);
+  min-width: 0;
+}
+@media (max-width: 768px) {
+  .admin-sidebar {
+    position: static;
+    max-height: none;
+  }
+  .admin-post-list {
+    max-height: 11rem;
+  }
+}
+.admin-new,
+.admin-search {
+  width: 100%;
+  padding: 0.45rem 0.6rem;
+  border: var(--border) solid var(--bg2);
+  border-radius: var(--radius);
+  background-color: var(--bg_s);
+  color: var(--fg1);
+  font: inherit;
+}
+.admin-new {
+  color: var(--blue);
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+.admin-new:hover:not(:disabled) {
+  background-color: var(--blue);
+  color: var(--bg_h);
+}
+.admin-search::placeholder {
+  color: var(--fg3);
+}
+.admin-search:focus,
+.admin-new:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+.admin-post-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  min-height: 0;
+  overflow-y: auto;
+  border: var(--border) solid var(--bg2);
+  border-radius: var(--radius);
+  background-color: var(--bg);
+}
+.admin-post-item {
+  display: block;
+  width: 100%;
+  padding: 0.5rem 0.65rem;
+  border: none;
+  border-bottom: 1px solid var(--bg1);
+  background: transparent;
+  color: var(--fg1);
+  text-align: left;
+  cursor: pointer;
+  font: inherit;
+  transition: background-color 0.2s ease;
+}
+.admin-post-item:last-child {
+  border-bottom: none;
+}
+.admin-post-item:hover:not(:disabled),
+.admin-post-item.active {
+  background-color: var(--bg_s);
+}
+.admin-post-item.active {
+  box-shadow: inset var(--border) 0 0 var(--blue);
+}
+.admin-post-item:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: -2px;
+}
+.admin-post-title {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--fg);
+}
+.admin-post-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  align-items: center;
+  margin-top: 0.1rem;
+  font-size: 0.8rem;
+  color: var(--fg3);
+}
+.admin-badge {
+  padding: 0 0.3rem;
+  border: 1px solid currentColor;
+  border-radius: var(--radius);
+  font-size: 0.72rem;
+  line-height: 1.4;
+}
+.admin-badge.draft {
+  color: var(--orange);
+}
+.admin-badge.private {
+  color: var(--purple);
+}
+
+/* ---------- 右侧编辑区 ---------- */
+.admin-main {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin: 0;
+  min-width: 0;
+}
+.admin-alert {
+  padding: 0.6rem 0.8rem;
+  border: var(--border) solid var(--bg2);
+  border-radius: var(--radius);
+  background-color: var(--bg_s);
+  color: var(--fg1);
+  font-size: 0.9rem;
+  overflow-wrap: anywhere;
+}
+.admin-alert.error {
+  border-color: var(--red);
+}
+.admin-alert.ok {
+  border-color: var(--green);
+}
+.admin-alert.deploy.pending,
+.admin-alert.deploy.unknown {
+  border-color: var(--blue);
+}
+.admin-alert.deploy.success {
+  border-color: var(--green);
+}
+.admin-alert.deploy.failed {
+  border-color: var(--red);
+}
+.admin-alert a {
+  color: var(--blue);
+  text-decoration: underline;
+}
+.admin-alert a:hover {
+  color: var(--blue-dim);
+  text-decoration: none;
+}
+.admin-conflict-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 0.6rem;
+}
+.admin-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.8rem 1.2rem;
+}
+@media (max-width: 640px) {
+  .admin-form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.admin-field {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  min-width: 0;
+}
+.admin-label {
+  font-size: 0.85rem;
+  color: var(--fg3);
+}
+.admin-input {
+  width: 100%;
+  min-width: 0;
+  padding: 0.45rem 0.6rem;
+  border: var(--border) solid var(--bg2);
+  border-radius: var(--radius);
+  background-color: var(--bg_s);
+  color: var(--fg);
+  font: inherit;
+}
+.admin-input::placeholder,
+.admin-tag-entry::placeholder {
+  color: var(--fg3);
+}
+.admin-input:focus,
+.admin-search:focus,
+.admin-tag-input:focus-within {
+  outline: none;
+  border-color: var(--blue);
+}
+.admin-input:disabled,
+.admin-tag-entry:disabled {
+  opacity: 0.6;
+}
+
+/* ---------- tag / category 输入器 ---------- */
+.admin-tag-input {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  align-items: center;
+  min-width: 0;
+  padding: 0.3rem 0.4rem;
+  border: var(--border) solid var(--bg2);
+  border-radius: var(--radius);
+  background-color: var(--bg_s);
+  cursor: text;
+}
+.admin-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  max-width: 100%;
+  padding: 0.1rem 0.3rem 0.1rem 0.45rem;
+  border-radius: var(--radius);
+  background-color: var(--bg);
+  color: var(--fg1);
+  font-size: 0.85rem;
+  overflow-wrap: anywhere;
+}
+.admin-tag button {
+  border: none;
+  background: transparent;
+  color: var(--fg3);
+  cursor: pointer;
+  font: inherit;
+  line-height: 1;
+  padding: 0 0.15rem;
+}
+.admin-tag button:hover:not(:disabled) {
+  color: var(--red);
+}
+.admin-tag button:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+.admin-tag-entry {
+  flex: 1 1 6rem;
+  min-width: 0;
+  border: none;
+  background: transparent;
+  color: var(--fg);
+  font: inherit;
+  padding: 0.2rem 0;
+}
+.admin-tag-entry:focus {
+  outline: none;
+}
+.admin-tag-suggestions {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 10;
+  width: 100%;
+  margin: 0.2rem 0 0;
+  padding: 0.2rem;
+  list-style: none;
+  max-height: 14rem;
+  overflow-y: auto;
+  border: var(--border) solid var(--bg2);
+  border-radius: var(--radius);
+  background-color: var(--bg);
+  box-shadow: 0 0.25rem 0.75rem color-mix(in srgb, var(--fg) 12%, transparent);
+}
+.admin-tag-suggestions li {
+  padding: 0.3rem 0.5rem;
+  border-radius: var(--radius);
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+.admin-tag-suggestions li.active,
+.admin-tag-suggestions li:hover {
+  background-color: var(--bg_s);
+}
+
+/* ---------- 开关 ---------- */
+.admin-flags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.5rem;
+  font-size: 0.9rem;
+  color: var(--fg2);
+}
+.admin-flags label {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+.admin-flags input[type="checkbox"] {
+  appearance: none;
+  -webkit-appearance: none;
+  flex: none;
+  width: 1rem;
+  height: 1rem;
+  margin: 0;
+  border: var(--border) solid var(--bg2);
+  border-radius: 2px;
+  background-color: var(--bg_s);
+  cursor: pointer;
+  transition: background-color 0.12s ease, border-color 0.12s ease;
+}
+.admin-flags input[type="checkbox"]:checked {
+  border-color: var(--blue);
+  background-color: var(--blue);
+}
+.admin-flags label:has(input:checked)::after {
+  content: "";
+  position: absolute;
+  left: 0.28rem;
+  top: 50%;
+  width: 0.42rem;
+  height: 0.22rem;
+  border-left: var(--border) solid var(--bg_s);
+  border-bottom: var(--border) solid var(--bg_s);
+  transform: translateY(-50%) rotate(-45deg);
+  pointer-events: none;
+}
+.admin-flags input[type="checkbox"]:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+.admin-flags input[type="checkbox"]:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+.admin-flags label:has(input:disabled) {
+  cursor: not-allowed;
+}
+
+/* ---------- 编辑器 ---------- */
+.admin-editor-shell {
+  height: 60vh;
+  min-height: 24rem;
+  border: var(--border) solid var(--bg2);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background-color: var(--bg_s);
+}
+@media (max-width: 768px) {
+  .admin-editor-shell {
+    height: 50vh;
+    min-height: 18rem;
+  }
+}
+.admin-editor-host,
+.admin-editor-host .cm-editor {
+  height: 100%;
+}
+.admin-editor-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: var(--fg3);
+}
+
+/* ---------- 底部操作 ---------- */
+.admin-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.6rem;
+}
+.admin-btn {
+  padding: 0.45rem 1rem;
+  border: var(--border) solid var(--bg2);
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--fg1);
+  cursor: pointer;
+  font: inherit;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+.admin-btn:hover:not(:disabled) {
+  border-color: var(--fg4);
+}
+.admin-btn.primary {
+  border-color: var(--blue);
+  color: var(--blue);
+}
+.admin-btn.primary:hover:not(:disabled) {
+  background-color: var(--blue);
+  color: var(--bg_h);
+}
+.admin-btn:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+.admin-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+@media (max-width: 768px) {
+  .admin-actions .admin-btn {
+    flex: 1;
+  }
+}

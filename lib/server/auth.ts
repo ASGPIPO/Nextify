@@ -3,10 +3,16 @@ import { cookies, draftMode } from 'next/headers';
 import { jwtVerify, createRemoteJWKSet } from 'jose';
 import { cache } from 'react';
 
-const getJWKS = cache((teamDomain: string) => {
-  const jwksUrl = new URL(`https://${teamDomain}.cloudflareaccess.com/cdn-cgi/access/certs`);
-  return createRemoteJWKSet(jwksUrl);
-});
+const jwksByTeam = new Map<string, ReturnType<typeof createRemoteJWKSet>>();
+
+function getJWKS(teamDomain: string) {
+  let jwks = jwksByTeam.get(teamDomain);
+  if (!jwks) {
+    jwks = createRemoteJWKSet(new URL(`https://${teamDomain}.cloudflareaccess.com/cdn-cgi/access/certs`));
+    jwksByTeam.set(teamDomain, jwks);
+  }
+  return jwks;
+}
 
 export async function verifyCloudflareAccess(token: string | undefined): Promise<boolean> {
   if (process.env.NODE_ENV === 'development' && process.env.LOCAL_ADMIN === '1') {
@@ -39,7 +45,7 @@ export async function verifyCloudflareAccess(token: string | undefined): Promise
       return true;
     }
 
-    console.debug(`User ${email} is not in admin list:`, ADMIN_EMAILS);
+    console.debug(`User ${email} is not in admin list`);
     return false;
   } catch (error) {
     console.error('JWT verification failed:', error);

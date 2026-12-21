@@ -8,6 +8,7 @@
  * otherwise; exits 0 with a notice when optional tooling is missing).
  */
 import { loadPlaywrightOrSkip } from "./_env.mjs";
+import { openSearch } from "./_search.mjs";
 
 const BASE = "http://localhost:3000";
 const { chromium, chromiumPath: EXECUTABLE } = await loadPlaywrightOrSkip();
@@ -29,8 +30,7 @@ try {
   await page.goto(BASE, { waitUntil: "load" });
 
   // 1. Open search modal with Ctrl+K
-  await page.keyboard.press("Control+k");
-  await page.waitForSelector(".search-dialog", { state: "visible" });
+  await openSearch(page);
   console.log("✔ Search modal opened via Ctrl+K");
 
   // 2. Type "lock" into search input

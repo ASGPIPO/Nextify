@@ -11,15 +11,17 @@ import rehypeKatex from "rehype-katex";
 import rehypeSlug from "rehype-slug";
 import rehypeStringify from "rehype-stringify";
 import { rehypeChineseStrong } from "./rehype/chinese-strong.ts";
+import { createHtmlCharts } from "./rehype/html-chart.ts";
 import { rehypeMermaidPlaceholder } from "./rehype/mermaid.ts";
 import { rehypeShikiGruvbox } from "./rehype/shiki.ts";
 import { rehypeWrapTables } from "./rehype/wrap-tables.ts";
 import { rehypeA11y } from "./rehype/a11y.ts";
 import { rehypeCodeCopy } from "./rehype-code-copy.ts";
 import { remarkObsidian } from "./obsidian-images.ts";
-import { visit } from "unist-util-visit";
+import { EXIT, visit } from "unist-util-visit";
 import type { Plugin } from "unified";
 import type { Element, Root as HastRoot, Text, Node } from "hast";
+import { countWords } from "../format.ts";
 import type { TocItem } from "../toc.ts";
 
 /**
@@ -37,6 +39,7 @@ const VALID_VIDEO_SRC = /\.(mp4|webm|ogg)(\?.*)?$/i;
 
 const REHYPE_SANITIZE_SCHEMA: RehypeSanitizeOptions = {
   ...defaultSchema,
+  protocols: { ...defaultSchema.protocols, poster: ["http", "https"] },
   tagNames: [
     ...(defaultSchema.tagNames ?? []),
     "u",
@@ -53,7 +56,9 @@ const REHYPE_SANITIZE_SCHEMA: RehypeSanitizeOptions = {
     input: ["type", "checked", "disabled"],
     font: ["color", "size", "face"],
     img: [...(defaultSchema.attributes?.img ?? []), "alt", "title", "width", "height"],
-    a: [...(defaultSchema.attributes?.a ?? []), "target", "rel"],
+    a: [...(defaultSchema.attributes?.a ?? []), "target", "rel", ["id", /^fnref-/]],
+    li: [...(defaultSchema.attributes?.li ?? []), ["id", /^fn-/]],
+    h2: [...(defaultSchema.attributes?.h2 ?? []), ["id", "footnote-label"]],
     svg: ["xmlns", "viewBox", "width", "height", "aria-hidden", "fill"],
     path: ["d", "fill"],
     video: [
@@ -83,20 +88,34 @@ const REHYPE_SANITIZE_SCHEMA: RehypeSanitizeOptions = {
 };
 
 
-const rehypeReplaceImages: Plugin<[{ imageMap?: Map<string, string> }], HastRoot> = (options) => {
+const EXTERNAL_IMAGE_SRC = /^(?:https?:|data:|\/\/)/i;
+
+interface ImageOptions {
+  imageMap?: Map<string, string>;
+  unresolved: string[];
+}
+
+const rehypeReplaceImages: Plugin<[ImageOptions], HastRoot> = ({ imageMap, unresolved }) => {
   return (tree) => {
-    if (!options?.imageMap) return;
-    visit(tree, "element", (node: Element) => {
-      if (node.tagName === "img" && typeof node.properties?.src === "string") {
-        let normalizedUrl = node.properties.src.replace(/^[\.\/]+/, "");
-        try {
-          normalizedUrl = decodeURIComponent(normalizedUrl);
-        } catch {}
-        
-        if (options?.imageMap?.has(normalizedUrl)) {
-          node.properties.src = "/" + options.imageMap.get(normalizedUrl);
-        }
+    if (!imageMap) return;
+    const rewrite = (properties: Element["properties"], key: "src" | "poster") => {
+      const value = properties?.[key];
+      if (typeof value !== "string") return;
+      let normalizedUrl = value.replace(/^[\.\/]+/, "");
+      try {
+        normalizedUrl = decodeURIComponent(normalizedUrl);
+      } catch {}
+
+      const mapped = imageMap.get(normalizedUrl);
+      if (mapped) {
+        properties[key] = "/" + mapped;
+      } else if (!EXTERNAL_IMAGE_SRC.test(value)) {
+        unresolved.push(value);
       }
+    };
+    visit(tree, "element", (node: Element) => {
+      if (node.tagName === "img") rewrite(node.properties, "src");
+      else if (node.tagName === "video") rewrite(node.properties, "poster");
     });
   };
 };
@@ -275,26 +294,39 @@ const rehypeCollectMeta: Plugin<[{ toc: TocItem[]; sections: SearchSection[] }],
 export async function renderMarkdownWithMeta(
   source: string,
   imageMap?: Map<string, string>
-): Promise<{ html: string; toc: TocItem[]; sections: SearchSection[] }> {
+) {
   const holder: { toc: TocItem[]; sections: SearchSection[] } = { toc: [], sections: [] };
+  const unresolvedImages: string[] = [];
+  const { remarkCharts, rehypeCharts, charts } = createHtmlCharts();
+  let hasMath = false;
   const file = await unified()
     .use(remarkParse)
+    .use(remarkCharts)
     .use(remarkObsidian)
     .use(remarkGfm)
     .use(remarkGithubAlerts)
     .use(remarkMath)
     // remark-breaks: single newline to <br> to match Obsidian behavior. Place before rehype.
     .use(remarkBreaks)
-    .use(remarkRehype, { allowDangerousHtml: true })
+    // Let rehype-sanitize add the user-content- prefix to footnote IDs once.
+    .use(remarkRehype, { allowDangerousHtml: true, clobberPrefix: "" })
     .use(rehypeRaw)
-    .use(rehypeReplaceImages, { imageMap })
+    .use(rehypeReplaceImages, { imageMap, unresolved: unresolvedImages })
     .use(rehypeSanitize, REHYPE_SANITIZE_SCHEMA)
     .use(rehypeControlledMedia)
     .use(rehypeKatex, { strict: "ignore" })
+    .use(() => (tree: HastRoot) => {
+      visit(tree, "element", node => {
+        if (node.tagName !== "math") return;
+        hasMath = true;
+        return EXIT;
+      });
+    })
     .use(rehypeSlug)
     // Snapshot TOC + per-section text here: ids are final (rehypeSlug ran), and code is
     // still raw text (Shiki/Mermaid/code-copy run later). ids match the serialized HTML.
     .use(rehypeCollectMeta, holder)
+    .use(rehypeCharts)
     .use(rehypeChineseStrong)
     .use(rehypeMermaidPlaceholder)
     .use(rehypeShikiGruvbox)
@@ -303,7 +335,21 @@ export async function renderMarkdownWithMeta(
     .use(rehypeA11y)
     .use(rehypeStringify)
     .process(source);
-  return { html: String(file), toc: holder.toc, sections: holder.sections };
+  let start = 0;
+  let text = "";
+  for (const [offset, chart] of [...charts].sort(([a], [b]) => a - b)) {
+    text += source.slice(start, offset) + chart.title;
+    start = chart.end;
+  }
+  return {
+    html: String(file),
+    ...holder,
+    unresolvedImages,
+    words: countWords(text + source.slice(start)),
+    hasMath,
+    hasCharts: charts.size > 0,
+    hasUi: [...charts.values()].some(chart => chart.ui),
+  };
 }
 
 export async function renderMarkdown(

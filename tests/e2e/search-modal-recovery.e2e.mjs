@@ -17,6 +17,7 @@
  *   node tests/e2e/search-modal-recovery.e2e.mjs   (dev server on :3000)
  */
 import { loadPlaywrightOrSkip } from "./_env.mjs";
+import { openSearch } from "./_search.mjs";
 
 const BASE = "http://localhost:3000";
 const { chromium, chromiumPath } = await loadPlaywrightOrSkip();
@@ -77,8 +78,7 @@ async function scenario(mode) {
 
   // 1. Inject the failing worker, open the modal, type a query.
   await page.evaluate(() => window.__installFailingWorker());
-  await page.keyboard.press("Control+k");
-  await page.waitForSelector(".search-dialog", { state: "visible" });
+  await openSearch(page);
   await page.locator(".search-input").fill("lock");
 
   // 2. A failed Worker must fall back to main-thread search.
@@ -104,8 +104,7 @@ async function scenario(mode) {
   await page.keyboard.press("Escape");
   await page.waitForSelector(".search-dialog", { state: "hidden" });
   await page.evaluate(() => window.__restoreRealWorker());
-  await page.keyboard.press("Control+k");
-  await page.waitForSelector(".search-dialog", { state: "visible" });
+  await openSearch(page);
   await page.locator(".search-input").fill("lock");
   await page.waitForFunction(
     () =>
@@ -147,8 +146,7 @@ await scenario("error-event"); // worker.onerror path
     };
   });
   await page.goto(BASE + "/", { waitUntil: "load" });
-  await page.keyboard.press("Control+k");
-  await page.waitForSelector(".search-dialog", { state: "visible" });
+  await openSearch(page);
   await page.keyboard.press("Escape");
   await page.waitForSelector(".search-dialog", { state: "hidden" });
   await page.evaluate(() => {

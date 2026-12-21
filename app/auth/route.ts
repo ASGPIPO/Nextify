@@ -23,8 +23,12 @@ export async function GET(request: Request) {
   // would otherwise redirect off-site).
   const reqUrl = new URL(request.url);
   const raw = reqUrl.searchParams.get('redirect') || '/';
-  const target = new URL(raw, request.url);
-  const safe = target.origin === reqUrl.origin ? target : new URL('/', request.url);
+  const home = new URL('/', request.url);
+  let target = home;
+  try {
+    target = new URL(raw, request.url);
+  } catch {}
+  const safe = target.origin === reqUrl.origin ? target : home;
 
   return NextResponse.redirect(safe);
 }

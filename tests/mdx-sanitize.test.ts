@@ -51,7 +51,7 @@ test("GFM task list checkboxes survive sanitization", async () => {
 
 test("external links get target/rel hardening; relative links stay untouched", async () => {
   const html = await renderMarkdown(
-    "[ext](https://example.com/page) and [int](/archives/)",
+    "[ext](https://example.com/page) and [int](/archives/) and [schemeless](http:example.com) and [samescheme](https:example.com)",
   );
   assert.ok(
     html.includes(
@@ -60,6 +60,60 @@ test("external links get target/rel hardening; relative links stay untouched", a
   );
   // internal navigation must not receive target=_blank
   assert.ok(html.includes('<a href="/archives/">int</a>'));
+  assert.ok(
+    html.includes(
+      '<a href="http:example.com" target="_blank" rel="noopener noreferrer">schemeless</a>',
+    ),
+  );
+  assert.ok(html.includes('<a href="https:example.com">samescheme</a>'));
+});
+
+test("external-link hardening covers backslash-prefixed URLs and authored target=_blank", async () => {
+  const html = await renderMarkdown(
+    [
+      '<a href="\\\\evil.example" target="_blank">backslash</a>',
+      '<a href="/archives/" target="_blank">internal</a>',
+    ].join("\n\n"),
+  );
+  assert.ok(html.includes('<a href="\\\\evil.example" target="_blank" rel="noopener noreferrer">backslash</a>'));
+  assert.ok(html.includes('<a href="/archives/" target="_blank" rel="noopener noreferrer">internal</a>'));
+});
+
+test("video poster keeps only http(s) and relative URLs", async () => {
+  const html = await renderMarkdown(
+    [
+      '<video poster="javascript:alert(1)"></video>',
+      '<video poster="https://example.com/p.jpg"></video>',
+      '<video poster="/pics/p.jpg"></video>',
+    ].join("\n\n"),
+  );
+  assert.ok(!html.includes("javascript:"));
+  assert.ok(html.includes('poster="https://example.com/p.jpg"'));
+  assert.ok(html.includes('poster="/pics/p.jpg"'));
+});
+
+test("image pipeline rewrites known local images and reports the ones it cannot resolve", async () => {
+  const imageMap = new Map([["pics/ok.png", "0123456789abcdef.avif"]]);
+  const md = [
+    "![](pics/ok.png)",
+    "![](pics/missing.png)",
+    String.raw`<img src="E:\notes\diagram.png">`,
+    "![](https://example.com/remote.png)",
+    '<video poster="./pics/ok.png"></video>',
+    '<video poster="pics/missing-poster.png"></video>',
+    '<video poster="https://example.com/poster.jpg"></video>',
+  ].join("\n\n");
+  const rendered = await renderMarkdownWithMeta(md, imageMap);
+  assert.deepEqual(rendered.unresolvedImages, [
+    "pics/missing.png",
+    "E:\\notes\\diagram.png",
+    "pics/missing-poster.png",
+  ]);
+  assert.ok(rendered.html.includes('src="/0123456789abcdef.avif"'));
+  assert.ok(rendered.html.includes('poster="/0123456789abcdef.avif"'));
+  assert.ok(rendered.html.includes('poster="pics/missing-poster.png"'));
+  assert.ok(rendered.html.includes('poster="https://example.com/poster.jpg"'));
+  assert.deepEqual((await renderMarkdownWithMeta(md)).unresolvedImages, []);
 });
 
 /* ==================================================================== */
@@ -112,6 +166,15 @@ test("search extraction: KaTeX markup still dropped, prose kept", async () => {
   assert.ok(t.includes("after"));
   assert.ok(!t.includes("x^2"), "LaTeX source must stay out of the index");
   assert.ok(!t.includes("x2"), "KaTeX layout glyphs must stay out of the index");
+});
+
+test("footnotes link to their notes, repeated references and accessible label", async () => {
+  const html = await renderMarkdown("One[^a], two[^a].\n\n[^a]: A note.");
+  const links = [...html.matchAll(/href="#([^"]+)"/g)];
+  assert.equal(links.length, 4);
+  for (const [, target] of links) assert.ok(html.includes(`id="${target}"`), target);
+  assert.ok(html.includes('aria-describedby="user-content-footnote-label"'));
+  assert.ok(html.includes('id="user-content-footnote-label"'));
 });
 
 test("search extraction: code block text is still indexed", async () => {

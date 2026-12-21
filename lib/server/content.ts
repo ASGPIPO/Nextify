@@ -1,10 +1,11 @@
 import "server-only";
-import { INDEX_BOTTOM_HTML, INDEX_FRONTMATTER, INDEX_TOP_HTML, POSTS } from "../../.content-cache/posts-data.ts";
+import { INDEX_BOTTOM_HTML, INDEX_FRONTMATTER, INDEX_MODIFIED_AT, INDEX_TOP_HTML, POSTS } from "../../.content-cache/posts-data.ts";
 import { isAdmin } from "./auth.ts";
 import { createContentCatalogs } from "./content-catalog.ts";
 
 const { published: publishedContent, preview: previewContent } = createContentCatalogs(POSTS);
-export { publishedContent };
+export { publishedContent, previewContent };
+export { ARTICLE_UI } from "../../.content-cache/posts-data.ts";
 
 export async function getRequestContent() {
   return (await isAdmin()) ? previewContent : publishedContent;
@@ -20,4 +21,5 @@ export const homeContent = {
   bottomHtml: INDEX_BOTTOM_HTML,
   title: typeof frontmatter.title === "string" ? frontmatter.title : undefined,
   description: typeof frontmatter.description === "string" ? frontmatter.description : undefined,
+  modifiedAt: typeof INDEX_MODIFIED_AT === "string" ? INDEX_MODIFIED_AT : undefined,
 };

@@ -1,6 +1,20 @@
 /* ==========================================================================
    Article Content Typography
    ========================================================================== */
+.content {
+  --f: 0.893rem; /* ~18px at 105% root size and 1.2 body zoom */
+  font-family: var(--font-reading);
+  font-size: var(--f);
+  line-height: 1.65;
+}
+.content [id] {
+  scroll-margin-top: 1rem;
+}
+.content > :first-child,
+.content blockquote > :first-child {
+  margin-top: 0;
+}
+
 .content .katex,
 .content .MathJax {
   font-size: 100% !important;
@@ -22,20 +36,35 @@
 .content a:hover {
   text-decoration: none;
 }
-.content a.footnote-ref {
+.content a[data-footnote-ref] {
   text-decoration: none;
 }
-.content a.footnote-ref::before {
+.content a[data-footnote-ref]::before {
   content: "[";
 }
-.content a.footnote-ref::after {
+.content a[data-footnote-ref]::after {
   content: "]";
+}
+.content .footnotes {
+  margin-top: 2rem;
+  border-top: 1px solid var(--bg2);
+  font-size: 0.9em;
+  line-height: 1.65;
+  color: var(--fg2);
+}
+.content .footnotes h2 {
+  margin-top: 1.25rem;
+  font-size: 1.15em;
+}
+.content .footnotes li:target,
+.content a[data-footnote-ref]:target {
+  background-color: var(--bg_s);
 }
 
 .content blockquote {
-  border-left: var(--orange) 3px solid;
-  color: var(--fg4);
-  padding: 0.75rem 1.5rem;
+  border-left: 2px solid color-mix(in srgb, var(--orange) 55%, var(--bg_s));
+  color: var(--fg2);
+  padding: 0.65rem 1rem;
   margin-block: 1.5rem;
   background-color: var(--bg_s);
   border-radius: 0 6px 6px 0;
@@ -50,37 +79,29 @@
   border: none;
   border-radius: 0;
   font-family: var(--font-lmmono), Consolas, Monaco, ui-monospace, monospace;
-  font-size: 0.85em; /* Reduce font size for better density */
-  line-height: 1.45; /* Compact code line height */
+  font-size: 0.85em;
+  line-height: 1.6;
   position: relative;
   overflow-x: auto;
   overflow-y: auto;
-  max-height: min(68vh, 1000px);
+  max-height: min(56dvh, 48rem);
   white-space: pre-wrap;
   word-wrap: break-word;
-  padding: 0.875rem 1rem; /* Reduce padding */
-  --code-scrollbar-thumb: transparent;
-  scrollbar-width: thin;
-  scrollbar-color: var(--code-scrollbar-thumb) transparent;
+  padding: 0.875rem 2.65rem 0.875rem 0.9rem;
   scrollbar-gutter: stable;
   transition: scrollbar-color 0.2s ease;
 }
-.content pre.is-code-scrolling {
-  --code-scrollbar-thumb: var(--fg4);
+@supports not selector(::-webkit-scrollbar) {
+  .content pre {
+    scrollbar-color: var(--scrollbar-thumb) transparent;
+  }
 }
 .content pre::-webkit-scrollbar {
-  width: 8px;
-  height: 8px;
-  background: transparent;
+  width: 9px;
+  height: 9px;
 }
 .content pre::-webkit-scrollbar-thumb {
-  background-color: var(--code-scrollbar-thumb);
-  border: 2px solid transparent;
-  background-clip: padding-box;
-  border-radius: 999px;
-}
-.content pre.is-code-scrolling::-webkit-scrollbar-thumb:hover {
-  background-color: var(--fg3);
+  border-width: 3px;
 }
 .content pre::-webkit-scrollbar-track {
   background: transparent;
@@ -115,13 +136,14 @@
    (an earlier unscoped .content code shrank block <code> to 0.85em while
    the line-height lived on pre at 1em, inflating every line box). */
 .content :not(pre) > code {
-  background-color: var(--bg_s);
+  background-color: color-mix(in srgb, var(--fg1) 8%, var(--bg));
   border-radius: 4px;
   font-family: var(--font-lmmono), Courier, monospace;
-  font-size: 0.85em;
-  padding: 0.15em 0.35em;
-  margin: 0 0.15em;
-  vertical-align: 0.05em;
+  font-size: 0.87em;
+  padding: 0.12em 0.3em;
+  margin: 0 0.08em;
+  overflow-wrap: anywhere;
+  box-decoration-break: clone;
 }
 .content mark {
   background-color: var(--bg_s);
@@ -156,13 +178,13 @@
 /* Outer wrapper for tables to allow horizontal scrolling */
 .content .table-wrapper {
   overflow-x: auto;
-  margin-bottom: var(--margin);
+  margin-block: 1.2em;
   border-radius: 6px;
   box-shadow: 0 1px 3px rgba(0,0,0,0.1);
   border: 1px solid var(--bg2);
 }
 .content .code-wrapper {
-  margin-block: var(--margin);
+  margin-block: 1.2em;
 }
 .darkmode .content .table-wrapper {
   box-shadow: 0 1px 3px rgba(0,0,0,0.5);
@@ -176,13 +198,16 @@
   border-collapse: collapse;
   border: none;
   font-size: 0.88em;
+  line-height: 1.6;
+  font-variant-numeric: tabular-nums;
 }
 .content table td,
 .content table th {
   border-bottom: 1px solid var(--bg2);
   min-width: 6rem;
   max-width: 20rem;
-  padding: 0.6rem 0.7rem;
+  padding: 0.55em 0.8em;
+  vertical-align: top;
 }
 .content table th {
   background-color: var(--bg_s);
@@ -198,11 +223,14 @@
 
 .content ol,
 .content ul {
-  margin-left: 1.5rem;
-  line-height: 1.75;
-  /* Kill the UA's default margin-block (~1em) — it stacked on top of the
-     1.5rem block bottom-margin and made paragraph→list junctions ~41px. */
-  margin-block: 0;
+  margin-left: 1.45em;
+}
+.content li + li {
+  margin-top: 0.125em;
+}
+.content li > :is(ul, ol),
+.content li > p:not(:last-child) {
+  margin-block: 0.25em;
 }
 .content dt {
   font-weight: bold;
@@ -219,7 +247,10 @@
 .content ul,
 .content dl,
 .content video {
-  margin-bottom: 1rem;
+  margin-bottom: 0.95em;
+}
+.content p:has(+ :is(ul, ol)) {
+  margin-bottom: 0.4em;
 }
 
 .content h1,
@@ -229,8 +260,15 @@
 .content h5,
 .content h6 {
   line-height: 1.4;
-  margin-top: 2rem;
-  margin-bottom: 1rem;
+  margin-top: 1.8rem;
+  margin-bottom: 0.7rem;
+}
+.content :is(h3, h4, h5, h6) {
+  margin-top: 1.25rem;
+  margin-bottom: 0.4rem;
+}
+.content :is(h2, h3) + :is(h3, h4) {
+  margin-top: 0.9rem;
 }
 
 /* Golden ratio font size */
@@ -238,10 +276,10 @@
   font-size: calc(var(--f) * 2.618); /* f * phi² */
 }
 .content h2 {
-  font-size: calc(var(--f) * 2.058); /* f * phi^1.5 */
+  font-size: 1.6em;
 }
 .content h3 {
-  font-size: calc(var(--f) * 1.618); /* f * phi */
+  font-size: 1.4em;
 }
 .content h4 {
   font-size: calc(var(--f) * 1.272); /* f * sqrt(phi) */
@@ -259,13 +297,16 @@
   border-radius: 6px;
   box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
 }
+.content img[role="button"] {
+  cursor: zoom-in;
+  scroll-margin-top: 4.5rem;
+}
+.content img[role="button"]:focus-visible {
+  outline: 2px solid var(--orange);
+  outline-offset: 3px;
+}
 .darkmode .content img {
   box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.5);
-}
-
-.content p {
-  /* Use align start for proper CJK typography */
-  line-height: 1.75;
 }
 
 /* Restore standard bold weight */
@@ -310,6 +351,18 @@
   counter-increment: section-h6;
   content: counter(section-h2) "." counter(section-h3) "." counter(section-h4) "."
     counter(section-h5) "." counter(section-h6) " ";
+}
+
+.content iframe.html-chart {
+  zoom: calc(1 / 1.2);
+  display: block;
+  width: 100%;
+  border: 0;
+  margin-block: 1.2em;
+}
+
+@media (scripting: none) {
+  .content iframe.html-chart { display: none }
 }
 
 /* Controlled external media & video styling */

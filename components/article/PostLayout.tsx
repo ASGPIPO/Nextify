@@ -8,6 +8,7 @@ import { CodeCopyWrapper } from "./CodeCopyWrapper";
 import { ImageViewer } from "./ImageViewer";
 import { BackToTop } from "./BackToTop";
 import { MermaidRenderer } from "./MermaidRenderer";
+import { HtmlCharts } from "./HtmlCharts";
 import { CalendarIcon, WordsIcon, ClockIcon } from "@/components/icons";
 import { HashScroll } from "./HashScroll";
 import { SearchLanding } from "@/components/search/SearchLanding";
@@ -18,9 +19,10 @@ import dynamic from "next/dynamic";
 
 const MathStyles = dynamic(() => import("./MathStyles").then((mod) => mod.MathStyles));
 
-export function PostLayout({ post, pathSlug }: { post: Post; pathSlug: string }) {
+export function PostLayout({ post, pathSlug, uiAssets }: { post: Post; pathSlug: string; uiAssets: string }) {
   const { html, next, prev, toc, words } = post;
   const readingMins = readingTime(words);
+  const tags = post.tags.filter((tag) => taxonomySlug(tag));
   return (
     <main id="main" className="post">
       <HashScroll key={pathSlug} />
@@ -40,9 +42,9 @@ export function PostLayout({ post, pathSlug }: { post: Post; pathSlug: string })
         </div>
       </div>
 
-      {post.tags.length > 0 && (
+      {tags.length > 0 && (
         <div className="post-tags">
-          {post.tags.map((t) => (
+          {tags.map((t) => (
             <Link
               key={t}
               className="link tag"
@@ -54,18 +56,20 @@ export function PostLayout({ post, pathSlug }: { post: Post; pathSlug: string })
         </div>
       )}
 
-      {toc.length > 0 && <TocSidebar toc={toc} />}
-
       {/* Load KaTeX CSS dynamically only if the post contains math */}
       {post.hasMath && <MathStyles />}
 
-      <CodeCopyWrapper>
-        <article
-          className={post.numbered ? "content numbered-subtitles" : "content"}
-          dangerouslySetInnerHTML={{ __html: html }}
-          suppressHydrationWarning
-        />
-      </CodeCopyWrapper>
+      <div className="post-body">
+        {toc.length > 0 && <TocSidebar toc={toc} />}
+        <CodeCopyWrapper>
+          {post.hasCharts && <HtmlCharts key={pathSlug} assets={uiAssets} />}
+          <article
+            className={post.numbered ? "content numbered-subtitles" : "content"}
+            dangerouslySetInnerHTML={{ __html: html }}
+            suppressHydrationWarning
+          />
+        </CodeCopyWrapper>
+      </div>
 
       {post.modifiedAt && new Date(post.modifiedAt) > new Date(post.date) &&
         formatDate(post.modifiedAt) !== formatDate(post.date) && (

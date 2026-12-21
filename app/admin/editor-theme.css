@@ -1,0 +1,146 @@
+/* ==========================================================================
+   /admin CodeMirror 主题
+
+   颜色全部映射到 app/globals.css 的 Gruvbox 变量，.darkmode 切换时无需
+   重建 EditorView。结构选择器统一加 .admin-editor-host .cm-editor 前缀，
+   以便压过 CodeMirror baseTheme 注入的默认（浅色）样式。
+   ========================================================================== */
+
+.admin-editor-host {
+  /* 结构性配色 */
+  --cm-bg: var(--bg_s);
+  --cm-fg: var(--fg1);
+  --cm-gutter-bg: var(--bg_s);
+  --cm-gutter-fg: var(--fg4);
+  --cm-border: var(--bg2);
+  --cm-active-line: color-mix(in srgb, var(--bg) 60%, transparent);
+  --cm-active-gutter: var(--bg);
+  --cm-selection: color-mix(in srgb, var(--blue) 30%, transparent);
+  --cm-selection-focused: color-mix(in srgb, var(--blue) 42%, transparent);
+  --cm-cursor: var(--fg);
+  --cm-matching: color-mix(in srgb, var(--aqua) 30%, transparent);
+  --cm-nonmatching: color-mix(in srgb, var(--red) 28%, transparent);
+
+  /* 语法高亮：由 MarkdownEditor.tsx 的 HighlightStyle 引用 */
+  --cm-heading: var(--orange);
+  --cm-strong: var(--red);
+  --cm-emphasis: var(--aqua);
+  --cm-link: var(--blue);
+  --cm-url: var(--blue);
+  --cm-code: var(--green);
+  --cm-quote: var(--fg4);
+  --cm-keyword: var(--purple);
+  --cm-string: var(--green);
+  --cm-comment: var(--fg4);
+  --cm-meta: var(--purple);
+  --cm-list: var(--orange);
+  --cm-strikethrough: var(--fg3);
+  --cm-marker: var(--fg4);
+}
+
+.admin-editor-host .cm-editor {
+  height: 100%;
+  min-width: 0;
+  background-color: var(--cm-bg);
+  color: var(--cm-fg);
+  font-family: var(--font-lmmono), Consolas, Monaco, ui-monospace, monospace;
+  font-size: var(--f);
+  line-height: 1.45;
+}
+
+.admin-editor-host .cm-editor.cm-focused {
+  outline: none;
+}
+
+.admin-editor-host .cm-editor > .cm-scroller {
+  font-family: inherit;
+  line-height: inherit;
+  overflow-x: hidden;
+}
+
+.admin-editor-host .cm-editor .cm-content {
+  padding: 0.875rem 1rem;
+  caret-color: var(--cm-cursor);
+}
+
+.admin-editor-host .cm-editor .cm-content ::selection {
+  background-color: var(--cm-selection);
+  color: inherit;
+}
+
+.admin-editor-host .cm-editor .cm-line {
+  padding: 0;
+}
+
+.admin-editor-host .cm-editor .cm-gutters {
+  padding: 0.875rem 0;
+  background-color: var(--cm-gutter-bg);
+  color: var(--cm-gutter-fg);
+  border-right: 1px solid var(--cm-border);
+  font-size: 0.85em;
+}
+
+.admin-editor-host .cm-editor .cm-lineNumbers .cm-gutterElement {
+  padding: 0 0.5rem 0 0.75rem;
+  min-width: 2ch;
+}
+
+.admin-editor-host .cm-editor .cm-activeLine {
+  background-color: var(--cm-active-line);
+}
+
+.admin-editor-host .cm-editor .cm-activeLineGutter {
+  background-color: var(--cm-active-gutter);
+  color: var(--cm-fg);
+}
+
+.admin-editor-host .cm-editor .cm-selectionBackground {
+  background-color: var(--cm-selection);
+}
+
+.admin-editor-host
+  .cm-editor.cm-focused
+  > .cm-scroller
+  > .cm-selectionLayer
+  .cm-selectionBackground,
+.admin-editor-host .cm-editor .cm-selectionMatch {
+  background-color: var(--cm-selection-focused);
+}
+
+.admin-editor-host
+  .cm-editor.cm-focused
+  > .cm-scroller
+  > .cm-cursorLayer
+  .cm-cursor {
+  border-left-color: var(--cm-cursor);
+}
+
+.admin-editor-host .cm-editor.cm-focused .cm-matchingBracket {
+  background-color: var(--cm-matching);
+  outline: 1px solid var(--cm-border);
+}
+
+.admin-editor-host .cm-editor.cm-focused .cm-nonmatchingBracket {
+  background-color: var(--cm-nonmatching);
+}
+
+/* 窄屏：软换行（EditorView.lineWrapping）之外再兜底一次，避免长 URL /
+   连续 CJK 撑出横向滚动条。 */
+@media (max-width: 480px) {
+  .admin-editor-host {
+    overflow: hidden;
+  }
+
+  .admin-editor-host .cm-editor .cm-content {
+    padding: 0.75rem 0.5rem;
+  }
+
+  .admin-editor-host .cm-editor .cm-gutters {
+    padding: 0.75rem 0;
+  }
+
+  .admin-editor-host .cm-editor .cm-lineNumbers .cm-gutterElement {
+    padding: 0 0.35rem;
+    min-width: 1.5ch;
+  }
+}
