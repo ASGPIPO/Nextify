@@ -1,10 +1,11 @@
 import type MiniSearch from "minisearch";
+import { withBasePath } from "../../lib/routes.ts";
 import type { SearchHit } from "../../lib/search/aggregate.ts";
 import { searchOptions } from "../../lib/search/index-options.ts";
 
 export async function loadSearchIndex(signal?: AbortSignal): Promise<MiniSearch<SearchHit>> {
   const [response, { default: MiniSearch }] = await Promise.all([
-    fetch("/search-index.json", { signal }),
+    fetch(withBasePath("/search-index.json"), { signal }),
     import("minisearch"),
   ]);
   if (!response.ok) throw new Error(`Search index request failed: ${response.status}`);

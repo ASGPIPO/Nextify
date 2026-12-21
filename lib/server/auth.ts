@@ -54,6 +54,10 @@ export async function verifyCloudflareAccess(token: string | undefined): Promise
 }
 
 export const isAdmin = cache(async () => {
+  if (process.env.STATIC_EXPORT === '1') {
+    return false;
+  }
+
   if (process.env.NODE_ENV === 'development' && process.env.LOCAL_ADMIN === '1') {
     return true;
   }

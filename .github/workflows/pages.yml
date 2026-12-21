@@ -1,0 +1,82 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+      - master
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    name: Build & Publish Pages
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '25'
+          cache: 'npm'
+
+      - name: Install Dependencies
+        run: npm ci --legacy-peer-deps
+
+      - name: Cache Content Build Artifacts
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: |
+            public/pics
+            .content-cache/md
+          key: content-${{ runner.os }}-${{ hashFiles('content/posts/**', 'content/pics/**') }}
+          restore-keys: |
+            content-${{ runner.os }}-
+
+      - name: Build Static Site for GitHub Pages
+        run: |
+          REPO_NAME="${GITHUB_REPOSITORY#*/}"
+          OWNER_LOWER="$(printf '%s' "$GITHUB_REPOSITORY_OWNER" | tr '[:upper:]' '[:lower:]')"
+          if [ "$REPO_NAME" = "${OWNER_LOWER}.github.io" ] || [ "$REPO_NAME" = "${GITHUB_REPOSITORY_OWNER}.github.io" ]; then
+            BASE_PATH=""
+            DEFAULT_URL="https://${OWNER_LOWER}.github.io"
+          else
+            BASE_PATH="/${REPO_NAME}"
+            DEFAULT_URL="https://${OWNER_LOWER}.github.io/${REPO_NAME}"
+          fi
+          export STATIC_EXPORT=1
+          export NEXT_PUBLIC_BASE_PATH="${BASE_PATH}"
+          export NEXT_PUBLIC_SITE_URL="${SITE_URL:-$DEFAULT_URL}"
+          export NEXT_PUBLIC_SITE_TITLE="${SITE_TITLE:-$REPO_NAME}"
+          export NEXT_PUBLIC_SITE_AUTHOR="${SITE_AUTHOR:-$GITHUB_REPOSITORY_OWNER}"
+          export NEXT_PUBLIC_SITE_GITHUB="${SITE_GITHUB:-https://github.com/$GITHUB_REPOSITORY_OWNER}"
+          export NEXT_PUBLIC_SITE_DESCRIPTION="${SITE_DESCRIPTION:-A minimalist blog built with Next.js}"
+          npm run build:pages
+        env:
+          SITE_TITLE: ${{ vars.SITE_TITLE }}
+          SITE_URL: ${{ vars.SITE_URL }}
+          SITE_AUTHOR: ${{ vars.SITE_AUTHOR }}
+          SITE_GITHUB: ${{ vars.SITE_GITHUB }}
+          SITE_DESCRIPTION: ${{ vars.SITE_DESCRIPTION }}
+          POSTS_PER_PAGE: ${{ vars.POSTS_PER_PAGE }}
+
+      - name: Deploy to gh-pages branch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git -C out init -b gh-pages
+          git -C out config user.name "github-actions[bot]"
+          git -C out config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C out add -A
+          git -C out commit -m "pages: deploy ${GITHUB_SHA::7}"
+          git -C out push --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" gh-pages

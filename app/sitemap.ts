@@ -3,6 +3,8 @@ import { homeContent, publishedContent } from '@/lib/server/content';
 import { POSTS_PATH, postPath } from '@/lib/routes';
 import { siteConfig } from '@/blog.config';
 
+export const dynamic = 'force-static';
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const postUrls = publishedContent.posts.flatMap(({ slugSegments }) => {
     const post = publishedContent.getPost(slugSegments);

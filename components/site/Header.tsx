@@ -3,7 +3,7 @@ import Link from "next/link";
 import { DarkModeToggle } from "./DarkModeToggle";
 import { BlogIcon, RssIcon, GitHubIcon } from "@/components/icons";
 import { SearchModal } from "@/components/search/SearchModal";
-import { POSTS_PATH } from "@/lib/routes";
+import { POSTS_PATH, withBasePath } from "@/lib/routes";
 
 import { siteConfig } from "@/blog.config";
 
@@ -16,7 +16,7 @@ const navItems: {
 }[] = [
   { name: "Blog", href: POSTS_PATH, Icon: BlogIcon },
   // XML is a static document, bypass Next.js RSC prefetching.
-  { name: "RSS", href: "/index.xml", Icon: RssIcon, native: true },
+  { name: "RSS", href: withBasePath("/index.xml"), Icon: RssIcon, native: true },
   {
     name: "GitHub",
     href: siteConfig.github,

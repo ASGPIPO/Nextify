@@ -22,6 +22,7 @@ import { EXIT, visit } from "unist-util-visit";
 import type { Plugin } from "unified";
 import type { Element, Root as HastRoot, Text, Node } from "hast";
 import { countWords } from "../format.ts";
+import { withBasePath } from "../routes.ts";
 import type { TocItem } from "../toc.ts";
 
 /**
@@ -108,7 +109,7 @@ const rehypeReplaceImages: Plugin<[ImageOptions], HastRoot> = ({ imageMap, unres
 
       const mapped = imageMap.get(normalizedUrl);
       if (mapped) {
-        properties[key] = "/" + mapped;
+        properties[key] = withBasePath("/" + mapped);
       } else if (!EXTERNAL_IMAGE_SRC.test(value)) {
         unresolved.push(value);
       }

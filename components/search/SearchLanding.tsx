@@ -2,6 +2,7 @@
 import { Suspense, useEffect } from "react";
 import { useSearchParams } from "next/navigation";
 
+import { withBasePath } from "@/lib/routes";
 import { extractLandingTerms, findFirstLandingMatch } from "@/lib/search/landing-match";
 import { SEARCH_GOTO_EVENT, isDismissEscape, type SearchGotoDetail } from "./search-navigation";
 
@@ -350,7 +351,7 @@ function SearchLandingInner() {
     // handles those, and pre-scrolling the CURRENT page would be a visible flash.
     const onGoto = (event: Event) => {
       const detail = (event as CustomEvent<SearchGotoDetail>).detail;
-      if (!detail || detail.pathname !== window.location.pathname) return;
+      if (!detail || withBasePath(detail.pathname) !== window.location.pathname) return;
       runLanding(detail.q, detail.hash);
     };
     window.addEventListener(SEARCH_GOTO_EVENT, onGoto);

@@ -8,6 +8,7 @@
     "predev": "tsx scripts/build-content.ts",
     "build": "next build",
     "prebuild": "tsx scripts/build-content.ts",
+    "build:pages": "tsx scripts/build-pages.ts",
     "build:cf": "tsx scripts/build-content.ts && opennextjs-cloudflare build",
     "preview": "npm run build:cf && wrangler dev",
     "deploy": "npm run build:cf && opennextjs-cloudflare deploy",

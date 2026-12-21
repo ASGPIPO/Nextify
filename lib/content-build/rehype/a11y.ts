@@ -5,6 +5,7 @@ import { toString } from "hast-util-to-string";
 import sizeOf from "image-size";
 import path from "path";
 import fs from "fs";
+import { BASE_PATH } from "../../routes.ts";
 
 const sizeCache = new Map<string, { width: number; height: number }>();
 
@@ -75,11 +76,15 @@ export const rehypeA11y: Plugin<[], HastRoot> = () => {
         node.properties.decoding = "async";
 
         const src = node.properties.src;
-        if (typeof src === "string" && src.startsWith("/pics/")) {
+        const picsSrc =
+          typeof src === "string" && BASE_PATH && src.startsWith(`${BASE_PATH}/pics/`)
+            ? src.slice(BASE_PATH.length)
+            : src;
+        if (typeof picsSrc === "string" && picsSrc.startsWith("/pics/")) {
           const publicPicsRoot = path.resolve(process.cwd(), "public", "pics");
           // Normalize paths and prevent path traversal
           const absolutePath = path.resolve(
-            path.join(process.cwd(), "public", src),
+            path.join(process.cwd(), "public", picsSrc),
           );
           // Security check: ensure path remains inside public directory
           if (

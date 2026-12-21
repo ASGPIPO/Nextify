@@ -24,6 +24,9 @@ import { isPublic } from "../lib/content-types";
 import sharp from "sharp";
 import MiniSearch from "minisearch";
 import { searchOptions } from "../lib/search/index-options";
+import { BASE_PATH } from "../lib/routes";
+import { archivePageParams } from "../lib/pagination";
+import { collectTaxonomyTerms } from "../lib/taxonomy";
 import { getPostModifiedAt } from "./post-modified";
 
 const POSTS_DIR = path.join(process.cwd(), "content", "posts");
@@ -103,6 +106,7 @@ const MD_CACHE_VERSION = "3";
 // wires in); type-only imports are excluded — they cannot change runtime output.
 const MD_PIPELINE_SOURCES = [
   "lib/format.ts",
+  "lib/routes.ts",
   "lib/content-build/mdx.ts",
   "lib/content-build/obsidian-images.ts",
   "lib/content-build/rehype-code-copy.ts",
@@ -252,7 +256,7 @@ async function main() {
     
     const cacheKey = crypto
       .createHash("sha256")
-      .update(raw + imageMapDigest + pipelineDigest + MD_CACHE_VERSION)
+      .update(raw + imageMapDigest + pipelineDigest + BASE_PATH + MD_CACHE_VERSION)
       .digest("hex")
       .substring(0, 16);
     const cachePath = path.join(MD_CACHE_DIR, `${cacheKey}.json`);
@@ -433,6 +437,26 @@ export const INDEX_MODIFIED_AT: string | undefined = ${JSON.stringify(indexModif
 
   // Export search index
   await fs.writeFile(path.join(process.cwd(), 'public', 'search-index.json'), JSON.stringify(idx), 'utf8');
+
+  const publicMeta = publicPosts.map((p) => ({
+    date: p.frontmatter.date,
+    tags: p.frontmatter.tags,
+    categories: p.frontmatter.categories,
+  }));
+  const categoryTerms = collectTaxonomyTerms(publicMeta, "categories");
+  const tagTerms = collectTaxonomyTerms(publicMeta, "tags");
+  await fs.writeFile(
+    path.join(OUT_DIR, "pages-manifest.json"),
+    JSON.stringify({
+      hasPosts: publicPosts.length > 0,
+      hasPaginatedPosts: archivePageParams(publicPosts.length).length > 0,
+      hasCategories: categoryTerms.length > 0,
+      hasPaginatedCategories: categoryTerms.some((t) => archivePageParams(t.count).length > 0),
+      hasTags: tagTerms.length > 0,
+      hasPaginatedTags: tagTerms.some((t) => archivePageParams(t.count).length > 0),
+    }),
+    "utf8",
+  );
 
   console.log(
     `[build-content] wrote ${posts.length} posts (pre-rendered) + index → ${path.relative(
