@@ -1,4 +1,5 @@
 import type { Ref } from "react";
+import { withBasePath } from "@/lib/routes";
 import { highlight, makeSnippet } from "@/lib/search/highlight";
 import type { SearchResultLayout } from "./result-layout";
 import { searchDestination } from "./search-navigation";
@@ -54,7 +55,7 @@ export function SearchResults({
       {renderGroups.map(({ article, articleNavIdx, sections: shownSections, hiddenSections, toggleNavIdx }) => (
         <li key={article.slug} className="search-article" data-slug={article.slug}>
           <a
-            href={searchDestination(article.slug, undefined, query).href}
+            href={withBasePath(searchDestination(article.slug, undefined, query).href)}
             className={`search-result${articleNavIdx === selectedIdx ? " active" : ""}`}
             onClick={e => {
               if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
@@ -68,7 +69,7 @@ export function SearchResults({
           {shownSections.length > 0 && (
             <ul className="search-sections">
               {shownSections.map(({ section, navIdx: sectionNavIdx }) => {
-                const href = searchDestination(article.slug, section.anchor, query).href;
+                const href = withBasePath(searchDestination(article.slug, section.anchor, query).href);
                 const secondary = makeSnippet(section.body, query) ?? section.excerpt;
                 return (
                   <li key={`${article.slug}#${section.anchor}`}>
